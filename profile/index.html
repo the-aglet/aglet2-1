@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile | AGLET</title>
+  <link rel="stylesheet" href="/assets/globals.css">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/restyle.css">
+  <link rel="stylesheet" href="/assets/buttons.css">
+  <link rel="stylesheet" href="/assets/create.css">
+  <link rel="stylesheet" href="/assets/social.css">
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="menu-toggle" id="toggleSidebar" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false"><span class="menu-icon has-asset" data-icon="menu" aria-hidden="true"><img src="/assets/icons/menu.svg" alt=""></span></button>
+      <a class="brand" href="/home" aria-label="Aglet home">
+        <span class="brand-slot has-asset" data-icon="logo"><img src="/assets/icons/aglet-logo.png" alt="Aglet"></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="/games" class="top-link">Games</a>
+        <a href="/catalog" class="top-link">Catalog</a>
+        <a href="/create" class="top-link">Create</a>
+        <a href="/donate" class="top-link">Donate</a>
+      </nav>
+      <form class="search" id="searchForm" action="/games" method="get" role="search">
+        <input type="search" name="keyword" id="searchInput" aria-label="Search" placeholder="Search" required>
+        <button type="submit" class="search-button" aria-label="Search"><span class="search-icon has-asset" data-icon="search" aria-hidden="true"><img src="/assets/icons/search.svg" alt=""></span></button>
+      </form>
+      <div class="top-account">
+        <span class="top-username">OnlyTwentyCharacters</span>
+        <button type="button" class="balance" data-section="Robux" aria-label="Robux balance: 0"><span class="currency-icon has-asset" data-icon="robux" aria-hidden="true"><img src="/assets/icons/robux.svg" alt=""></span><span>0</span></button>
+        <button type="button" class="balance" data-section="Tix" aria-label="Tix balance: 0"><span class="currency-icon ticket has-asset" data-icon="tix" aria-hidden="true"><img src="/assets/icons/tix.svg" alt=""></span><span>0</span></button>
+        <button type="button" class="settings-button" data-section="Settings" aria-label="Settings"><span class="settings-icon has-asset" data-icon="settings" aria-hidden="true"><img src="/assets/icons/settings.svg" alt=""></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="account-preview">
+        <span class="avatar-render small" data-render-slot="sidebar"><img data-avatar-head alt="" hidden></span>
+        <span class="username">OnlyTwentyCharacters</span>
+      </div>
+      <nav class="side-nav" aria-label="Account navigation">
+        <a class="nav-item" href="/home"><span class="nav-icon has-asset" data-icon="home" aria-hidden="true"><img src="/assets/icons/home.svg" alt=""></span><span>Home</span></a>
+        <a class="nav-item" href="/profile"><span class="nav-icon has-asset" data-icon="profile" aria-hidden="true"><img src="/assets/icons/profile.svg" alt=""></span><span>Profile</span></a>
+        <a class="nav-item" href="/messages"><span class="nav-icon has-asset" data-icon="messages" aria-hidden="true"><img src="/assets/icons/messages.svg" alt=""></span><span>Messages</span></a>
+        <a class="nav-item" href="/friends"><span class="nav-icon has-asset" data-icon="friends" aria-hidden="true"><img src="/assets/icons/friends.svg" alt=""></span><span>Friends</span></a>
+        <a class="nav-item" href="/avatar"><span class="nav-icon has-asset" data-icon="avatar" aria-hidden="true"><img src="/assets/icons/avatar.svg" alt=""></span><span>Avatar</span></a>
+        <a class="nav-item" href="/inventory"><span class="nav-icon has-asset" data-icon="inventory" aria-hidden="true"><img src="/assets/icons/inventory.svg" alt=""></span><span>Inventory</span></a>
+        <a class="nav-item" href="/trades"><span class="nav-icon has-asset" data-icon="trade" aria-hidden="true"><img src="/assets/icons/trade.svg" alt=""></span><span>Trade</span></a>
+        <a class="nav-item" href="/groups"><span class="nav-icon has-asset" data-icon="groups" aria-hidden="true"><img src="/assets/icons/groups.svg" alt=""></span><span>Groups</span></a>
+        <a class="nav-item" href="/forums"><span class="nav-icon has-asset" data-icon="forums" aria-hidden="true"><img src="/assets/icons/forums.svg" alt=""></span><span>Forums</span></a>
+        <a class="nav-item" href="/support"><span class="nav-icon has-asset" data-icon="support" aria-hidden="true"><img src="/assets/icons/support.svg" alt=""></span><span>Support</span></a>
+      </nav>
+      <button type="button" class="upgrade" data-section="Upgrade">Upgrade Now</button>
+    </aside>
+    <div class="mobile-backdrop" id="mobileBackdrop" hidden></div>
+    <main class="main"><div class="content social-content profile-page" data-page="profile">
+  <div class="p-card header-card">
+    <div class="headshot" role="img" aria-label="Empty avatar headshot"><img data-avatar-head alt="" hidden></div>
+    <div class="header-info">
+      <h2 class="p-username"><span id="pUsername">OnlyTwentyCharacters</span>
+        <span class="p-menu"><button type="button" class="btn btn-box p-menu-btn" id="pMenuBtn" aria-haspopup="true" aria-expanded="false" aria-label="Profile actions">&#8943;</button>
+          <ul class="p-menu-list" id="pMenu" hidden>
+            <li><button type="button" id="pUpdateStatus">Update Status</button></li>
+            <li><button type="button" data-section="Inventory">Inventory</button></li>
+            <li><button type="button" data-section="View RAP" data-detail="Collectibles are not connected in this local demo.">View RAP</button></li>
+          </ul></span></h2>
+      <p class="p-status" id="pStatus">&nbsp;</p>
+      <form class="p-status-edit" id="pStatusForm" hidden>
+        <input class="inputTextStyle" id="pStatusInput" maxlength="255" aria-label="Status">
+        <button type="submit" class="btn btn-continue">Update Status</button>
+      </form>
+      <ul class="rel-list">
+        <li><a href="/friends"><span class="rel-head">Friends</span><span class="rel-val">0</span></a></li>
+        <li><a href="/friends"><span class="rel-head">Followers</span><span class="rel-val">0</span></a></li>
+        <li><a href="/friends"><span class="rel-head">Following</span><span class="rel-val">0</span></a></li>
+        <li><a href="/catalog"><span class="rel-head">RAP</span><span class="rel-val">0</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="hub-tabs" role="tablist" aria-label="Profile sections">
+    <button type="button" role="tab" class="active" aria-selected="true" data-tab="about">About</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="creations">Creations</button>
+  </div>
+  <div class="hub-body">
+    <div id="tab-about" class="tab-pane">
+      <section class="p-section"><h3>About</h3><p class="empty-note">This user has not written a description yet.</p></section>
+      <section class="p-section"><h3>Currently Wearing <span class="dim-toggle" role="group" aria-label="Render type"><button type="button" class="active" data-dim="2D">2D</button><button type="button" data-dim="3D">3D</button></span></h3>
+        <div class="avatar-render large" role="img" aria-label="Empty avatar render circle"><img data-avatar-render alt="" hidden></div></section>
+      <section class="p-section"><h3>Friends (0) <a class="see-all-link" href="/friends">See All</a></h3><p class="empty-note">No friends yet.</p></section>
+      <section class="p-section"><h3>Collections</h3><p class="empty-note">No collectibles.</p></section>
+      <section class="p-section"><h3>Groups</h3><p class="empty-note">Not a member of any groups.</p></section>
+      <section class="p-section"><h3>Favorite Games</h3><p class="empty-note">No favorite games.</p></section>
+      <section class="p-section"><h3><span>Aglet Badges (<span id="aglBadgeCount">0</span>)</span></h3><div id="aglBadgeList"><p class="empty-note">No Aglet badges.</p></div></section>
+      <section class="p-section"><h3>Badges</h3><p class="empty-note">No badges earned.</p></section>
+      <section class="p-section"><h3>Statistics</h3>
+        <dl class="stats"><div><dt>Join Date</dt><dd>&mdash;</dd></div><div><dt>Place Visits</dt><dd>0</dd></div><div><dt>Forum Posts</dt><dd>0</dd></div></dl></section>
+    </div>
+    <div id="tab-creations" class="tab-pane" hidden><section class="p-section"><h3>Games</h3><p class="empty-note">This user has not created any games.</p></section></div>
+  </div></div></main>
+  </div>
+  <dialog class="section-dialog" id="sectionDialog">
+    <div class="dialog-body">
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogText"></p>
+      <div class="dialog-actions">
+        <button type="button" class="dialog-close" id="closeDialog">Close</button>
+        <button type="button" class="logout" id="logout" hidden>Log out</button>
+      </div>
+    </div>
+  </dialog>
+  <script src="/assets/auth.js"></script>
+  <script src="/assets/home.js"></script>
+  <script src="/assets/social.js"></script>
+  <script type="module" src="/assets/viewer3d.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+/* Aglet common styling, adapted from the supplied globals.css.
+   These shared tokens and components are intentionally independent of
+   any framework; each page keeps its own layout and local assets. */
+
+@font-face {
+  font-family: "GothamSSmMedium";
+  src: url("/assets/fonts/GothamSSmMedium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro Light";
+  src: url("/assets/fonts/SourceSansPro-Light.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+    --primary-color: #8A5149;
+    --primary-color-2: #915A4D;
+    --primary-color-hover: #9C6A5E;
+    --blue-color: #00a2ff;
+    --blue-color-2: rgb(0, 162, 255);
+    --blue-color-hover: #3ab8ff;
+    --blue--secondary-color: #0074bd;
+    --secondary-color: #653E35;
+    --success-color: #02b757;
+    --success-color-hover: #3fc679;
+    --robux-color: #02b757;
+    --robux-color-vibrant: #08C94F;
+    --tix-color: #CC9E71;
+    --tix-color-hover: #D8B182;
+    --bad-color: #D86868;
+    --text-color-primary: #191919;
+    --text-color-secondary: #b8b8b8;
+    --text-color-tertiary: #757575;
+    --text-color-quaternary: #fff; /* doesn't change on theme! */
+    --text-color-quinary: #c3c3c3;
+    --white-color: #fff;
+    --white-color-hover: #f2f2f2;
+    --text-color-secondary-dark: #5a5a5a;
+
+    --background-color: #e3e3e3;
+    --background-color-legacy: #fff;
+
+    --success-gradient: linear-gradient(0deg, rgba(0,113,0,1) 0%, rgba(64,193,64,1) 100%);
+    --success-gradient-hover: linear-gradient(0deg, rgba(71,232,71,1) 0%, rgba(71,232,71,1) 100%);
+    --success-border: #007001;
+    --continue-gradient: linear-gradient(0deg, rgba(8,79,192,1) 0%, rgba(5,103,234,1) 100%);
+    --continue-gradient-hover: linear-gradient(0deg, rgba(2,73,198,1) 0%, rgba(7,147,253,1) 100%);
+    --continue-border: #0852b7;
+    --cancel-gradient: linear-gradient(0deg, rgba(69,69,69,1) 0%, rgba(140,140,140,1) 100%);
+    --cancel-gradient-hover: grey;
+    --cancel-border: #565656;
+
+    /* rgba() requires channels, not a hexadecimal string. */
+    --background-color-rgb: 227, 227, 227;
+    --blue-secondary-color: var(--blue--secondary-color);
+    /* Darker action colors preserve legibility on white and blue. */
+    --action-blue: var(--blue-secondary-color);
+    --action-blue-hover: #005d97;
+    --action-green: #087c42;
+    --action-green-hover: #056b38;
+    --action-green-text: #fff;
+    --subtle-blue: #e7f2fa;
+    --subtle-blue-hover: #d7ecf8;
+    --panel-muted: #ececec;
+    --panel-border: #d1d1d1;
+    --panel-radius: 5px;
+    --input-radius: 3px;
+    --section-shadow: 0 1px 4px rgba(25, 25, 25, .12);
+    --font-home: "GothamSSmMedium", Arial, sans-serif;
+    --font-login: "Source Sans Pro Light", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { padding: 0; margin: 0; min-height: 100vh; }
+html { font-family: var(--font-home); font-size: 14px; }
+body { color: var(--text-color-primary); line-height: 1.4; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+button:focus-visible, a:focus-visible, input:focus-visible {
+    outline: 2px solid var(--blue-color);
+    outline-offset: 3px;
+}
+
+.bg-white-2 {
+    --bs-bg-opacity: 1;
+    background-color: rgba(var(--background-color-rgb), var(--bs-bg-opacity, 1));
+}
+.inputTextStyle {
+    border: 1px solid var(--text-color-secondary);
+    color: var(--text-color-primary);
+    font-size: 16px;
+    height: 38px;
+    padding: 5px 12px;
+    appearance: none;
+    display: block;
+    width: 100%;
+    background-color: var(--white-color);
+    border-radius: var(--input-radius);
+}
+.inputTextStyle::placeholder { color: var(--text-color-tertiary); opacity: 1; }
+.inputTextStyle:focus, .inputTextStyle:focus-visible { border-color: var(--blue-color); }
+.inputTextStyle.hasError { border-color: var(--bad-color); }
+.section-content {
+    background-color: var(--white-color);
+    border: 1px solid var(--panel-border);
+    border-radius: var(--panel-radius);
+    box-shadow: var(--section-shadow);
+}
+.section-content-off {
+    background-color: var(--panel-muted);
+    color: var(--text-color-secondary-dark);
+}
+.text-robux { color: var(--robux-color); }
+.text-tix { color: var(--tix-color); }
+.text-color-primary { color: var(--text-color-primary); }
+.text-color-secondary { color: var(--text-color-secondary-dark); }
+.divider-top { border-top: 1px solid var(--text-color-quinary); }
+.divider-bottom { border-bottom: 1px solid var(--text-color-quinary); }
+.truncate { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ssp { font-family: var(--font-login); }
+.status-confirm, .status-error { padding: 5px 10px; font-size: 14px; }
+.status-confirm { background: #e5effa; border: 1px solid var(--blue-secondary-color); }
+.status-error { background: #fae5e5; border: 1px solid #c00; }
+
+/* Use native accessible radio/checkbox controls, rather than relying on
+   the source stylesheet's unavailable sprite or hiding inputs offscreen. */
+input[type="radio"], input[type="checkbox"] { accent-color: var(--action-blue); }
+
+/* Admin / verified badge icons shown next to usernames */
+.name-badge { width: 16px; height: 16px; margin-left: 4px; vertical-align: -3px; object-fit: contain; flex: none; display: inline-block; }
+.agl-badge { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; width: 90px; font-size: 12px; text-align: center; }
+.agl-badge img { width: 75px; height: 75px; object-fit: contain; }
+#aglBadgeList { display: flex; gap: 12px; flex-wrap: wrap; }

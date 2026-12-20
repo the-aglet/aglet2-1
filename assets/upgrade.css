@@ -1,0 +1,29 @@
+/* Builders Club / Upgrades page (layout follows BuildersClubMemberships.aspx) */
+.up-banner{text-align:center;margin-bottom:12px}.up-banner img{max-width:100%;height:auto}
+.up-wrap{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:14px;align-items:start}
+.up-left{position:relative;padding:14px 16px}
+.up-help{position:absolute;right:16px;top:12px;width:25px;height:25px;text-align:center;font-weight:700;color:var(--text-color-secondary-dark);text-decoration:none}.up-help img{width:25px;height:25px}
+.up-status{padding:8px 36px 8px 10px;margin-bottom:12px;background:#f3f7fb;border:1px solid #cfdcea;font-size:14px}
+.up-balance{margin-top:3px;color:var(--text-color-secondary-dark)}
+.up-msg{margin-top:6px;padding:6px 8px;background:#eef7ee;border:1px solid #b9d8b9}.up-msg.bad{background:#fbeeee;border-color:#e2b6b6}
+.up-row{margin-bottom:14px}.up-title{font-size:20px;font-weight:700;margin:0 0 6px}
+.up-row.tier1 .up-title{color:#b96b00}.up-row.tier2 .up-title{color:#1d6fb8}.up-row.tier3 .up-title{color:#7b3fb0}
+.up-btns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.up-plan{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 6px;font:inherit;cursor:pointer;background:#fff;border:2px solid #c8c8c8;border-radius:4px}
+.up-plan:hover:not(:disabled){background:#f6f9fc}
+.tier1 .up-plan{border-color:#e0a255}.tier2 .up-plan{border-color:#6fa8dc}.tier3 .up-plan{border-color:#b48ad6}
+.up-plan:disabled{opacity:.45;cursor:not-allowed}
+.up-term{font-weight:700;font-size:14px}.up-price{display:inline-flex;align-items:center;gap:3px;font-size:15px}.up-robux{width:16px;height:16px}
+#upgrades-membership-options{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px;text-align:center}
+#upgrades-membership-options th{padding:8px 4px;font-weight:700;vertical-align:bottom}
+#upgrades-membership-options td{padding:7px 4px;vertical-align:middle}
+#upgrades-membership-options .odd{background:#f4f4f4}
+#upgrades-membership-options .LeftText{text-align:left}.leftBorder{border-left:1px solid #ddd}
+#upgrades-membership-options .BCColumn{background:rgba(255,180,60,.12)}
+.up-icon{max-width:32px;max-height:32px;vertical-align:middle}
+#WindowsOnlyWarning{margin-top:12px;font-size:12px;color:var(--text-color-secondary-dark)}#WindowsOnlyWarning p{margin:4px 0}
+.up-right .cell{background:#fff;border:1px solid #bbb;padding:10px 12px;margin-bottom:10px;font-size:13px}
+.up-right h3{margin:8px 0 4px;font-size:16px}.up-right h3:first-child{margin-top:0}.up-right p{margin:4px 0 8px}
+.up-card-img{max-width:100%;display:block;margin:6px 0}.up-card-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.redeemLink{background:none;border:0;padding:0;color:#00f;text-decoration:underline;cursor:pointer;font:inherit}
+@media(max-width:860px){.up-wrap{grid-template-columns:1fr}.up-btns{grid-template-columns:repeat(2,minmax(0,1fr))}#upgrades-membership-options{font-size:12px}}

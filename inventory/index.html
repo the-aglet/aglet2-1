@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inventory | AGLET</title>
+  <link rel="stylesheet" href="/assets/globals.css">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/restyle.css">
+  <link rel="stylesheet" href="/assets/buttons.css">
+  <link rel="stylesheet" href="/assets/create.css">
+  <link rel="stylesheet" href="/assets/social.css">
+  <link rel="stylesheet" href="/assets/pages2.css">
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="menu-toggle" id="toggleSidebar" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false"><span class="menu-icon has-asset" data-icon="menu" aria-hidden="true"><img src="/assets/icons/menu.svg" alt=""></span></button>
+      <a class="brand" href="/home" aria-label="Aglet home">
+        <span class="brand-slot has-asset" data-icon="logo"><img src="/assets/icons/aglet-logo.png" alt="Aglet"></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="/games" class="top-link">Games</a>
+        <a href="/catalog" class="top-link">Catalog</a>
+        <a href="/create" class="top-link">Create</a>
+        <a href="/donate" class="top-link">Donate</a>
+      </nav>
+      <form class="search" id="searchForm" action="/games" method="get" role="search">
+        <input type="search" name="keyword" id="searchInput" aria-label="Search" placeholder="Search" required>
+        <button type="submit" class="search-button" aria-label="Search"><span class="search-icon has-asset" data-icon="search" aria-hidden="true"><img src="/assets/icons/search.svg" alt=""></span></button>
+      </form>
+      <div class="top-account">
+        <span class="top-username">OnlyTwentyCharacters</span>
+        <button type="button" class="balance" data-section="Robux" aria-label="Robux balance: 0"><span class="currency-icon has-asset" data-icon="robux" aria-hidden="true"><img src="/assets/icons/robux.svg" alt=""></span><span>0</span></button>
+        <button type="button" class="balance" data-section="Tix" aria-label="Tix balance: 0"><span class="currency-icon ticket has-asset" data-icon="tix" aria-hidden="true"><img src="/assets/icons/tix.svg" alt=""></span><span>0</span></button>
+        <button type="button" class="settings-button" data-section="Settings" aria-label="Settings"><span class="settings-icon has-asset" data-icon="settings" aria-hidden="true"><img src="/assets/icons/settings.svg" alt=""></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="account-preview">
+        <span class="avatar-render small" data-render-slot="sidebar"><img data-avatar-head alt="" hidden></span>
+        <span class="username">OnlyTwentyCharacters</span>
+      </div>
+      <nav class="side-nav" aria-label="Account navigation">
+        <a class="nav-item" href="/home"><span class="nav-icon has-asset" data-icon="home" aria-hidden="true"><img src="/assets/icons/home.svg" alt=""></span><span>Home</span></a>
+        <a class="nav-item" href="/profile"><span class="nav-icon has-asset" data-icon="profile" aria-hidden="true"><img src="/assets/icons/profile.svg" alt=""></span><span>Profile</span></a>
+        <a class="nav-item" href="/messages"><span class="nav-icon has-asset" data-icon="messages" aria-hidden="true"><img src="/assets/icons/messages.svg" alt=""></span><span>Messages</span></a>
+        <a class="nav-item" href="/friends"><span class="nav-icon has-asset" data-icon="friends" aria-hidden="true"><img src="/assets/icons/friends.svg" alt=""></span><span>Friends</span></a>
+        <a class="nav-item" href="/avatar"><span class="nav-icon has-asset" data-icon="avatar" aria-hidden="true"><img src="/assets/icons/avatar.svg" alt=""></span><span>Avatar</span></a>
+        <a class="nav-item" href="/inventory"><span class="nav-icon has-asset" data-icon="inventory" aria-hidden="true"><img src="/assets/icons/inventory.svg" alt=""></span><span>Inventory</span></a>
+        <a class="nav-item" href="/trades"><span class="nav-icon has-asset" data-icon="trade" aria-hidden="true"><img src="/assets/icons/trade.svg" alt=""></span><span>Trade</span></a>
+        <a class="nav-item" href="/groups"><span class="nav-icon has-asset" data-icon="groups" aria-hidden="true"><img src="/assets/icons/groups.svg" alt=""></span><span>Groups</span></a>
+        <a class="nav-item" href="/forums"><span class="nav-icon has-asset" data-icon="forums" aria-hidden="true"><img src="/assets/icons/forums.svg" alt=""></span><span>Forums</span></a>
+        <a class="nav-item" href="/support"><span class="nav-icon has-asset" data-icon="support" aria-hidden="true"><img src="/assets/icons/support.svg" alt=""></span><span>Support</span></a>
+      </nav>
+      <button type="button" class="upgrade" data-section="Upgrade">Upgrade Now</button>
+    </aside>
+    <div class="mobile-backdrop" id="mobileBackdrop" hidden></div>
+    <main class="main"><div class="content wide-content" data-page="inventory">
+  <h1 class="big-title">OnlyTwentyCharacters's Inventory</h1>
+  <div class="inv-layout">
+    <aside class="inv-cats" aria-label="Inventory categories"><h2>CATEGORY</h2><div id="catList"></div></aside>
+    <section class="inv-main"><h2 class="inv-cat" id="catName">HATS</h2><p class="showing" id="showing"></p>
+      <p class="center-note" id="invEmpty">Player does not have any items in this category.</p></section>
+  </div></div></main>
+  </div>
+  <dialog class="section-dialog" id="sectionDialog">
+    <div class="dialog-body">
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogText"></p>
+      <div class="dialog-actions">
+        <button type="button" class="dialog-close" id="closeDialog">Close</button>
+        <button type="button" class="logout" id="logout" hidden>Log out</button>
+      </div>
+    </div>
+  </dialog>
+  <script src="/assets/auth.js"></script>
+  <script src="/assets/home.js"></script>
+  <script src="/assets/pages2.js"></script>
+</body>
+</html>

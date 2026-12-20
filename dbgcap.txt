@@ -1,0 +1,2463 @@
+ 12.647 [RCCService.exe 12128] 148.35475 0ac0: NetworkServer:Stop blockDuration(1000)
+ 12.647 [RCCService.exe 12128] 
+ 12.688 [RCCService.exe 12128] 148.39702 0ac0: NetworkServer:Destroy
+ 12.688 [RCCService.exe 12128] 
+ 50.983 [RCCService.exe 2916] 0.01900 6d50: CrashReporter Start
+ 50.983 [RCCService.exe 2916] 
+ 50.983 [RCCService.exe 2916] 0.01900 3008: WatcherThread Started
+ 50.984 [RCCService.exe 2916] 
+ 50.986 [RCCService.exe 2916] 0.02200 6d50: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+ 50.986 [RCCService.exe 2916] 
+ 50.987 [RCCService.exe 2916] 0.02200 6d50: setAssetFolder C:\Users\BestComp.cz\Downloads\aglet2\RCCService\RCC2017\Content\
+ 50.987 [RCCService.exe 2916] 
+ 50.989 [RCCService.exe 2916] 0.02400 6d50: Info: Initializing Roblox Web Service
+ 50.989 [RCCService.exe 2916] 
+ 51.037 [RCCService.exe 2916] 0.07400 6d50: Initializing CrashEvent request, url: http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F32130%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+ 51.037 [RCCService.exe 2916] 
+ 51.224 [RCCService.exe 2916] 0.25841 6d50: Service Started on port 64991
+ 51.224 [RCCService.exe 2916] 
+ 53.253 [RCCService.exe 2916] 2.28860 892c: Info: DataModel Loading http://www.aglets.com/asset/place.ashx?id=1
+ 53.253 [RCCService.exe 2916] 
+ 53.254 [RCCService.exe 2916] 2.29061 892c: Info: DataModel Loading rbxasset://aglet/places/1_1.rbxl
+ 53.254 [RCCService.exe 2916] 
+ 53.270 [RCCService.exe 2916] 2.30645 892c: NetworkServer:Create
+ 53.270 [RCCService.exe 2916] 
+ 53.285 [RCCService.exe 2916] 2.32148 892c: [aglet] auth off via method: ok
+ 53.285 [RCCService.exe 2916] 
+ 53.285 [RCCService.exe 2916] 2.32148 892c: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 53.285 [RCCService.exe 2916] 
+ 53.286 [RCCService.exe 2916] 2.32148 892c: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 53.286 [RCCService.exe 2916] 
+ 53.286 [RCCService.exe 2916] 2.32248 892c: [aglet] StarterPlayer: StarterPlayer.StarterPlayerScripts (StarterPlayerScripts)
+ 53.286 [RCCService.exe 2916] 
+ 53.286 [RCCService.exe 2916] 2.32248 892c: [aglet] StarterPlayer: StarterPlayer.StarterCharacterScripts (StarterCharacterScripts)
+ 53.286 [RCCService.exe 2916] 
+ 53.287 [RCCService.exe 2916] 2.32248 892c: [aglet] Workspace children: 3
+ 53.287 [RCCService.exe 2916] 
+ 53.287 [RCCService.exe 2916] 2.32348 892c: [aglet] diag3 CharacterAutoLoads=true
+ 53.287 [RCCService.exe 2916] 
+ 53.287 [RCCService.exe 2916] 2.32348 892c: [aglet] diag3 setup done
+ 53.287 [RCCService.exe 2916] 
+ 53.288 [RCCService.exe 2916] 2.32348 892c: [aglet] diag4 Players.MaxPlayers = 12
+ 53.288 [RCCService.exe 2916] 
+ 53.288 [RCCService.exe 2916] 2.32448 892c: [aglet] diag4 Players.MaxPlayersInternal = 12
+ 53.288 [RCCService.exe 2916] 
+ 53.288 [RCCService.exe 2916] 2.32448 892c: [aglet] diag4 Players.PreferredPlayers = 0
+ 53.288 [RCCService.exe 2916] 
+ 53.288 [RCCService.exe 2916] 2.32448 892c: [aglet] diag4 Players.NumPlayers = 0
+ 53.288 [RCCService.exe 2916] 
+ 53.288 [RCCService.exe 2916] 2.32448 892c: [aglet] diag4 game.PlaceId = 1
+ 53.289 [RCCService.exe 2916] 
+ 53.289 [RCCService.exe 2916] 2.32548 892c: [aglet] diag4 game.GameId = GameId is not a valid member of DataModel
+ 53.289 [RCCService.exe 2916] 
+ 53.289 [RCCService.exe 2916] 2.32548 892c: [aglet] diag4 game.CreatorId = 0
+ 53.289 [RCCService.exe 2916] 
+ 53.290 [RCCService.exe 2916] 2.32648 892c: [aglet] diag4 game.JobId = 00d839d3-20a0-4ac5-adab-07062488981c
+ 53.290 [RCCService.exe 2916] 
+ 53.291 [RCCService.exe 2916] 2.32648 892c: [aglet] diag4 ns.Port = 0
+ 53.291 [RCCService.exe 2916] 
+ 53.291 [RCCService.exe 2916] 2.32749 892c: [aglet] diag4 Players.NumPlayers type = number
+ 53.291 [RCCService.exe 2916] 
+ 53.292 [RCCService.exe 2916] 2.32749 892c: NetworkServer:Start
+ 53.292 [RCCService.exe 2916] 
+ 53.314 [RCCService.exe 2916] 2.35053 892c: Started network server 127.0.0.1|53640
+ 53.314 [RCCService.exe 2916] 
+ 53.865 [RobloxPlayerBeta_patched.exe 2752] 0.03800 79f8: setAssetFolder content
+ 53.865 [RobloxPlayerBeta_patched.exe 2752] 
+ 54.179 [RobloxPlayerBeta_patched.exe 2752] 0.35077 79f8: Info: Exception thrown in loadState Not allowed to add that under settings
+ 54.179 [RobloxPlayerBeta_patched.exe 2752] 
+ 54.179 [RobloxPlayerBeta_patched.exe 2752] INFO: Exception thrown in loadState Not allowed to add that under settings
+ 54.183 [RobloxPlayerBeta_patched.exe 2752] 0.35477 79f8: CrashReporter Start
+ 54.183 [RobloxPlayerBeta_patched.exe 2752] 
+ 54.183 [RobloxPlayerBeta_patched.exe 2752] 0.35477 91a8: WatcherThread Started
+ 54.183 [RobloxPlayerBeta_patched.exe 2752] 
+ 54.184 [RobloxPlayerBeta_patched.exe 2752] 0.35577 79f8: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5FCCC1E%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+ 54.184 [RobloxPlayerBeta_patched.exe 2752] 
+ 54.608 [RobloxPlayerBeta_patched.exe 2752] 0.78146 79f8: Error: Important !Loading shader files
+ 54.608 [RobloxPlayerBeta_patched.exe 2752] 
+ 54.608 [RobloxPlayerBeta_patched.exe 2752] ERROR: Important !Loading shader files
+ 54.615 [RobloxPlayerBeta_patched.exe 2752] 0.78749 79f8: Info: Initializing new game
+ 54.615 [RobloxPlayerBeta_patched.exe 2752] 
+ 54.615 [RobloxPlayerBeta_patched.exe 2752] INFO: Initializing new game
+ 54.623 [RobloxPlayerBeta_patched.exe 2752] 0.79654 79f8: account = UA-43420590-13, schedule = 500
+ 54.623 [RobloxPlayerBeta_patched.exe 2752] 
+ 54.623 [RobloxPlayerBeta_patched.exe 2752] : account = UA-43420590-13, schedule = 500
+ 55.419 [RobloxPlayerBeta_patched.exe 2752] 1.59144 3324: NetworkClient:Create
+ 55.419 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.436 [RobloxPlayerBeta_patched.exe 2752] 1.60805 3324: ! Joining game '00d839d3-20a0-4ac5-adab-07062488981c' place 1 at 127.0.0.1
+ 55.437 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.437 [RobloxPlayerBeta_patched.exe 2752] : ! Joining game '00d839d3-20a0-4ac5-adab-07062488981c' place 1 at 127.0.0.1
+ 55.438 [RobloxPlayerBeta_patched.exe 2752] 1.61005 3324: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+ 55.438 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.438 [RobloxPlayerBeta_patched.exe 2752] 1.61005 3324: Reporting network metric: JoinStart. Time since last metric = 18
+ 55.438 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.470 [RobloxPlayerBeta_patched.exe 2752] 1.64305 3324: Connecting to 127.0.0.1:53640
+ 55.470 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.470 [RobloxPlayerBeta_patched.exe 2752] : Connecting to 127.0.0.1:53640
+ 55.470 [RobloxPlayerBeta_patched.exe 2752] 1.64305 3324: Connecting to server, IP(inet_addr): 16777343 Port: 53640
+ 55.471 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.512 [RobloxPlayerBeta_patched.exe 2752] 1.68306 2e40: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 73
+ 55.512 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.512 [RobloxPlayerBeta_patched.exe 2752] 1.68306 2e40: Connection accepted from 127.0.0.1|53640
+ 55.513 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.513 [RobloxPlayerBeta_patched.exe 2752] : Connection accepted from 127.0.0.1|53640
+ 55.513 [RobloxPlayerBeta_patched.exe 2752] 1.68506 2e40: serverId: 127.0.0.1|53640
+ 55.513 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.514 [RobloxPlayerBeta_patched.exe 2752] 1.68606 2e40: Replicator created for player 127.0.0.1|53640
+ 55.514 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.515 [RobloxPlayerBeta_patched.exe 2752] 1.68606 2e40: Replicator created: 2184301C
+ 55.515 [RCCService.exe 2916] 4.55682 8520: NetworkServer:NewIncomingConnection
+ 55.515 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.515 [RCCService.exe 2916] 
+ 55.515 [RCCService.exe 2916] 4.55682 8520: New connection from 127.0.0.1|51627
+ 55.515 [RCCService.exe 2916] 
+ 55.516 [RCCService.exe 2916] 4.55682 8520: Replicator created for player 127.0.0.1|51627
+ 55.517 [RCCService.exe 2916] 
+ 55.517 [RCCService.exe 2916] 4.55682 8520: Replicator created: 0F8BA614
+ 55.517 [RCCService.exe 2916] 
+ 55.556 [RCCService.exe 2916] 4.58780 8520: ServerReplicator:processTicket
+ 55.556 [RCCService.exe 2916] 
+ 55.556 [RCCService.exe 2916] 4.58780 8520: ServerReplicator:processTicket - remoteProtocolVersion = 36
+ 55.556 [RCCService.exe 2916] 
+ 55.556 [RCCService.exe 2916] 4.58780 8520: ServerReplicator:processTicket - sendTop
+ 55.556 [RCCService.exe 2916] 
+ 55.557 [RCCService.exe 2916] 4.58780 8520: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 55.557 [RCCService.exe 2916] 
+ 55.557 [RCCService.exe 2916] 4.58780 8520: ServerReplicator::teachSchema()
+ 55.557 [RCCService.exe 2916] 
+ 55.557 [RCCService.exe 2916] 4.58780 8520: ServerReplicator:sendTop - begin
+ 55.557 [RCCService.exe 2916] 
+ 55.558 [RCCService.exe 2916] 4.58780 8520: Player authenticated = 1
+ 55.558 [RCCService.exe 2916] 
+ 55.592 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadata
+ 55.592 [RCCService.exe 2916] 
+ 55.593 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataClass
+ 55.593 [RCCService.exe 2916] 
+ 55.593 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataItem
+ 55.594 [RCCService.exe 2916] 
+ 55.594 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 55.594 [RCCService.exe 2916] 
+ 55.594 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 55.594 [RCCService.exe 2916] 
+ 55.595 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 55.595 [RCCService.exe 2916] 
+ 55.595 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataMember
+ 55.595 [RCCService.exe 2916] 
+ 55.596 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 55.596 [RCCService.exe 2916] 
+ 55.596 [RobloxPlayerBeta_patched.exe 2752] 1.76721 3324: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 55.596 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.596 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 55.596 [RCCService.exe 2916] 
+ 55.596 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 55.597 [RCCService.exe 2916] 
+ 55.597 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 55.597 [RCCService.exe 2916] 
+ 55.597 [RobloxPlayerBeta_patched.exe 2752] 1.76920 3324: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+ 55.597 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.597 [RobloxPlayerBeta_patched.exe 2752] WARNING: ClassDescriptor failed to learn ThumbnailGenerator
+ 55.598 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 55.598 [RCCService.exe 2916] 
+ 55.598 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 55.599 [RCCService.exe 2916] 
+ 55.599 [RCCService.exe 2916] 4.64293 8520: Warning: ClassDescriptor failed to learn RenderSettings
+ 55.599 [RCCService.exe 2916] 
+ 55.603 [RobloxPlayerBeta_patched.exe 2752] 1.77517 3324: Time to learn dictionaries = 7.059900 ms
+ 55.604 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.605 [RCCService.exe 2916] 4.64293 8520: Warning: Type failed to learn Resolution
+ 55.605 [RCCService.exe 2916] 
+ 55.605 [RCCService.exe 2916] 4.64293 8520: Warning: Type failed to learn QualityLevel
+ 55.606 [RCCService.exe 2916] 
+ 55.606 [RCCService.exe 2916] 4.64293 8520: Warning: Type failed to learn Antialiasing
+ 55.606 [RCCService.exe 2916] 
+ 55.607 [RCCService.exe 2916] 4.64293 8520: Warning: Type failed to learn FramerateManagerMode
+ 55.607 [RCCService.exe 2916] 
+ 55.607 [RCCService.exe 2916] 4.64293 8520: Warning: Type failed to learn GraphicsMode
+ 55.607 [RCCService.exe 2916] 
+ 55.608 [RCCService.exe 2916] 4.65792 8520: Warning: Type failed to learn AASamples
+ 55.608 [RCCService.exe 2916] 
+ 55.608 [RCCService.exe 2916] 4.65792 8520: Time to learn dictionaries = 16.219999 ms
+ 55.608 [RCCService.exe 2916] 
+ 55.630 [RobloxPlayerBeta_patched.exe 2752] 1.80095 2f50: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 117
+ 55.631 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.639 [RCCService.exe 2916] 4.68891 8520: ServerReplicator:InstallRemotePlayer. UserID: 1
+ 55.640 [RCCService.exe 2916] 
+ 55.640 [RCCService.exe 2916] 4.68891 8520: [aglet] diag3 added AGLET userId=1 parent=Players
+ 55.640 [RCCService.exe 2916] 
+ 55.641 [RCCService.exe 2916] 4.68891 8520: [aglet] player added: AGLET 1
+ 55.641 [RCCService.exe 2916] 
+ 55.642 [RCCService.exe 2916] 4.68891 8520: [aglet] diag3 ancestry changed, new parent=Players
+ 55.642 [RCCService.exe 2916] 
+ 55.643 [RCCService.exe 2916] 4.68891 8520: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 55.643 [RCCService.exe 2916] 
+ 55.643 [RCCService.exe 2916] 4.68891 8520: [aglet] diag3 player property changed: Parent
+ 55.643 [RCCService.exe 2916] 
+ 55.644 [RCCService.exe 2916] 4.68891 8520: ServerReplicator:InstallRemotePlayer - LoadCharacter
+ 55.644 [RCCService.exe 2916] 
+ 55.650 [RCCService.exe 2916] 4.68891 6b60: Completed Player's JSON parsing...
+ 55.650 [RCCService.exe 2916] 
+ 55.650 [RCCService.exe 2916] 4.68891 6b60: loadChatInfoInternal.chatFilterType: blacklist
+ 55.651 [RCCService.exe 2916] 
+ 55.655 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadata
+ 55.655 [RCCService.exe 2916] 
+ 55.655 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClass
+ 55.656 [RCCService.exe 2916] 
+ 55.656 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataItem
+ 55.656 [RCCService.exe 2916] 
+ 55.657 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 55.657 [RCCService.exe 2916] 
+ 55.658 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 55.658 [RCCService.exe 2916] 
+ 55.658 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 55.658 [RCCService.exe 2916] 
+ 55.658 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataMember
+ 55.658 [RCCService.exe 2916] 
+ 55.659 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 55.659 [RCCService.exe 2916] 
+ 55.659 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 55.659 [RCCService.exe 2916] 
+ 55.659 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 55.659 [RCCService.exe 2916] 
+ 55.660 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 55.660 [RCCService.exe 2916] 
+ 55.660 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 55.660 [RCCService.exe 2916] 
+ 55.661 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 55.661 [RCCService.exe 2916] 
+ 55.661 [RCCService.exe 2916] 4.70490 8520: [aglet] log: ClassDescriptor failed to learn RenderSettings
+ 55.661 [RCCService.exe 2916] 
+ 55.661 [RCCService.exe 2916] 4.70490 8520: [aglet] log: Type failed to learn Resolution
+ 55.661 [RCCService.exe 2916] 
+ 55.661 [RCCService.exe 2916] 4.70490 8520: [aglet] log: Type failed to learn QualityLevel
+ 55.661 [RCCService.exe 2916] 
+ 55.662 [RCCService.exe 2916] 4.70490 8520: [aglet] log: Type failed to learn Antialiasing
+ 55.662 [RCCService.exe 2916] 
+ 55.662 [RCCService.exe 2916] 4.70490 8520: [aglet] log: Type failed to learn FramerateManagerMode
+ 55.662 [RCCService.exe 2916] 
+ 55.662 [RCCService.exe 2916] 4.70490 8520: [aglet] log: Type failed to learn GraphicsMode
+ 55.662 [RCCService.exe 2916] 
+ 55.663 [RCCService.exe 2916] 4.70490 8520: [aglet] log: Type failed to learn AASamples
+ 55.663 [RCCService.exe 2916] 
+ 55.663 [RCCService.exe 2916] 4.70490 8520: Removing replicator instance: 0F8BA614
+ 55.663 [RCCService.exe 2916] 
+ 55.663 [RCCService.exe 2916] 4.70490 8520: [aglet] diag3 removing AGLET
+ 55.663 [RCCService.exe 2916] 
+ 55.665 [RCCService.exe 2916] 4.70490 8520: Stack Begin
+Script 'aglet-gameserver', Line 38
+Stack End
+ 55.665 [RCCService.exe 2916] 
+ 55.666 [RCCService.exe 2916] 4.70490 8520: [aglet] player removing: AGLET
+ 55.666 [RCCService.exe 2916] 
+ 55.666 [RCCService.exe 2916] 4.70490 8520: [aglet] diag3 ancestry changed, new parent=nil
+ 55.666 [RCCService.exe 2916] 
+ 55.667 [RCCService.exe 2916] 4.70490 8520: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 55.667 [RCCService.exe 2916] 
+ 55.667 [RCCService.exe 2916] 4.70490 8520: [aglet] diag3 player property changed: Parent
+ 55.667 [RCCService.exe 2916] 
+ 55.679 [RobloxPlayerBeta_patched.exe 2752] 1.85214 6538: Error: Players.AGLET.PlayerScripts.ControlScript
+ 55.680 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.680 [RobloxPlayerBeta_patched.exe 2752] ERROR: Players.AGLET.PlayerScripts.ControlScript
+ 55.680 [RobloxPlayerBeta_patched.exe 2752] 1.85214 6538: Error: Players.AGLET.PlayerScripts.CameraScript
+ 55.680 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.680 [RobloxPlayerBeta_patched.exe 2752] ERROR: Players.AGLET.PlayerScripts.CameraScript
+ 55.681 [RobloxPlayerBeta_patched.exe 2752] 1.85214 6538: Error: Players.AGLET.PlayerScripts.ChatScript
+ 55.681 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.681 [RobloxPlayerBeta_patched.exe 2752] ERROR: Players.AGLET.PlayerScripts.ChatScript
+ 55.681 [RobloxPlayerBeta_patched.exe 2752] 1.85214 6538: Error: Players.AGLET.PlayerScripts.BubbleChat
+ 55.681 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.681 [RobloxPlayerBeta_patched.exe 2752] ERROR: Players.AGLET.PlayerScripts.BubbleChat
+ 55.700 [RobloxPlayerBeta_patched.exe 2752] 1.87222 970c: Reporting network metric: RemoteActiveDisconnect_AfterLoadFinished. Time since last metric = 69
+ 55.700 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.714 [RobloxPlayerBeta_patched.exe 2752] 1.88628 3324: Disconnecto from 127.0.0.1|53640: ID_DISCONNECTION_NOTIFICATION
+ 55.714 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.714 [RobloxPlayerBeta_patched.exe 2752] 1.88628 3324: Disconnect from 127.0.0.1|53640
+ 55.715 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.715 [RobloxPlayerBeta_patched.exe 2752] : Disconnect from 127.0.0.1|53640
+ 55.725 [RobloxPlayerBeta_patched.exe 2752] 1.89732 3324: Removing replicator instance: 2184301C
+ 55.725 [RobloxPlayerBeta_patched.exe 2752] 
+ 55.727 [RobloxPlayerBeta_patched.exe 2752] 1.89851 3324: Replicator destroyed: 2184301C
+ 55.727 [RobloxPlayerBeta_patched.exe 2752] 
+ 62.610 [RobloxPlayerBeta_patched.exe 2752] 8.78305 79f8: Client:Disconnect
+ 62.611 [RobloxPlayerBeta_patched.exe 2752] 
+ 62.649 [RobloxPlayerBeta_patched.exe 2752] 8.82187 79f8: Client:Disconnect
+ 62.649 [RobloxPlayerBeta_patched.exe 2752] 
+ 62.664 [RobloxPlayerBeta_patched.exe 2752] 8.83585 79f8: NetworkClient:Remove
+ 62.664 [RobloxPlayerBeta_patched.exe 2752] 
+  9.975 [RCCService.exe 17912] 0.01900 3f40: CrashReporter Start
+  9.976 [RCCService.exe 17912] 
+  9.976 [RCCService.exe 17912] 0.01900 3534: WatcherThread Started
+  9.976 [RCCService.exe 17912] 
+  9.977 [RCCService.exe 17912] 0.02100 3f40: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+  9.978 [RCCService.exe 17912] 
+  9.978 [RCCService.exe 17912] 0.02100 3f40: setAssetFolder C:\Users\BestComp.cz\Downloads\aglet2\RCCService\RCC2017\Content\
+  9.978 [RCCService.exe 17912] 
+  9.979 [RCCService.exe 17912] 0.02200 3f40: Info: Initializing Roblox Web Service
+  9.979 [RCCService.exe 17912] 
+ 10.025 [RCCService.exe 17912] 0.06800 3f40: Initializing CrashEvent request, url: http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F13D58%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+ 10.025 [RCCService.exe 17912] 
+ 10.183 [RCCService.exe 17912] 0.22435 3f40: Service Started on port 64991
+ 10.183 [RCCService.exe 17912] 
+ 12.274 [RCCService.exe 17912] 2.31598 8a34: Info: DataModel Loading http://www.aglets.com/asset/place.ashx?id=1
+ 12.274 [RCCService.exe 17912] 
+ 12.275 [RCCService.exe 17912] 2.31697 8a34: Info: DataModel Loading rbxasset://aglet/places/1_1.rbxl
+ 12.275 [RCCService.exe 17912] 
+ 12.289 [RCCService.exe 17912] 2.33093 8a34: NetworkServer:Create
+ 12.290 [RCCService.exe 17912] 
+ 12.306 [RCCService.exe 17912] 2.34789 8a34: [aglet] auth off via method: ok
+ 12.307 [RCCService.exe 17912] 
+ 12.307 [RCCService.exe 17912] 2.34888 8a34: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 12.307 [RCCService.exe 17912] 
+ 12.308 [RCCService.exe 17912] 2.34888 8a34: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 12.308 [RCCService.exe 17912] 
+ 12.308 [RCCService.exe 17912] 2.34988 8a34: [aglet] StarterPlayer: StarterPlayer.StarterPlayerScripts (StarterPlayerScripts)
+ 12.308 [RCCService.exe 17912] 
+ 12.308 [RCCService.exe 17912] 2.34988 8a34: [aglet] StarterPlayer: StarterPlayer.StarterCharacterScripts (StarterCharacterScripts)
+ 12.309 [RCCService.exe 17912] 
+ 12.309 [RCCService.exe 17912] 2.34988 8a34: [aglet] Workspace children: 3
+ 12.309 [RCCService.exe 17912] 
+ 12.309 [RCCService.exe 17912] 2.35088 8a34: [aglet] diag3 CharacterAutoLoads=true
+ 12.309 [RCCService.exe 17912] 
+ 12.310 [RCCService.exe 17912] 2.35088 8a34: [aglet] diag3 setup done
+ 12.310 [RCCService.exe 17912] 
+ 12.310 [RCCService.exe 17912] 2.35188 8a34: [aglet] diag4 Players.MaxPlayers = 12
+ 12.310 [RCCService.exe 17912] 
+ 12.310 [RCCService.exe 17912] 2.35188 8a34: [aglet] diag4 Players.MaxPlayersInternal = 12
+ 12.311 [RCCService.exe 17912] 
+ 12.311 [RCCService.exe 17912] 2.35188 8a34: [aglet] diag4 Players.PreferredPlayers = 0
+ 12.311 [RCCService.exe 17912] 
+ 12.311 [RCCService.exe 17912] 2.35287 8a34: [aglet] diag4 Players.NumPlayers = 0
+ 12.311 [RCCService.exe 17912] 
+ 12.311 [RCCService.exe 17912] 2.35287 8a34: [aglet] diag4 game.PlaceId = 1
+ 12.312 [RCCService.exe 17912] 
+ 12.312 [RCCService.exe 17912] 2.35287 8a34: [aglet] diag4 game.GameId = GameId is not a valid member of DataModel
+ 12.312 [RCCService.exe 17912] 
+ 12.312 [RCCService.exe 17912] 2.35387 8a34: [aglet] diag4 game.CreatorId = 0
+ 12.312 [RCCService.exe 17912] 
+ 12.312 [RCCService.exe 17912] 2.35387 8a34: [aglet] diag4 game.JobId = 00d7dbe8-d405-4b0c-b9bf-57c4e5190476
+ 12.313 [RCCService.exe 17912] 
+ 12.313 [RCCService.exe 17912] 2.35387 8a34: [aglet] diag4 ns.Port = 0
+ 12.313 [RCCService.exe 17912] 
+ 12.313 [RCCService.exe 17912] 2.35487 8a34: [aglet] diag4 Players.NumPlayers type = number
+ 12.313 [RCCService.exe 17912] 
+ 12.313 [RCCService.exe 17912] 2.35487 8a34: [aglet] diag4 diag5 CharacterAutoLoads now = false
+ 12.313 [RCCService.exe 17912] 
+ 12.314 [RCCService.exe 17912] 2.35487 8a34: NetworkServer:Start
+ 12.314 [RCCService.exe 17912] 
+ 12.336 [RCCService.exe 17912] 2.37780 8a34: Started network server 127.0.0.1|53640
+ 12.336 [RCCService.exe 17912] 
+ 12.842 [RobloxPlayerBeta_patched.exe 18276] 0.03700 1df0: setAssetFolder content
+ 12.842 [RobloxPlayerBeta_patched.exe 18276] 
+ 13.141 [RobloxPlayerBeta_patched.exe 18276] 0.33749 1df0: Info: Exception thrown in loadState Not allowed to add that under settings
+ 13.141 [RobloxPlayerBeta_patched.exe 18276] 
+ 13.141 [RobloxPlayerBeta_patched.exe 18276] INFO: Exception thrown in loadState Not allowed to add that under settings
+ 13.143 [RobloxPlayerBeta_patched.exe 18276] 0.34051 1df0: CrashReporter Start
+ 13.144 [RobloxPlayerBeta_patched.exe 18276] 
+ 13.144 [RobloxPlayerBeta_patched.exe 18276] 0.34051 9f78: WatcherThread Started
+ 13.144 [RobloxPlayerBeta_patched.exe 18276] 
+ 13.145 [RobloxPlayerBeta_patched.exe 18276] 0.34152 1df0: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F1BA1F%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+ 13.145 [RobloxPlayerBeta_patched.exe 18276] 
+ 13.577 [RobloxPlayerBeta_patched.exe 18276] 0.77181 1df0: Error: Important !Loading shader files
+ 13.577 [RobloxPlayerBeta_patched.exe 18276] 
+ 13.577 [RobloxPlayerBeta_patched.exe 18276] ERROR: Important !Loading shader files
+ 13.582 [RobloxPlayerBeta_patched.exe 18276] 0.77780 1df0: Info: Initializing new game
+ 13.583 [RobloxPlayerBeta_patched.exe 18276] 
+ 13.583 [RobloxPlayerBeta_patched.exe 18276] INFO: Initializing new game
+ 13.590 [RobloxPlayerBeta_patched.exe 18276] 0.78479 1df0: account = UA-43420590-13, schedule = 500
+ 13.591 [RobloxPlayerBeta_patched.exe 18276] 
+ 13.591 [RobloxPlayerBeta_patched.exe 18276] : account = UA-43420590-13, schedule = 500
+ 14.087 [RobloxPlayerBeta_patched.exe 18276] 1.28305 7688: NetworkClient:Create
+ 14.087 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.106 [RobloxPlayerBeta_patched.exe 18276] 1.30030 7688: ! Joining game '00d7dbe8-d405-4b0c-b9bf-57c4e5190476' place 1 at 127.0.0.1
+ 14.106 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.106 [RobloxPlayerBeta_patched.exe 18276] : ! Joining game '00d7dbe8-d405-4b0c-b9bf-57c4e5190476' place 1 at 127.0.0.1
+ 14.106 [RobloxPlayerBeta_patched.exe 18276] 1.30130 7688: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+ 14.106 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.107 [RobloxPlayerBeta_patched.exe 18276] 1.30230 7688: Reporting network metric: JoinStart. Time since last metric = 21
+ 14.107 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.141 [RobloxPlayerBeta_patched.exe 18276] 1.33636 7688: Connecting to 127.0.0.1:53640
+ 14.141 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.141 [RobloxPlayerBeta_patched.exe 18276] : Connecting to 127.0.0.1:53640
+ 14.141 [RobloxPlayerBeta_patched.exe 18276] 1.33636 7688: Connecting to server, IP(inet_addr): 16777343 Port: 53640
+ 14.141 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.176 [RobloxPlayerBeta_patched.exe 18276] 1.37142 79f8: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 69
+ 14.176 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.177 [RobloxPlayerBeta_patched.exe 18276] 1.37242 79f8: Connection accepted from 127.0.0.1|53640
+ 14.177 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.177 [RobloxPlayerBeta_patched.exe 18276] : Connection accepted from 127.0.0.1|53640
+ 14.177 [RobloxPlayerBeta_patched.exe 18276] 1.37342 79f8: serverId: 127.0.0.1|53640
+ 14.177 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.178 [RobloxPlayerBeta_patched.exe 18276] 1.37442 79f8: Replicator created for player 127.0.0.1|53640
+ 14.178 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.179 [RobloxPlayerBeta_patched.exe 18276] 1.37442 79f8: Replicator created: 21A20444
+ 14.179 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.194 [RCCService.exe 17912] 4.24329 35f4: NetworkServer:NewIncomingConnection
+ 14.195 [RCCService.exe 17912] 
+ 14.195 [RCCService.exe 17912] 4.24329 35f4: New connection from 127.0.0.1|61933
+ 14.195 [RCCService.exe 17912] 
+ 14.196 [RCCService.exe 17912] 4.24329 35f4: Replicator created for player 127.0.0.1|61933
+ 14.196 [RCCService.exe 17912] 
+ 14.196 [RCCService.exe 17912] 4.24329 35f4: Replicator created: 0FCA5D8C
+ 14.196 [RCCService.exe 17912] 
+ 14.235 [RCCService.exe 17912] 4.27433 35f4: ServerReplicator:processTicket
+ 14.235 [RCCService.exe 17912] 
+ 14.235 [RCCService.exe 17912] 4.27433 35f4: ServerReplicator:processTicket - remoteProtocolVersion = 36
+ 14.235 [RCCService.exe 17912] 
+ 14.235 [RCCService.exe 17912] 4.27433 35f4: ServerReplicator:processTicket - sendTop
+ 14.235 [RCCService.exe 17912] 
+ 14.236 [RCCService.exe 17912] 4.27433 35f4: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 14.236 [RCCService.exe 17912] 
+ 14.236 [RCCService.exe 17912] 4.27433 35f4: ServerReplicator::teachSchema()
+ 14.236 [RCCService.exe 17912] 
+ 14.236 [RCCService.exe 17912] 4.27433 35f4: ServerReplicator:sendTop - begin
+ 14.236 [RCCService.exe 17912] 
+ 14.237 [RCCService.exe 17912] 4.27433 35f4: Player authenticated = 1
+ 14.237 [RCCService.exe 17912] 
+ 14.238 [RCCService.exe 17912] 4.27433 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadata
+ 14.238 [RCCService.exe 17912] 
+ 14.238 [RCCService.exe 17912] 4.27433 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataClass
+ 14.238 [RCCService.exe 17912] 
+ 14.239 [RCCService.exe 17912] 4.27433 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataItem
+ 14.239 [RCCService.exe 17912] 
+ 14.239 [RCCService.exe 17912] 4.27433 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 14.239 [RCCService.exe 17912] 
+ 14.239 [RCCService.exe 17912] 4.27433 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 14.239 [RCCService.exe 17912] 
+ 14.240 [RCCService.exe 17912] 4.27433 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 14.240 [RCCService.exe 17912] 
+ 14.240 [RCCService.exe 17912] 4.27433 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataMember
+ 14.241 [RCCService.exe 17912] 
+ 14.241 [RCCService.exe 17912] 4.29035 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 14.241 [RCCService.exe 17912] 
+ 14.242 [RCCService.exe 17912] 4.29035 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 14.242 [RCCService.exe 17912] 
+ 14.243 [RCCService.exe 17912] 4.29035 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 14.243 [RCCService.exe 17912] 
+ 14.243 [RCCService.exe 17912] 4.29035 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 14.244 [RCCService.exe 17912] 
+ 14.244 [RCCService.exe 17912] 4.29035 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 14.244 [RCCService.exe 17912] 
+ 14.245 [RCCService.exe 17912] 4.29035 35f4: Warning: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 14.245 [RCCService.exe 17912] 
+ 14.245 [RCCService.exe 17912] 4.29035 35f4: Warning: ClassDescriptor failed to learn RenderSettings
+ 14.245 [RCCService.exe 17912] 
+ 14.253 [RCCService.exe 17912] 4.29035 35f4: Warning: Type failed to learn Resolution
+ 14.253 [RCCService.exe 17912] 
+ 14.253 [RCCService.exe 17912] 4.29035 35f4: Warning: Type failed to learn QualityLevel
+ 14.253 [RCCService.exe 17912] 
+ 14.254 [RCCService.exe 17912] 4.29035 35f4: Warning: Type failed to learn Antialiasing
+ 14.254 [RCCService.exe 17912] 
+ 14.254 [RCCService.exe 17912] 4.29035 35f4: Warning: Type failed to learn FramerateManagerMode
+ 14.254 [RCCService.exe 17912] 
+ 14.254 [RCCService.exe 17912] 4.29035 35f4: Warning: Type failed to learn GraphicsMode
+ 14.255 [RCCService.exe 17912] 
+ 14.255 [RCCService.exe 17912] 4.29035 35f4: Warning: Type failed to learn AASamples
+ 14.255 [RCCService.exe 17912] 
+ 14.255 [RCCService.exe 17912] 4.29035 35f4: Time to learn dictionaries = 17.563299 ms
+ 14.256 [RCCService.exe 17912] 
+ 14.260 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadata
+ 14.260 [RCCService.exe 17912] 
+ 14.261 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClass
+ 14.261 [RCCService.exe 17912] 
+ 14.261 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataItem
+ 14.261 [RCCService.exe 17912] 
+ 14.262 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 14.262 [RCCService.exe 17912] 
+ 14.262 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 14.262 [RCCService.exe 17912] 
+ 14.263 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 14.263 [RCCService.exe 17912] 
+ 14.263 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataMember
+ 14.263 [RCCService.exe 17912] 
+ 14.263 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 14.264 [RCCService.exe 17912] 
+ 14.264 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 14.264 [RCCService.exe 17912] 
+ 14.264 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 14.264 [RCCService.exe 17912] 
+ 14.265 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 14.265 [RCCService.exe 17912] 
+ 14.266 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 14.266 [RCCService.exe 17912] 
+ 14.266 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 14.266 [RCCService.exe 17912] 
+ 14.266 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: ClassDescriptor failed to learn RenderSettings
+ 14.266 [RCCService.exe 17912] 
+ 14.267 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: Type failed to learn Resolution
+ 14.267 [RCCService.exe 17912] 
+ 14.267 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: Type failed to learn QualityLevel
+ 14.267 [RCCService.exe 17912] 
+ 14.268 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: Type failed to learn Antialiasing
+ 14.268 [RCCService.exe 17912] 
+ 14.268 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: Type failed to learn FramerateManagerMode
+ 14.268 [RCCService.exe 17912] 
+ 14.269 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: Type failed to learn GraphicsMode
+ 14.269 [RCCService.exe 17912] 
+ 14.269 [RCCService.exe 17912] 4.30537 35f4: [aglet] log: Type failed to learn AASamples
+ 14.269 [RCCService.exe 17912] 
+ 14.276 [RobloxPlayerBeta_patched.exe 18276] 1.47303 1c24: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 14.276 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.277 [RobloxPlayerBeta_patched.exe 18276] 1.47404 1c24: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+ 14.277 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.277 [RobloxPlayerBeta_patched.exe 18276] WARNING: ClassDescriptor failed to learn ThumbnailGenerator
+ 14.283 [RobloxPlayerBeta_patched.exe 18276] 1.48010 1c24: Time to learn dictionaries = 6.792800 ms
+ 14.283 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.313 [RobloxPlayerBeta_patched.exe 18276] 1.50818 9c54: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 135
+ 14.313 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.317 [RCCService.exe 17912] 4.37331 35f4: ServerReplicator:InstallRemotePlayer. UserID: 1
+ 14.317 [RCCService.exe 17912] 
+ 14.318 [RCCService.exe 17912] 4.37331 35f4: [aglet] diag5 PlayerAdded fired, no LoadCharacter call
+ 14.318 [RCCService.exe 17912] 
+ 14.318 [RCCService.exe 17912] 4.37331 35f4: [aglet] diag3 added AGLET userId=1 parent=Players
+ 14.318 [RCCService.exe 17912] 
+ 14.319 [RCCService.exe 17912] 4.37331 35f4: [aglet] player added: AGLET 1
+ 14.319 [RCCService.exe 17912] 
+ 14.320 [RCCService.exe 17912] 4.37331 35f4: [aglet] diag3 ancestry changed, new parent=Players
+ 14.320 [RCCService.exe 17912] 
+ 14.321 [RCCService.exe 17912] 4.37331 35f4: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 14.321 [RCCService.exe 17912] 
+ 14.321 [RCCService.exe 17912] 4.37331 35f4: [aglet] diag3 player property changed: Parent
+ 14.322 [RCCService.exe 17912] 
+ 14.322 [RCCService.exe 17912] 4.37331 35f4: ServerReplicator:InstallRemotePlayer - LoadCharacter
+ 14.322 [RCCService.exe 17912] 
+ 14.326 [RCCService.exe 17912] 4.37331 5ac4: Completed Player's JSON parsing...
+ 14.326 [RCCService.exe 17912] 
+ 14.326 [RCCService.exe 17912] 4.37331 5ac4: loadChatInfoInternal.chatFilterType: blacklist
+ 14.327 [RCCService.exe 17912] 
+ 14.332 [RCCService.exe 17912] 4.38833 35f4: Removing replicator instance: 0FCA5D8C
+ 14.332 [RCCService.exe 17912] 
+ 14.333 [RCCService.exe 17912] 4.38833 35f4: [aglet] diag3 removing AGLET
+ 14.333 [RCCService.exe 17912] 
+ 14.333 [RCCService.exe 17912] 4.38833 35f4: Stack Begin
+Script 'aglet-gameserver', Line 38
+Stack End
+ 14.333 [RCCService.exe 17912] 
+ 14.334 [RCCService.exe 17912] 4.38833 35f4: [aglet] player removing: AGLET
+ 14.334 [RCCService.exe 17912] 
+ 14.334 [RCCService.exe 17912] 4.38833 35f4: [aglet] diag3 ancestry changed, new parent=nil
+ 14.334 [RCCService.exe 17912] 
+ 14.335 [RCCService.exe 17912] 4.38833 35f4: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 14.335 [RCCService.exe 17912] 
+ 14.335 [RCCService.exe 17912] 4.38833 35f4: [aglet] diag3 player property changed: Parent
+ 14.335 [RCCService.exe 17912] 
+ 14.357 [RobloxPlayerBeta_patched.exe 18276] 1.55272 8aa4: Reporting network metric: RemoteActiveDisconnect_AfterLoadFinished. Time since last metric = 43
+ 14.358 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.364 [RobloxPlayerBeta_patched.exe 18276] 1.55866 9d68: Disconnecto from 127.0.0.1|53640: ID_DISCONNECTION_NOTIFICATION
+ 14.365 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.365 [RobloxPlayerBeta_patched.exe 18276] 1.55965 9d68: Disconnect from 127.0.0.1|53640
+ 14.366 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.366 [RobloxPlayerBeta_patched.exe 18276] : Disconnect from 127.0.0.1|53640
+ 14.370 [RobloxPlayerBeta_patched.exe 18276] 1.56558 9d68: Removing replicator instance: 21A20444
+ 14.371 [RobloxPlayerBeta_patched.exe 18276] 
+ 14.372 [RobloxPlayerBeta_patched.exe 18276] 1.56756 9d68: Replicator destroyed: 21A20444
+ 14.372 [RobloxPlayerBeta_patched.exe 18276] 
+ 27.891 [RobloxPlayerBeta_patched.exe 18276] 15.08887 1df0: Client:Disconnect
+ 27.892 [RobloxPlayerBeta_patched.exe 18276] 
+ 27.900 [RobloxPlayerBeta_patched.exe 18276] 15.09694 1df0: Client:Disconnect
+ 27.900 [RobloxPlayerBeta_patched.exe 18276] 
+ 27.919 [RobloxPlayerBeta_patched.exe 18276] 15.11350 1df0: NetworkClient:Remove
+ 27.919 [RobloxPlayerBeta_patched.exe 18276] 
+  9.961 [RCCService.exe 13684] 0.03200 0194: CrashReporter Start
+  9.962 [RCCService.exe 13684] 
+  9.962 [RCCService.exe 13684] 0.03400 0f08: WatcherThread Started
+  9.962 [RCCService.exe 13684] 
+  9.964 [RCCService.exe 13684] 0.03500 0194: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+  9.964 [RCCService.exe 13684] 
+  9.964 [RCCService.exe 13684] 0.03600 0194: setAssetFolder C:\Users\BestComp.cz\Downloads\aglet2\RCCService\RCC2017\Content\
+  9.965 [RCCService.exe 13684] 
+  9.968 [RCCService.exe 13684] 0.03900 0194: Info: Initializing Roblox Web Service
+  9.968 [RCCService.exe 13684] 
+ 10.004 [RCCService.exe 13684] 0.07600 0194: Initializing CrashEvent request, url: http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5FE1612%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+ 10.004 [RCCService.exe 13684] 
+ 10.186 [RCCService.exe 13684] 0.24085 0194: Service Started on port 64991
+ 10.186 [RCCService.exe 13684] 
+ 12.040 [RCCService.exe 13684] 2.09696 2d70: Info: DataModel Loading http://www.aglets.com/asset/place.ashx?id=1
+ 12.041 [RCCService.exe 13684] 
+ 12.041 [RCCService.exe 13684] 2.09796 2d70: Info: DataModel Loading rbxasset://aglet/places/1_1.rbxl
+ 12.041 [RCCService.exe 13684] 
+ 12.058 [RCCService.exe 13684] 2.11504 2d70: NetworkServer:Create
+ 12.058 [RCCService.exe 13684] 
+ 12.075 [RCCService.exe 13684] 2.13211 2d70: [aglet] auth off via method: ok
+ 12.075 [RCCService.exe 13684] 
+ 12.075 [RCCService.exe 13684] 2.13211 2d70: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 12.076 [RCCService.exe 13684] 
+ 12.076 [RCCService.exe 13684] 2.13311 2d70: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 12.076 [RCCService.exe 13684] 
+ 12.077 [RCCService.exe 13684] 2.13311 2d70: [aglet] StarterPlayer: StarterPlayer.StarterPlayerScripts (StarterPlayerScripts)
+ 12.077 [RCCService.exe 13684] 
+ 12.077 [RCCService.exe 13684] 2.13311 2d70: [aglet] StarterPlayer: StarterPlayer.StarterCharacterScripts (StarterCharacterScripts)
+ 12.077 [RCCService.exe 13684] 
+ 12.077 [RCCService.exe 13684] 2.13412 2d70: [aglet] Workspace children: 3
+ 12.077 [RCCService.exe 13684] 
+ 12.078 [RCCService.exe 13684] 2.13412 2d70: [aglet] diag3 CharacterAutoLoads=true
+ 12.078 [RCCService.exe 13684] 
+ 12.078 [RCCService.exe 13684] 2.13512 2d70: [aglet] diag3 setup done
+ 12.078 [RCCService.exe 13684] 
+ 12.079 [RCCService.exe 13684] 2.13512 2d70: [aglet] diag4 Players.MaxPlayers = 12
+ 12.079 [RCCService.exe 13684] 
+ 12.079 [RCCService.exe 13684] 2.13512 2d70: [aglet] diag4 Players.MaxPlayersInternal = 12
+ 12.079 [RCCService.exe 13684] 
+ 12.079 [RCCService.exe 13684] 2.13613 2d70: [aglet] diag4 Players.PreferredPlayers = 0
+ 12.079 [RCCService.exe 13684] 
+ 12.080 [RCCService.exe 13684] 2.13613 2d70: [aglet] diag4 Players.NumPlayers = 0
+ 12.080 [RCCService.exe 13684] 
+ 12.080 [RCCService.exe 13684] 2.13713 2d70: [aglet] diag4 game.PlaceId = 1
+ 12.080 [RCCService.exe 13684] 
+ 12.081 [RCCService.exe 13684] 2.13713 2d70: [aglet] diag4 game.GameId = GameId is not a valid member of DataModel
+ 12.081 [RCCService.exe 13684] 
+ 12.081 [RCCService.exe 13684] 2.13713 2d70: [aglet] diag4 game.CreatorId = 0
+ 12.081 [RCCService.exe 13684] 
+ 12.082 [RCCService.exe 13684] 2.13914 2d70: [aglet] diag4 game.JobId = 184e493e-5f2a-42da-a20b-5d7838e233b4
+ 12.082 [RCCService.exe 13684] 
+ 12.082 [RCCService.exe 13684] 2.13914 2d70: [aglet] diag4 ns.Port = 0
+ 12.082 [RCCService.exe 13684] 
+ 12.083 [RCCService.exe 13684] 2.14014 2d70: [aglet] diag4 Players.NumPlayers type = number
+ 12.083 [RCCService.exe 13684] 
+ 12.083 [RCCService.exe 13684] 2.14014 2d70: [aglet] diag4 diag5 CharacterAutoLoads now = false
+ 12.083 [RCCService.exe 13684] 
+ 12.084 [RCCService.exe 13684] 2.14115 2d70: NetworkServer:Start
+ 12.084 [RCCService.exe 13684] 
+ 12.106 [RCCService.exe 13684] 2.16425 2d70: Started network server 127.0.0.1|53640
+ 12.106 [RCCService.exe 13684] 
+ 12.658 [RobloxPlayerBeta_patched.exe 13620] 0.06000 4560: setAssetFolder content
+ 12.658 [RobloxPlayerBeta_patched.exe 13620] 
+ 12.984 [RobloxPlayerBeta_patched.exe 13620] 0.38422 4560: Info: Exception thrown in loadState Not allowed to add that under settings
+ 12.984 [RobloxPlayerBeta_patched.exe 13620] 
+ 12.984 [RobloxPlayerBeta_patched.exe 13620] INFO: Exception thrown in loadState Not allowed to add that under settings
+ 12.988 [RobloxPlayerBeta_patched.exe 13620] 0.38819 4560: CrashReporter Start
+ 12.988 [RobloxPlayerBeta_patched.exe 13620] 
+ 12.988 [RobloxPlayerBeta_patched.exe 13620] 0.38819 12d0: WatcherThread Started
+ 12.988 [RobloxPlayerBeta_patched.exe 13620] 
+ 12.989 [RobloxPlayerBeta_patched.exe 13620] 0.38819 4560: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F1962B%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+ 12.989 [RobloxPlayerBeta_patched.exe 13620] 
+ 13.397 [RobloxPlayerBeta_patched.exe 13620] 0.79737 4560: Error: Important !Loading shader files
+ 13.398 [RobloxPlayerBeta_patched.exe 13620] 
+ 13.398 [RobloxPlayerBeta_patched.exe 13620] ERROR: Important !Loading shader files
+ 13.401 [RobloxPlayerBeta_patched.exe 13620] 0.80229 4560: Info: Initializing new game
+ 13.401 [RobloxPlayerBeta_patched.exe 13620] 
+ 13.401 [RobloxPlayerBeta_patched.exe 13620] INFO: Initializing new game
+ 13.409 [RobloxPlayerBeta_patched.exe 13620] 0.81135 4560: account = UA-43420590-13, schedule = 500
+ 13.410 [RobloxPlayerBeta_patched.exe 13620] 
+ 13.410 [RobloxPlayerBeta_patched.exe 13620] : account = UA-43420590-13, schedule = 500
+ 13.968 [RobloxPlayerBeta_patched.exe 13620] 1.36981 943c: NetworkClient:Create
+ 13.969 [RobloxPlayerBeta_patched.exe 13620] 
+ 13.989 [RobloxPlayerBeta_patched.exe 13620] 1.38982 943c: ! Joining game '184e493e-5f2a-42da-a20b-5d7838e233b4' place 1 at 127.0.0.1
+ 13.990 [RobloxPlayerBeta_patched.exe 13620] 
+ 13.990 [RobloxPlayerBeta_patched.exe 13620] : ! Joining game '184e493e-5f2a-42da-a20b-5d7838e233b4' place 1 at 127.0.0.1
+ 13.990 [RobloxPlayerBeta_patched.exe 13620] 1.39082 943c: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+ 13.990 [RobloxPlayerBeta_patched.exe 13620] 
+ 13.991 [RobloxPlayerBeta_patched.exe 13620] 1.39182 943c: Reporting network metric: JoinStart. Time since last metric = 22
+ 13.991 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.040 [RobloxPlayerBeta_patched.exe 13620] 1.44277 943c: Connecting to 127.0.0.1:53640
+ 14.041 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.041 [RobloxPlayerBeta_patched.exe 13620] : Connecting to 127.0.0.1:53640
+ 14.041 [RobloxPlayerBeta_patched.exe 13620] 1.44277 943c: Connecting to server, IP(inet_addr): 16777343 Port: 53640
+ 14.041 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.068 [RobloxPlayerBeta_patched.exe 13620] 1.46995 9e10: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 78
+ 14.069 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.069 [RobloxPlayerBeta_patched.exe 13620] 1.47096 9e10: Connection accepted from 127.0.0.1|53640
+ 14.069 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.070 [RobloxPlayerBeta_patched.exe 13620] : Connection accepted from 127.0.0.1|53640
+ 14.070 [RobloxPlayerBeta_patched.exe 13620] 1.47197 9e10: serverId: 127.0.0.1|53640
+ 14.070 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.071 [RobloxPlayerBeta_patched.exe 13620] 1.47297 9e10: Replicator created for player 127.0.0.1|53640
+ 14.072 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.072 [RobloxPlayerBeta_patched.exe 13620] 1.47398 9e10: Replicator created: 21B5E83C
+ 14.072 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.095 [RCCService.exe 13684] 4.15734 331c: NetworkServer:NewIncomingConnection
+ 14.095 [RCCService.exe 13684] 
+ 14.095 [RCCService.exe 13684] 4.15734 331c: New connection from 127.0.0.1|58863
+ 14.096 [RCCService.exe 13684] 
+ 14.097 [RCCService.exe 13684] 4.15734 331c: Replicator created for player 127.0.0.1|58863
+ 14.097 [RCCService.exe 13684] 
+ 14.097 [RCCService.exe 13684] 4.15734 331c: Replicator created: 0F997E5C
+ 14.097 [RCCService.exe 13684] 
+ 14.135 [RCCService.exe 13684] 4.18820 331c: ServerReplicator:processTicket
+ 14.136 [RCCService.exe 13684] 
+ 14.136 [RCCService.exe 13684] 4.18820 331c: ServerReplicator:processTicket - remoteProtocolVersion = 36
+ 14.136 [RCCService.exe 13684] 
+ 14.136 [RCCService.exe 13684] 4.18820 331c: ServerReplicator:processTicket - sendTop
+ 14.137 [RCCService.exe 13684] 
+ 14.137 [RCCService.exe 13684] 4.18820 331c: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 14.137 [RCCService.exe 13684] 
+ 14.137 [RCCService.exe 13684] 4.18820 331c: ServerReplicator::teachSchema()
+ 14.137 [RCCService.exe 13684] 
+ 14.138 [RCCService.exe 13684] 4.18820 331c: ServerReplicator:sendTop - begin
+ 14.138 [RCCService.exe 13684] 
+ 14.138 [RCCService.exe 13684] 4.18820 331c: Player authenticated = 1
+ 14.139 [RCCService.exe 13684] 
+ 14.139 [RCCService.exe 13684] 4.18820 331c: Warning: ClassDescriptor failed to learn ReflectionMetadata
+ 14.139 [RCCService.exe 13684] 
+ 14.140 [RCCService.exe 13684] 4.18820 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataClass
+ 14.140 [RCCService.exe 13684] 
+ 14.140 [RCCService.exe 13684] 4.18820 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataItem
+ 14.140 [RCCService.exe 13684] 
+ 14.141 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 14.141 [RCCService.exe 13684] 
+ 14.142 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 14.142 [RCCService.exe 13684] 
+ 14.142 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 14.143 [RCCService.exe 13684] 
+ 14.143 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataMember
+ 14.143 [RCCService.exe 13684] 
+ 14.143 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 14.144 [RCCService.exe 13684] 
+ 14.144 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 14.144 [RCCService.exe 13684] 
+ 14.144 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 14.145 [RCCService.exe 13684] 
+ 14.145 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 14.145 [RCCService.exe 13684] 
+ 14.146 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 14.146 [RCCService.exe 13684] 
+ 14.146 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 14.146 [RCCService.exe 13684] 
+ 14.147 [RCCService.exe 13684] 4.21067 331c: Warning: ClassDescriptor failed to learn RenderSettings
+ 14.147 [RCCService.exe 13684] 
+ 14.154 [RCCService.exe 13684] 4.21067 331c: Warning: Type failed to learn Resolution
+ 14.154 [RCCService.exe 13684] 
+ 14.155 [RCCService.exe 13684] 4.21067 331c: Warning: Type failed to learn QualityLevel
+ 14.155 [RCCService.exe 13684] 
+ 14.155 [RCCService.exe 13684] 4.21067 331c: Warning: Type failed to learn Antialiasing
+ 14.155 [RCCService.exe 13684] 
+ 14.156 [RCCService.exe 13684] 4.21067 331c: Warning: Type failed to learn FramerateManagerMode
+ 14.156 [RCCService.exe 13684] 
+ 14.156 [RCCService.exe 13684] 4.22560 331c: Warning: Type failed to learn GraphicsMode
+ 14.157 [RCCService.exe 13684] 
+ 14.157 [RCCService.exe 13684] 4.22560 331c: Warning: Type failed to learn AASamples
+ 14.157 [RCCService.exe 13684] 
+ 14.158 [RCCService.exe 13684] 4.22560 331c: Time to learn dictionaries = 19.083000 ms
+ 14.159 [RCCService.exe 13684] 
+ 14.167 [RobloxPlayerBeta_patched.exe 13620] 1.56801 90d4: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 14.167 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.168 [RobloxPlayerBeta_patched.exe 13620] 1.57000 90d4: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+ 14.169 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.169 [RobloxPlayerBeta_patched.exe 13620] WARNING: ClassDescriptor failed to learn ThumbnailGenerator
+ 14.172 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadata
+ 14.172 [RCCService.exe 13684] 
+ 14.173 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClass
+ 14.173 [RCCService.exe 13684] 
+ 14.173 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataItem
+ 14.173 [RCCService.exe 13684] 
+ 14.174 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 14.174 [RCCService.exe 13684] 
+ 14.174 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 14.175 [RCCService.exe 13684] 
+ 14.175 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 14.175 [RCCService.exe 13684] 
+ 14.176 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataMember
+ 14.176 [RCCService.exe 13684] 
+ 14.177 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 14.177 [RCCService.exe 13684] 
+ 14.177 [RobloxPlayerBeta_patched.exe 13620] 1.57798 90d4: Time to learn dictionaries = 9.437400 ms
+ 14.177 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.177 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 14.177 [RCCService.exe 13684] 
+ 14.178 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 14.178 [RCCService.exe 13684] 
+ 14.179 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 14.179 [RCCService.exe 13684] 
+ 14.179 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 14.179 [RCCService.exe 13684] 
+ 14.180 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 14.180 [RCCService.exe 13684] 
+ 14.180 [RCCService.exe 13684] 4.24154 331c: [aglet] log: ClassDescriptor failed to learn RenderSettings
+ 14.181 [RCCService.exe 13684] 
+ 14.181 [RCCService.exe 13684] 4.24154 331c: [aglet] log: Type failed to learn Resolution
+ 14.181 [RCCService.exe 13684] 
+ 14.182 [RCCService.exe 13684] 4.24154 331c: [aglet] log: Type failed to learn QualityLevel
+ 14.182 [RCCService.exe 13684] 
+ 14.182 [RCCService.exe 13684] 4.24154 331c: [aglet] log: Type failed to learn Antialiasing
+ 14.183 [RCCService.exe 13684] 
+ 14.183 [RCCService.exe 13684] 4.24154 331c: [aglet] log: Type failed to learn FramerateManagerMode
+ 14.183 [RCCService.exe 13684] 
+ 14.184 [RCCService.exe 13684] 4.24154 331c: [aglet] log: Type failed to learn GraphicsMode
+ 14.184 [RCCService.exe 13684] 
+ 14.184 [RCCService.exe 13684] 4.24154 331c: [aglet] log: Type failed to learn AASamples
+ 14.184 [RCCService.exe 13684] 
+ 14.204 [RCCService.exe 13684] 4.27240 331c: ServerReplicator:InstallRemotePlayer. UserID: 1
+ 14.204 [RCCService.exe 13684] 
+ 14.204 [RCCService.exe 13684] 4.27240 331c: [aglet] diag5 PlayerAdded fired, no LoadCharacter call
+ 14.205 [RCCService.exe 13684] 
+ 14.205 [RCCService.exe 13684] 4.27240 331c: [aglet] diag3 added AGLET userId=1 parent=Players
+ 14.205 [RCCService.exe 13684] 
+ 14.206 [RCCService.exe 13684] 4.27240 331c: [aglet] player added: AGLET 1
+ 14.206 [RCCService.exe 13684] 
+ 14.207 [RCCService.exe 13684] 4.27240 331c: [aglet] diag3 ancestry changed, new parent=Players
+ 14.207 [RCCService.exe 13684] 
+ 14.208 [RobloxPlayerBeta_patched.exe 13620] 1.60764 943c: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 136
+ 14.208 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.209 [RCCService.exe 13684] 4.27240 331c: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 14.209 [RCCService.exe 13684] 
+ 14.211 [RCCService.exe 13684] 4.27240 331c: [aglet] diag3 player property changed: Parent
+ 14.211 [RCCService.exe 13684] 
+ 14.212 [RCCService.exe 13684] 4.27240 331c: ServerReplicator:InstallRemotePlayer - LoadCharacter
+ 14.212 [RCCService.exe 13684] 
+ 14.216 [RCCService.exe 13684] 4.27240 9e14: Completed Player's JSON parsing...
+ 14.216 [RCCService.exe 13684] 
+ 14.216 [RCCService.exe 13684] 4.27240 9e14: loadChatInfoInternal.chatFilterType: blacklist
+ 14.217 [RCCService.exe 13684] 
+ 14.219 [RCCService.exe 13684] 4.28833 331c: Removing replicator instance: 0F997E5C
+ 14.219 [RCCService.exe 13684] 
+ 14.219 [RCCService.exe 13684] 4.28833 331c: [aglet] diag3 removing AGLET
+ 14.220 [RCCService.exe 13684] 
+ 14.220 [RCCService.exe 13684] 4.28833 331c: Stack Begin
+Script 'aglet-gameserver', Line 38
+Stack End
+ 14.220 [RCCService.exe 13684] 
+ 14.221 [RCCService.exe 13684] 4.28833 331c: [aglet] player removing: AGLET
+ 14.221 [RCCService.exe 13684] 
+ 14.221 [RCCService.exe 13684] 4.28833 331c: [aglet] diag3 ancestry changed, new parent=nil
+ 14.221 [RCCService.exe 13684] 
+ 14.221 [RCCService.exe 13684] 4.28833 331c: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 14.222 [RCCService.exe 13684] 
+ 14.222 [RCCService.exe 13684] 4.28833 331c: [aglet] diag3 player property changed: Parent
+ 14.222 [RCCService.exe 13684] 
+ 14.247 [RobloxPlayerBeta_patched.exe 13620] 1.64744 7b3c: Reporting network metric: RemoteActiveDisconnect_AfterLoadFinished. Time since last metric = 37
+ 14.247 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.256 [RobloxPlayerBeta_patched.exe 13620] 1.65639 7acc: Disconnecto from 127.0.0.1|53640: ID_DISCONNECTION_NOTIFICATION
+ 14.256 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.256 [RobloxPlayerBeta_patched.exe 13620] 1.65639 7acc: Disconnect from 127.0.0.1|53640
+ 14.256 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.257 [RobloxPlayerBeta_patched.exe 13620] : Disconnect from 127.0.0.1|53640
+ 14.262 [RobloxPlayerBeta_patched.exe 13620] 1.66236 7acc: Removing replicator instance: 21B5E83C
+ 14.262 [RobloxPlayerBeta_patched.exe 13620] 
+ 14.264 [RobloxPlayerBeta_patched.exe 13620] 1.66335 7acc: Replicator destroyed: 21B5E83C
+ 14.264 [RobloxPlayerBeta_patched.exe 13620] 
+ 18.898 [RobloxPlayerBeta_patched.exe 13620] 6.29944 4560: Client:Disconnect
+ 18.898 [RobloxPlayerBeta_patched.exe 13620] 
+ 18.907 [RobloxPlayerBeta_patched.exe 13620] 6.30844 4560: Client:Disconnect
+ 18.907 [RobloxPlayerBeta_patched.exe 13620] 
+ 18.916 [RobloxPlayerBeta_patched.exe 13620] 6.31744 4560: NetworkClient:Remove
+ 18.917 [RobloxPlayerBeta_patched.exe 13620] 
+  9.713 [RCCService.exe 27744] 938.25073 71cc: Create DataModel - heartbeat(1)
+  9.713 [RCCService.exe 27744] 
+  9.723 [RCCService.exe 27744] 938.26074 71cc: DataModel created: 0F9B67E4
+  9.723 [RCCService.exe 27744] 
+  9.741 [RCCService.exe 27744] 938.27875 71cc: Info: DataModel Loading http://www.aglets.com/asset/place.ashx?id=4
+  9.741 [RCCService.exe 27744] 
+  9.741 [RCCService.exe 27744] 938.27972 71cc: Info: DataModel Loading rbxasset://aglet/places/4_1.rbxl
+  9.742 [RCCService.exe 27744] 
+  9.757 [RCCService.exe 27744] 938.29675 71cc: Setting place ID 4
+  9.758 [RCCService.exe 27744] 
+  9.759 [RCCService.exe 27744] 938.29773 71cc: NetworkServer:Create
+  9.759 [RCCService.exe 27744] 
+  9.775 [RCCService.exe 27744] 938.31378 71cc: [aglet] auth off via method: ok
+  9.775 [RCCService.exe 27744] 
+  9.775 [RCCService.exe 27744] 938.31378 71cc: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+  9.775 [RCCService.exe 27744] 
+  9.776 [RCCService.exe 27744] 938.31476 71cc: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+  9.776 [RCCService.exe 27744] 
+  9.776 [RCCService.exe 27744] 938.31476 71cc: [aglet] StarterPlayer: StarterPlayer.StarterPlayerScripts (StarterPlayerScripts)
+  9.776 [RCCService.exe 27744] 
+  9.777 [RCCService.exe 27744] 938.31580 71cc: [aglet] StarterPlayer: StarterPlayer.StarterCharacterScripts (StarterCharacterScripts)
+  9.777 [RCCService.exe 27744] 
+  9.777 [RCCService.exe 27744] 938.31677 71cc: [aglet] Workspace children: 3
+  9.778 [RCCService.exe 27744] 
+  9.778 [RCCService.exe 27744] 938.31677 71cc: [aglet] diag3 CharacterAutoLoads=true
+  9.778 [RCCService.exe 27744] 
+  9.779 [RCCService.exe 27744] 938.31775 71cc: [aglet] diag3 setup done
+  9.779 [RCCService.exe 27744] 
+  9.779 [RCCService.exe 27744] 938.31775 71cc: [aglet] diag4 Players.MaxPlayers = 12
+  9.779 [RCCService.exe 27744] 
+  9.779 [RCCService.exe 27744] 938.31879 71cc: [aglet] diag4 Players.MaxPlayersInternal = 12
+  9.780 [RCCService.exe 27744] 
+  9.780 [RCCService.exe 27744] 938.31879 71cc: [aglet] diag4 Players.PreferredPlayers = 0
+  9.780 [RCCService.exe 27744] 
+  9.780 [RCCService.exe 27744] 938.31879 71cc: [aglet] diag4 Players.NumPlayers = 0
+  9.780 [RCCService.exe 27744] 
+  9.780 [RCCService.exe 27744] 938.31976 71cc: [aglet] diag4 game.PlaceId = 4
+  9.781 [RCCService.exe 27744] 
+  9.781 [RCCService.exe 27744] 938.31976 71cc: [aglet] diag4 game.GameId = GameId is not a valid member of DataModel
+  9.781 [RCCService.exe 27744] 
+  9.781 [RCCService.exe 27744] 938.31976 71cc: [aglet] diag4 game.CreatorId = 0
+  9.781 [RCCService.exe 27744] 
+  9.782 [RCCService.exe 27744] 938.32080 71cc: [aglet] diag4 game.JobId = 2515d3bd-80cf-444b-aaa7-9bdb2f70a27d
+  9.782 [RCCService.exe 27744] 
+  9.782 [RCCService.exe 27744] 938.32080 71cc: [aglet] diag4 ns.Port = 0
+  9.782 [RCCService.exe 27744] 
+  9.782 [RCCService.exe 27744] 938.32080 71cc: [aglet] diag4 Players.NumPlayers type = number
+  9.782 [RCCService.exe 27744] 
+  9.783 [RCCService.exe 27744] 938.32178 71cc: NetworkServer:Start
+  9.783 [RCCService.exe 27744] 
+  9.805 [RCCService.exe 27744] 938.34381 71cc: Started network server 127.0.0.1|53640
+  9.805 [RCCService.exe 27744] 
+  9.808 [RCCService.exe 27744] 938.34583 71cc: [aglet] diag6 SetTimeout: ok
+  9.808 [RCCService.exe 27744] 
+ 11.862 [RobloxPlayerBeta_patched.exe 13944] 0.03500 32e4: setAssetFolder content
+ 11.863 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.168 [RobloxPlayerBeta_patched.exe 13944] 0.34018 32e4: Info: Exception thrown in loadState Not allowed to add that under settings
+ 12.168 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.168 [RobloxPlayerBeta_patched.exe 13944] INFO: Exception thrown in loadState Not allowed to add that under settings
+ 12.171 [RobloxPlayerBeta_patched.exe 13944] 0.34320 32e4: CrashReporter Start
+ 12.171 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.171 [RobloxPlayerBeta_patched.exe 13944] 0.34320 330c: WatcherThread Started
+ 12.171 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.172 [RobloxPlayerBeta_patched.exe 13944] 0.34421 32e4: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F1DD4F%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+ 12.172 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.486 [RobloxPlayerBeta_patched.exe 13944] 0.65770 32e4: Error: Important !Loading shader files
+ 12.486 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.486 [RobloxPlayerBeta_patched.exe 13944] ERROR: Important !Loading shader files
+ 12.492 [RobloxPlayerBeta_patched.exe 13944] 0.66371 32e4: Info: Initializing new game
+ 12.492 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.492 [RobloxPlayerBeta_patched.exe 13944] INFO: Initializing new game
+ 12.500 [RobloxPlayerBeta_patched.exe 13944] 0.67271 32e4: account = UA-43420590-13, schedule = 500
+ 12.501 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.501 [RobloxPlayerBeta_patched.exe 13944] : account = UA-43420590-13, schedule = 500
+ 12.501 [RobloxPlayerBeta_patched.exe 13944] 0.67371 32e4: Create DataModel - heartbeat(1)
+ 12.501 [RobloxPlayerBeta_patched.exe 13944] 
+ 12.632 [RobloxPlayerBeta_patched.exe 13944] 0.80435 32e4: DataModel created: 06E196CC
+ 12.632 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.016 [RobloxPlayerBeta_patched.exe 13944] 1.18792 3734: NetworkClient:Create
+ 13.016 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.032 [RobloxPlayerBeta_patched.exe 13944] 1.20461 3734: Setting place ID 4
+ 13.032 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.034 [RobloxPlayerBeta_patched.exe 13944] 1.20661 3734: ! Joining game '2515d3bd-80cf-444b-aaa7-9bdb2f70a27d' place 4 at 127.0.0.1
+ 13.034 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.035 [RobloxPlayerBeta_patched.exe 13944] : ! Joining game '2515d3bd-80cf-444b-aaa7-9bdb2f70a27d' place 4 at 127.0.0.1
+ 13.035 [RobloxPlayerBeta_patched.exe 13944] 1.20762 3734: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+ 13.035 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.035 [RobloxPlayerBeta_patched.exe 13944] 1.20862 3734: Reporting network metric: JoinStart. Time since last metric = 20
+ 13.036 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.066 [RobloxPlayerBeta_patched.exe 13944] 1.23770 3734: Connecting to 127.0.0.1:53640
+ 13.066 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.066 [RobloxPlayerBeta_patched.exe 13944] : Connecting to 127.0.0.1:53640
+ 13.066 [RobloxPlayerBeta_patched.exe 13944] 1.23870 3734: Connecting to server, IP(inet_addr): 16777343 Port: 53640
+ 13.067 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.087 [RobloxPlayerBeta_patched.exe 13944] 1.25975 8c44: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 51
+ 13.087 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.088 [RobloxPlayerBeta_patched.exe 13944] 1.25975 8c44: Connection accepted from 127.0.0.1|53640
+ 13.088 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.088 [RobloxPlayerBeta_patched.exe 13944] : Connection accepted from 127.0.0.1|53640
+ 13.089 [RobloxPlayerBeta_patched.exe 13944] 1.26076 8c44: serverId: 127.0.0.1|53640
+ 13.089 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.091 [RobloxPlayerBeta_patched.exe 13944] 1.26276 8c44: Replicator created for player 127.0.0.1|53640
+ 13.091 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.091 [RobloxPlayerBeta_patched.exe 13944] 1.26377 8c44: Replicator created: 2038DA84
+ 13.091 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.104 [RCCService.exe 27744] 941.64282 948c: NetworkServer:NewIncomingConnection
+ 13.104 [RCCService.exe 27744] 
+ 13.104 [RCCService.exe 27744] 941.64282 948c: New connection from 127.0.0.1|52878
+ 13.104 [RCCService.exe 27744] 
+ 13.105 [RCCService.exe 27744] 941.64380 948c: Replicator created for player 127.0.0.1|52878
+ 13.106 [RCCService.exe 27744] 
+ 13.106 [RCCService.exe 27744] 941.64478 948c: Replicator created: 0F670564
+ 13.106 [RCCService.exe 27744] 
+ 13.107 [RCCService.exe 27744] 941.64478 948c: ServerReplicator:processTicket
+ 13.107 [RCCService.exe 27744] 
+ 13.107 [RCCService.exe 27744] 941.64581 948c: ServerReplicator:processTicket - remoteProtocolVersion = 36
+ 13.107 [RCCService.exe 27744] 
+ 13.107 [RCCService.exe 27744] 941.64581 948c: ServerReplicator:processTicket - sendTop
+ 13.107 [RCCService.exe 27744] 
+ 13.107 [RCCService.exe 27744] 941.64581 948c: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 13.108 [RCCService.exe 27744] 
+ 13.108 [RCCService.exe 27744] 941.64679 948c: ServerReplicator::teachSchema()
+ 13.108 [RCCService.exe 27744] 
+ 13.108 [RCCService.exe 27744] 941.64679 948c: ServerReplicator:sendTop - begin
+ 13.109 [RCCService.exe 27744] 
+ 13.109 [RCCService.exe 27744] 941.64777 948c: Player authenticated = 1
+ 13.110 [RCCService.exe 27744] 
+ 13.135 [RobloxPlayerBeta_patched.exe 13944] 1.30740 651c: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 13.136 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.137 [RobloxPlayerBeta_patched.exe 13944] 1.30840 651c: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+ 13.137 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.137 [RCCService.exe 27744] 941.67572 948c: Warning: ClassDescriptor failed to learn ReflectionMetadata
+ 13.137 [RobloxPlayerBeta_patched.exe 13944] WARNING: ClassDescriptor failed to learn ThumbnailGenerator
+ 13.137 [RCCService.exe 27744] 
+ 13.138 [RCCService.exe 27744] 941.67572 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataClass
+ 13.138 [RCCService.exe 27744] 
+ 13.138 [RCCService.exe 27744] 941.67676 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataItem
+ 13.138 [RCCService.exe 27744] 
+ 13.139 [RCCService.exe 27744] 941.67773 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 13.139 [RCCService.exe 27744] 
+ 13.139 [RCCService.exe 27744] 941.67773 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 13.139 [RCCService.exe 27744] 
+ 13.140 [RCCService.exe 27744] 941.67871 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 13.140 [RCCService.exe 27744] 
+ 13.140 [RCCService.exe 27744] 941.67871 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataMember
+ 13.141 [RCCService.exe 27744] 
+ 13.141 [RCCService.exe 27744] 941.67975 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 13.141 [RCCService.exe 27744] 
+ 13.141 [RCCService.exe 27744] 941.67975 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 13.141 [RCCService.exe 27744] 
+ 13.142 [RCCService.exe 27744] 941.67975 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 13.142 [RCCService.exe 27744] 
+ 13.142 [RCCService.exe 27744] 941.67975 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 13.142 [RCCService.exe 27744] 
+ 13.142 [RCCService.exe 27744] 941.68073 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 13.143 [RCCService.exe 27744] 
+ 13.143 [RCCService.exe 27744] 941.68073 948c: Warning: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 13.143 [RCCService.exe 27744] 
+ 13.143 [RCCService.exe 27744] 941.68170 948c: Warning: ClassDescriptor failed to learn RenderSettings
+ 13.143 [RCCService.exe 27744] 
+ 13.144 [RobloxPlayerBeta_patched.exe 13944] 1.31639 651c: Time to learn dictionaries = 8.304100 ms
+ 13.144 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.151 [RCCService.exe 27744] 941.68970 948c: Warning: Type failed to learn Resolution
+ 13.151 [RCCService.exe 27744] 
+ 13.151 [RCCService.exe 27744] 941.68970 948c: Warning: Type failed to learn QualityLevel
+ 13.152 [RCCService.exe 27744] 
+ 13.152 [RCCService.exe 27744] 941.69073 948c: Warning: Type failed to learn Antialiasing
+ 13.152 [RCCService.exe 27744] 
+ 13.153 [RCCService.exe 27744] 941.69073 948c: Warning: Type failed to learn FramerateManagerMode
+ 13.153 [RCCService.exe 27744] 
+ 13.153 [RCCService.exe 27744] 941.69171 948c: Warning: Type failed to learn GraphicsMode
+ 13.153 [RCCService.exe 27744] 
+ 13.153 [RCCService.exe 27744] 941.69171 948c: Warning: Type failed to learn AASamples
+ 13.153 [RCCService.exe 27744] 
+ 13.154 [RCCService.exe 27744] 941.69171 948c: Time to learn dictionaries = 17.107100 ms
+ 13.154 [RCCService.exe 27744] 
+ 13.154 [RCCService.exe 27744] 941.69324 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadata
+ 13.155 [RCCService.exe 27744] 
+ 13.155 [RCCService.exe 27744] 941.69421 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClass
+ 13.155 [RCCService.exe 27744] 
+ 13.156 [RCCService.exe 27744] 941.69525 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataItem
+ 13.156 [RCCService.exe 27744] 
+ 13.157 [RCCService.exe 27744] 941.69623 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 13.157 [RCCService.exe 27744] 
+ 13.157 [RCCService.exe 27744] 941.69623 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 13.157 [RCCService.exe 27744] 
+ 13.158 [RCCService.exe 27744] 941.69623 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 13.158 [RCCService.exe 27744] 
+ 13.158 [RCCService.exe 27744] 941.69720 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataMember
+ 13.158 [RCCService.exe 27744] 
+ 13.158 [RCCService.exe 27744] 941.69824 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 13.159 [RCCService.exe 27744] 
+ 13.159 [RCCService.exe 27744] 941.69824 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 13.159 [RCCService.exe 27744] 
+ 13.159 [RCCService.exe 27744] 941.69824 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 13.159 [RCCService.exe 27744] 
+ 13.159 [RCCService.exe 27744] 941.69824 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 13.159 [RCCService.exe 27744] 
+ 13.160 [RCCService.exe 27744] 941.69922 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 13.160 [RCCService.exe 27744] 
+ 13.161 [RCCService.exe 27744] 941.69922 948c: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 13.161 [RCCService.exe 27744] 
+ 13.161 [RCCService.exe 27744] 941.70026 948c: [aglet] log: ClassDescriptor failed to learn RenderSettings
+ 13.161 [RCCService.exe 27744] 
+ 13.162 [RCCService.exe 27744] 941.70026 948c: [aglet] log: Type failed to learn Resolution
+ 13.162 [RCCService.exe 27744] 
+ 13.162 [RCCService.exe 27744] 941.70123 948c: [aglet] log: Type failed to learn QualityLevel
+ 13.162 [RCCService.exe 27744] 
+ 13.162 [RCCService.exe 27744] 941.70123 948c: [aglet] log: Type failed to learn Antialiasing
+ 13.162 [RCCService.exe 27744] 
+ 13.163 [RCCService.exe 27744] 941.70123 948c: [aglet] log: Type failed to learn FramerateManagerMode
+ 13.163 [RCCService.exe 27744] 
+ 13.163 [RCCService.exe 27744] 941.70227 948c: [aglet] log: Type failed to learn GraphicsMode
+ 13.163 [RCCService.exe 27744] 
+ 13.163 [RCCService.exe 27744] 941.70227 948c: [aglet] log: Type failed to learn AASamples
+ 13.164 [RCCService.exe 27744] 
+ 13.174 [RobloxPlayerBeta_patched.exe 13944] 1.34633 950c: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 86
+ 13.174 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.197 [RCCService.exe 27744] 941.73639 948c: ServerReplicator:InstallRemotePlayer. UserID: 1
+ 13.197 [RCCService.exe 27744] 
+ 13.197 [RCCService.exe 27744] 941.73639 948c: [aglet] diag3 added AGLET userId=1 parent=Players
+ 13.198 [RCCService.exe 27744] 
+ 13.198 [RCCService.exe 27744] 941.73737 948c: [aglet] player added: AGLET 1
+ 13.198 [RCCService.exe 27744] 
+ 13.199 [RCCService.exe 27744] 941.73834 948c: [aglet] diag3 ancestry changed, new parent=Players
+ 13.199 [RCCService.exe 27744] 
+ 13.200 [RCCService.exe 27744] 941.73938 948c: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 13.201 [RCCService.exe 27744] 
+ 13.203 [RCCService.exe 27744] 941.74237 948c: [aglet] diag3 player property changed: Parent
+ 13.203 [RCCService.exe 27744] 
+ 13.204 [RCCService.exe 27744] 941.74341 948c: ServerReplicator:InstallRemotePlayer - LoadCharacter
+ 13.204 [RCCService.exe 27744] 
+ 13.206 [RCCService.exe 27744] 941.74542 948c: Removing replicator instance: 0F670564
+ 13.206 [RCCService.exe 27744] 
+ 13.207 [RCCService.exe 27744] 941.74542 948c: [aglet] diag3 removing AGLET
+ 13.207 [RCCService.exe 27744] 
+ 13.208 [RCCService.exe 27744] 941.74738 948c: Stack Begin
+Script 'aglet-gameserver', Line 38
+Stack End
+ 13.208 [RCCService.exe 27744] 
+ 13.209 [RCCService.exe 27744] 941.74841 948c: [aglet] player removing: AGLET
+ 13.210 [RCCService.exe 27744] 
+ 13.210 [RCCService.exe 27744] 941.74841 948c: [aglet] diag3 ancestry changed, new parent=nil
+ 13.211 [RCCService.exe 27744] 
+ 13.211 [RCCService.exe 27744] 941.75140 948c: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 13.212 [RCCService.exe 27744] 
+ 13.212 [RCCService.exe 27744] 941.75140 948c: [aglet] diag3 player property changed: Parent
+ 13.213 [RCCService.exe 27744] 
+ 13.214 [RCCService.exe 27744] 941.75342 8bb8: Completed Player's JSON parsing...
+ 13.215 [RCCService.exe 27744] 
+ 13.215 [RCCService.exe 27744] 941.75446 8bb8: loadChatInfoInternal.chatFilterType: blacklist
+ 13.215 [RCCService.exe 27744] 
+ 13.233 [RobloxPlayerBeta_patched.exe 13944] 1.40652 4524: Reporting network metric: RemoteActiveDisconnect_AfterLoadFinished. Time since last metric = 60
+ 13.233 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.240 [RobloxPlayerBeta_patched.exe 13944] 1.41253 2ca8: Disconnecto from 127.0.0.1|53640: ID_DISCONNECTION_NOTIFICATION
+ 13.240 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.240 [RobloxPlayerBeta_patched.exe 13944] 1.41253 2ca8: Disconnect from 127.0.0.1|53640
+ 13.240 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.240 [RobloxPlayerBeta_patched.exe 13944] : Disconnect from 127.0.0.1|53640
+ 13.246 [RobloxPlayerBeta_patched.exe 13944] 1.41853 2ca8: Removing replicator instance: 2038DA84
+ 13.246 [RobloxPlayerBeta_patched.exe 13944] 
+ 13.249 [RobloxPlayerBeta_patched.exe 13944] 1.42054 2ca8: Replicator destroyed: 2038DA84
+ 13.249 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.687 [RobloxPlayerBeta_patched.exe 13944] 11.85995 32e4: closeDataModel - 06E196CC
+ 23.687 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.688 [RobloxPlayerBeta_patched.exe 13944] 11.86196 32e4: Wait returned 1
+ 23.689 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.691 [RobloxPlayerBeta_patched.exe 13944] 11.86397 32e4: Finished waiting on lock
+ 23.691 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.691 [RobloxPlayerBeta_patched.exe 13944] 11.86397 32e4: doCloseDataModel - 06E196CC
+ 23.691 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.691 [RobloxPlayerBeta_patched.exe 13944] 11.86397 32e4: Raising close..
+ 23.692 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.692 [RobloxPlayerBeta_patched.exe 13944] 11.86397 32e4: Client:Disconnect
+ 23.692 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.723 [RobloxPlayerBeta_patched.exe 13944] 11.89610 32e4: Removing all players
+ 23.723 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.723 [RobloxPlayerBeta_patched.exe 13944] 11.89610 32e4: Clearing contents...
+ 23.724 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.724 [RobloxPlayerBeta_patched.exe 13944] 11.89710 32e4: Closing Script Context
+ 23.724 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.729 [RobloxPlayerBeta_patched.exe 13944] 11.90145 32e4: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+ 23.729 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.729 [RobloxPlayerBeta_patched.exe 13944] 11.90145 32e4: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+ 23.729 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.730 [RobloxPlayerBeta_patched.exe 13944] 11.90145 32e4: Clearing World -- 0 Contacts, 0 Joints, 2 Primitives
+ 23.730 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.730 [RobloxPlayerBeta_patched.exe 13944] 11.90145 32e4: Clearing Workspace -- 4 Instances, 2 Parts, 0 Scripts
+ 23.730 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.730 [RobloxPlayerBeta_patched.exe 13944] 11.90245 32e4: Clearing StarterPack -- 1 Instances
+ 23.730 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.730 [RobloxPlayerBeta_patched.exe 13944] 11.90245 32e4: Clearing StarterPlayer -- 41 Instances
+ 23.730 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.731 [RobloxPlayerBeta_patched.exe 13944] 11.90245 32e4: Clearing StarterGui -- 1 Instances
+ 23.731 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.731 [RobloxPlayerBeta_patched.exe 13944] 11.90245 32e4: Clearing CoreGui -- 611 Instances
+ 23.731 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.733 [RobloxPlayerBeta_patched.exe 13944] 11.90544 32e4: Clearing Teams -- 1 Instances
+ 23.733 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.733 [RobloxPlayerBeta_patched.exe 13944] 11.90644 32e4: Clearing ChangeHistoryService -- 0 waypoints
+ 23.733 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 11.90644 32e4: Clearing Lighting -- 1 Instances
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 11.90644 32e4: Clearing JointsService -- 1 Instances
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 11.90644 32e4: Clearing TestService -- 1 Instances
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 11.90744 32e4: Clearing ReplicatedStorage -- 16 Instances
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 11.90744 32e4: Clearing RobloxReplicatedStorage -- 5 Instances
+ 23.734 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.735 [RobloxPlayerBeta_patched.exe 13944] 11.90744 32e4: Clearing ReplicatedFirst -- 1 Instances
+ 23.735 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.735 [RobloxPlayerBeta_patched.exe 13944] 11.90744 32e4: Clearing ChatService -- 53 Instances
+ 23.735 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.735 [RobloxPlayerBeta_patched.exe 13944] 11.90744 32e4: Clearing LocalizationService-- 1 Instances
+ 23.735 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.735 [RobloxPlayerBeta_patched.exe 13944] 11.90843 32e4: Visiting children with unlockParent...
+ 23.735 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.736 [RobloxPlayerBeta_patched.exe 13944] 11.90843 32e4: Removing all Children...
+ 23.736 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.736 [RobloxPlayerBeta_patched.exe 13944] 11.90843 32e4: Client:Disconnect
+ 23.736 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.744 [RobloxPlayerBeta_patched.exe 13944] 11.91741 32e4: Resetting workspace...
+ 23.745 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.745 [RobloxPlayerBeta_patched.exe 13944] 11.91741 32e4: Resetting runService...
+ 23.745 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.745 [RobloxPlayerBeta_patched.exe 13944] 11.91741 32e4: Resetting starterPackService...
+ 23.745 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.745 [RobloxPlayerBeta_patched.exe 13944] 11.91841 32e4: Resetting starterGuiService...
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 11.91841 32e4: Resetting starterPlayerService...
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 11.91841 32e4: Resetting guiRoot...
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 11.91841 32e4: Clearing services...
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 11.91940 32e4: NetworkClient:Remove
+ 23.746 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.747 [RobloxPlayerBeta_patched.exe 13944] 11.92040 32e4: Removing GenericJobs...
+ 23.748 [RobloxPlayerBeta_patched.exe 13944] 
+ 23.748 [RobloxPlayerBeta_patched.exe 13944] 11.92040 32e4: Close DataModel Done!
+ 23.748 [RobloxPlayerBeta_patched.exe 13944] 
+ 38.211 [RobloxPlayerBeta_patched.exe 33424] 0.03500 6050: setAssetFolder content
+ 38.211 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.477 [RobloxPlayerBeta_patched.exe 33424] 0.30176 6050: Info: Exception thrown in loadState Not allowed to add that under settings
+ 38.477 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.477 [RobloxPlayerBeta_patched.exe 33424] INFO: Exception thrown in loadState Not allowed to add that under settings
+ 38.480 [RobloxPlayerBeta_patched.exe 33424] 0.30476 6050: CrashReporter Start
+ 38.480 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.480 [RobloxPlayerBeta_patched.exe 33424] 0.30476 688c: WatcherThread Started
+ 38.480 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.481 [RobloxPlayerBeta_patched.exe 33424] 0.30576 6050: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F34BDC%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+ 38.481 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.781 [RobloxPlayerBeta_patched.exe 33424] 0.60541 6050: Error: Important !Loading shader files
+ 38.782 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.782 [RobloxPlayerBeta_patched.exe 33424] ERROR: Important !Loading shader files
+ 38.784 [RobloxPlayerBeta_patched.exe 33424] 0.60841 6050: Info: Initializing new game
+ 38.784 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.784 [RobloxPlayerBeta_patched.exe 33424] INFO: Initializing new game
+ 38.791 [RobloxPlayerBeta_patched.exe 33424] 0.61641 6050: account = UA-43420590-13, schedule = 500
+ 38.791 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.792 [RobloxPlayerBeta_patched.exe 33424] : account = UA-43420590-13, schedule = 500
+ 38.792 [RobloxPlayerBeta_patched.exe 33424] 0.61741 6050: Create DataModel - heartbeat(1)
+ 38.792 [RobloxPlayerBeta_patched.exe 33424] 
+ 38.922 [RobloxPlayerBeta_patched.exe 33424] 0.74599 6050: DataModel created: 06D5150C
+ 38.922 [RobloxPlayerBeta_patched.exe 33424] 
+ 39.278 [RobloxPlayerBeta_patched.exe 33424] 1.10293 7734: NetworkClient:Create
+ 39.279 [RobloxPlayerBeta_patched.exe 33424] 
+ 39.292 [RobloxPlayerBeta_patched.exe 33424] 1.11795 7734: Setting place ID 4
+ 39.293 [RobloxPlayerBeta_patched.exe 33424] 
+ 39.294 [RobloxPlayerBeta_patched.exe 33424] 1.11895 7734: ! Joining game '2515d3bd-80cf-444b-aaa7-9bdb2f70a27d' place 4 at 127.0.0.1
+ 39.294 [RobloxPlayerBeta_patched.exe 33424] 
+ 39.295 [RobloxPlayerBeta_patched.exe 33424] : ! Joining game '2515d3bd-80cf-444b-aaa7-9bdb2f70a27d' place 4 at 127.0.0.1
+ 39.295 [RobloxPlayerBeta_patched.exe 33424] 1.11995 7734: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+ 39.295 [RobloxPlayerBeta_patched.exe 33424] 
+ 39.296 [RobloxPlayerBeta_patched.exe 33424] 1.12095 7734: Reporting network metric: JoinStart. Time since last metric = 18
+ 39.296 [RobloxPlayerBeta_patched.exe 33424] 
+ 39.326 [RobloxPlayerBeta_patched.exe 33424] 1.15099 7734: Connecting to 127.0.0.1:53640
+ 39.326 [RobloxPlayerBeta_patched.exe 33424] 
+ 39.326 [RobloxPlayerBeta_patched.exe 33424] : Connecting to 127.0.0.1:53640
+ 39.326 [RobloxPlayerBeta_patched.exe 33424] 1.15099 7734: Connecting to server, IP(inet_addr): 16777343 Port: 53640
+ 39.326 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.367 [RobloxPlayerBeta_patched.exe 33424] 3.19169 6050: closeDataModel - 06D5150C
+ 41.368 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.368 [RobloxPlayerBeta_patched.exe 33424] 3.19269 6050: Wait returned 1
+ 41.369 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.369 [RobloxPlayerBeta_patched.exe 33424] 3.19368 6050: Finished waiting on lock
+ 41.370 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.370 [RobloxPlayerBeta_patched.exe 33424] 3.19368 6050: doCloseDataModel - 06D5150C
+ 41.370 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.370 [RobloxPlayerBeta_patched.exe 33424] 3.19368 6050: Raising close..
+ 41.370 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.371 [RobloxPlayerBeta_patched.exe 33424] 3.19468 6050: Reporting network metric: OtherDisconnect_BeforeLoadFinished. Time since last metric = 2072
+ 41.371 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.372 [RobloxPlayerBeta_patched.exe 33424] 3.19567 6050: Client:Disconnect
+ 41.372 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.388 [RobloxPlayerBeta_patched.exe 33424] 3.21265 6050: Removing all players
+ 41.388 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.388 [RobloxPlayerBeta_patched.exe 33424] 3.21265 6050: Clearing contents...
+ 41.389 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.389 [RobloxPlayerBeta_patched.exe 33424] 3.21265 6050: Closing Script Context
+ 41.389 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.393 [RobloxPlayerBeta_patched.exe 33424] 3.21767 6050: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+ 41.394 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.394 [RobloxPlayerBeta_patched.exe 33424] 3.21767 6050: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+ 41.394 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.394 [RobloxPlayerBeta_patched.exe 33424] 3.21868 6050: Clearing World -- 0 Contacts, 0 Joints, 0 Primitives
+ 41.394 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.394 [RobloxPlayerBeta_patched.exe 33424] 3.21868 6050: Clearing Workspace -- 2 Instances, 0 Parts, 0 Scripts
+ 41.395 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.395 [RobloxPlayerBeta_patched.exe 33424] 3.21868 6050: Clearing StarterPack -- 1 Instances
+ 41.395 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.395 [RobloxPlayerBeta_patched.exe 33424] 3.21968 6050: Clearing StarterPlayer -- 1 Instances
+ 41.395 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.395 [RobloxPlayerBeta_patched.exe 33424] 3.21968 6050: Clearing StarterGui -- 1 Instances
+ 41.395 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.395 [RobloxPlayerBeta_patched.exe 33424] 3.21968 6050: Clearing CoreGui -- 631 Instances
+ 41.396 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.397 [RobloxPlayerBeta_patched.exe 33424] 3.22169 6050: Clearing ChangeHistoryService -- 0 waypoints
+ 41.398 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.398 [RobloxPlayerBeta_patched.exe 33424] 3.22270 6050: Clearing Lighting -- 1 Instances
+ 41.398 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.398 [RobloxPlayerBeta_patched.exe 33424] 3.22270 6050: Clearing JointsService -- 1 Instances
+ 41.398 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.398 [RobloxPlayerBeta_patched.exe 33424] 3.22270 6050: Clearing RobloxReplicatedStorage -- 1 Instances
+ 41.398 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.398 [RobloxPlayerBeta_patched.exe 33424] 3.22370 6050: Clearing ReplicatedFirst -- 1 Instances
+ 41.399 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.399 [RobloxPlayerBeta_patched.exe 33424] 3.22370 6050: Clearing ChatService -- 1 Instances
+ 41.399 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.399 [RobloxPlayerBeta_patched.exe 33424] 3.22370 6050: Clearing LocalizationService-- 1 Instances
+ 41.399 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.399 [RobloxPlayerBeta_patched.exe 33424] 3.22370 6050: Visiting children with unlockParent...
+ 41.399 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.399 [RobloxPlayerBeta_patched.exe 33424] 3.22370 6050: Removing all Children...
+ 41.400 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.401 [RobloxPlayerBeta_patched.exe 33424] 3.22571 6050: Client:Disconnect
+ 41.401 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.414 [RobloxPlayerBeta_patched.exe 33424] 3.23877 6050: Resetting workspace...
+ 41.414 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.415 [RobloxPlayerBeta_patched.exe 33424] 3.23877 6050: Resetting runService...
+ 41.415 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.415 [RobloxPlayerBeta_patched.exe 33424] 3.23978 6050: Resetting starterPackService...
+ 41.415 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.415 [RobloxPlayerBeta_patched.exe 33424] 3.23978 6050: Resetting starterGuiService...
+ 41.415 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.415 [RobloxPlayerBeta_patched.exe 33424] 3.23978 6050: Resetting starterPlayerService...
+ 41.416 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.416 [RobloxPlayerBeta_patched.exe 33424] 3.24078 6050: Resetting guiRoot...
+ 41.416 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.416 [RobloxPlayerBeta_patched.exe 33424] 3.24078 6050: Clearing services...
+ 41.417 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.417 [RobloxPlayerBeta_patched.exe 33424] 3.24179 6050: NetworkClient:Remove
+ 41.417 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.418 [RobloxPlayerBeta_patched.exe 33424] 3.24279 6050: Removing GenericJobs...
+ 41.418 [RobloxPlayerBeta_patched.exe 33424] 
+ 41.418 [RobloxPlayerBeta_patched.exe 33424] 3.24279 6050: Close DataModel Done!
+ 41.419 [RobloxPlayerBeta_patched.exe 33424] 
+ 76.725 [RCCService.exe 5952] 0.02100 64a8: CrashReporter Start
+ 76.726 [RCCService.exe 5952] 
+ 76.726 [RCCService.exe 5952] 0.02100 883c: WatcherThread Started
+ 76.726 [RCCService.exe 5952] 
+ 76.727 [RCCService.exe 5952] 0.02300 64a8: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+ 76.728 [RCCService.exe 5952] 
+ 76.728 [RCCService.exe 5952] 0.02400 64a8: setAssetFolder C:\Users\BestComp.cz\Downloads\aglet2\RCCService\RCC2017\Content\
+ 76.728 [RCCService.exe 5952] 
+ 76.730 [RCCService.exe 5952] 0.02600 64a8: Info: Initializing Roblox Web Service
+ 76.730 [RCCService.exe 5952] 
+ 76.776 [RCCService.exe 5952] 0.07300 64a8: Initializing CrashEvent request, url: http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5FC2A5A%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+ 76.776 [RCCService.exe 5952] 
+ 76.952 [RCCService.exe 5952] 0.24741 64a8: Service Started on port 64991
+ 76.952 [RCCService.exe 5952] 
+ 76.955 [RCCService.exe 5952] 0.25041 64a8: Create DataModel - heartbeat(1)
+ 76.956 [RCCService.exe 5952] 
+ 76.965 [RCCService.exe 5952] 0.26040 64a8: DataModel created: 0B15FEA4
+ 76.965 [RCCService.exe 5952] 
+ 77.989 [RCCService.exe 5952] 1.28252 3f8c: Create DataModel - heartbeat(1)
+ 77.989 [RCCService.exe 5952] 
+ 77.993 [RCCService.exe 5952] 1.28651 3f8c: DataModel created: 0F63FDB4
+ 77.993 [RCCService.exe 5952] 
+ 78.010 [RCCService.exe 5952] 1.30551 3f8c: Info: DataModel Loading http://www.aglets.com/asset/place.ashx?id=4
+ 78.010 [RCCService.exe 5952] 
+ 78.011 [RCCService.exe 5952] 1.30652 3f8c: Info: DataModel Loading rbxasset://aglet/places/4_1.rbxl
+ 78.011 [RCCService.exe 5952] 
+ 78.026 [RCCService.exe 5952] 1.32163 3f8c: Setting place ID 4
+ 78.026 [RCCService.exe 5952] 
+ 78.027 [RCCService.exe 5952] 1.32264 3f8c: NetworkServer:Create
+ 78.027 [RCCService.exe 5952] 
+ 78.043 [RCCService.exe 5952] 1.33875 3f8c: [aglet] auth off via method: ok
+ 78.043 [RCCService.exe 5952] 
+ 78.043 [RCCService.exe 5952] 1.33875 3f8c: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 78.044 [RCCService.exe 5952] 
+ 78.044 [RCCService.exe 5952] 1.33976 3f8c: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 78.044 [RCCService.exe 5952] 
+ 78.045 [RCCService.exe 5952] 1.33976 3f8c: [aglet] StarterPlayer: StarterPlayer.StarterPlayerScripts (StarterPlayerScripts)
+ 78.045 [RCCService.exe 5952] 
+ 78.045 [RCCService.exe 5952] 1.34077 3f8c: [aglet] StarterPlayer: StarterPlayer.StarterCharacterScripts (StarterCharacterScripts)
+ 78.045 [RCCService.exe 5952] 
+ 78.045 [RCCService.exe 5952] 1.34077 3f8c: [aglet] Workspace children: 3
+ 78.045 [RCCService.exe 5952] 
+ 78.046 [RCCService.exe 5952] 1.34077 3f8c: [aglet] diag3 CharacterAutoLoads=true
+ 78.046 [RCCService.exe 5952] 
+ 78.047 [RCCService.exe 5952] 1.34278 3f8c: [aglet] diag3 setup done
+ 78.047 [RCCService.exe 5952] 
+ 78.047 [RCCService.exe 5952] 1.34278 3f8c: [aglet] diag4 Players.MaxPlayers = 12
+ 78.048 [RCCService.exe 5952] 
+ 78.048 [RCCService.exe 5952] 1.34379 3f8c: [aglet] diag4 Players.MaxPlayersInternal = 12
+ 78.048 [RCCService.exe 5952] 
+ 78.048 [RCCService.exe 5952] 1.34379 3f8c: [aglet] diag4 Players.PreferredPlayers = 1970302537
+ 78.048 [RCCService.exe 5952] 
+ 78.049 [RCCService.exe 5952] 1.34480 3f8c: [aglet] diag4 Players.NumPlayers = 0
+ 78.049 [RCCService.exe 5952] 
+ 78.049 [RCCService.exe 5952] 1.34480 3f8c: [aglet] diag4 game.PlaceId = 4
+ 78.049 [RCCService.exe 5952] 
+ 78.049 [RCCService.exe 5952] 1.34480 3f8c: [aglet] diag4 game.GameId = GameId is not a valid member of DataModel
+ 78.050 [RCCService.exe 5952] 
+ 78.050 [RCCService.exe 5952] 1.34580 3f8c: [aglet] diag4 game.CreatorId = 0
+ 78.050 [RCCService.exe 5952] 
+ 78.050 [RCCService.exe 5952] 1.34580 3f8c: [aglet] diag4 game.JobId = 20e22c01-9423-4ee0-92ef-16da6eff661b
+ 78.050 [RCCService.exe 5952] 
+ 78.050 [RCCService.exe 5952] 1.34580 3f8c: [aglet] diag4 ns.Port = 0
+ 78.050 [RCCService.exe 5952] 
+ 78.051 [RCCService.exe 5952] 1.34681 3f8c: [aglet] diag4 Players.NumPlayers type = number
+ 78.051 [RCCService.exe 5952] 
+ 78.051 [RCCService.exe 5952] 1.34681 3f8c: NetworkServer:Start
+ 78.051 [RCCService.exe 5952] 
+ 78.074 [RCCService.exe 5952] 1.36998 3f8c: Started network server 127.0.0.1|53640
+ 78.074 [RCCService.exe 5952] 
+ 78.077 [RCCService.exe 5952] 1.37199 3f8c: [aglet] diag6 SetTimeout: ok
+ 78.077 [RCCService.exe 5952] 
+ 79.669 [RobloxPlayerBeta_patched.exe 28592] 0.03900 24f4: setAssetFolder content
+ 79.669 [RobloxPlayerBeta_patched.exe 28592] 
+ 79.943 [RobloxPlayerBeta_patched.exe 28592] 0.31299 24f4: Info: Exception thrown in loadState Not allowed to add that under settings
+ 79.943 [RobloxPlayerBeta_patched.exe 28592] 
+ 79.944 [RobloxPlayerBeta_patched.exe 28592] INFO: Exception thrown in loadState Not allowed to add that under settings
+ 79.946 [RobloxPlayerBeta_patched.exe 28592] 0.31499 24f4: CrashReporter Start
+ 79.946 [RobloxPlayerBeta_patched.exe 28592] 
+ 79.946 [RobloxPlayerBeta_patched.exe 28592] 0.31600 772c: WatcherThread Started
+ 79.946 [RobloxPlayerBeta_patched.exe 28592] 
+ 79.947 [RobloxPlayerBeta_patched.exe 28592] 0.31700 24f4: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5FD4154%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+ 79.947 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.296 [RobloxPlayerBeta_patched.exe 28592] 0.66449 24f4: Error: Important !Loading shader files
+ 80.296 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.296 [RobloxPlayerBeta_patched.exe 28592] ERROR: Important !Loading shader files
+ 80.299 [RobloxPlayerBeta_patched.exe 28592] 0.66746 24f4: Info: Initializing new game
+ 80.299 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.299 [RobloxPlayerBeta_patched.exe 28592] INFO: Initializing new game
+ 80.306 [RobloxPlayerBeta_patched.exe 28592] 0.67439 24f4: account = UA-43420590-13, schedule = 500
+ 80.307 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.307 [RobloxPlayerBeta_patched.exe 28592] : account = UA-43420590-13, schedule = 500
+ 80.307 [RobloxPlayerBeta_patched.exe 28592] 0.67538 24f4: Create DataModel - heartbeat(1)
+ 80.307 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.435 [RobloxPlayerBeta_patched.exe 28592] 0.80438 24f4: DataModel created: 0721E534
+ 80.435 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.813 [RobloxPlayerBeta_patched.exe 28592] 1.18293 9ec4: NetworkClient:Create
+ 80.813 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.829 [RobloxPlayerBeta_patched.exe 28592] 1.19892 9ec4: Setting place ID 4
+ 80.830 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.831 [RobloxPlayerBeta_patched.exe 28592] 1.20008 9ec4: ! Joining game '20e22c01-9423-4ee0-92ef-16da6eff661b' place 4 at 127.0.0.1
+ 80.831 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.831 [RobloxPlayerBeta_patched.exe 28592] : ! Joining game '20e22c01-9423-4ee0-92ef-16da6eff661b' place 4 at 127.0.0.1
+ 80.831 [RobloxPlayerBeta_patched.exe 28592] 1.20109 9ec4: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+ 80.831 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.832 [RobloxPlayerBeta_patched.exe 28592] 1.20109 9ec4: Reporting network metric: JoinStart. Time since last metric = 18
+ 80.832 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.874 [RobloxPlayerBeta_patched.exe 28592] 1.24413 9ec4: Connecting to 127.0.0.1:53640
+ 80.874 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.875 [RobloxPlayerBeta_patched.exe 28592] : Connecting to 127.0.0.1:53640
+ 80.875 [RobloxPlayerBeta_patched.exe 28592] 1.24413 9ec4: Connecting to server, IP(inet_addr): 16777343 Port: 53640
+ 80.875 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.900 [RobloxPlayerBeta_patched.exe 28592] 1.26915 5b74: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 67
+ 80.900 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.901 [RobloxPlayerBeta_patched.exe 28592] 1.27015 5b74: Connection accepted from 127.0.0.1|53640
+ 80.901 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.902 [RobloxPlayerBeta_patched.exe 28592] : Connection accepted from 127.0.0.1|53640
+ 80.902 [RobloxPlayerBeta_patched.exe 28592] 1.27115 5b74: serverId: 127.0.0.1|53640
+ 80.903 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.904 [RobloxPlayerBeta_patched.exe 28592] 1.27215 5b74: Replicator created for player 127.0.0.1|53640
+ 80.904 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.904 [RobloxPlayerBeta_patched.exe 28592] 1.27315 5b74: Replicator created: 219A6014
+ 80.904 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.913 [RCCService.exe 5952] 4.20885 75a8: NetworkServer:NewIncomingConnection
+ 80.913 [RCCService.exe 5952] 
+ 80.914 [RCCService.exe 5952] 4.20885 75a8: New connection from 127.0.0.1|55461
+ 80.914 [RCCService.exe 5952] 
+ 80.915 [RCCService.exe 5952] 4.20985 75a8: Replicator created for player 127.0.0.1|55461
+ 80.915 [RCCService.exe 5952] 
+ 80.915 [RCCService.exe 5952] 4.20985 75a8: Replicator created: 0F88D6E4
+ 80.915 [RCCService.exe 5952] 
+ 80.954 [RCCService.exe 5952] 4.24884 75a8: ServerReplicator:processTicket
+ 80.954 [RCCService.exe 5952] 
+ 80.954 [RCCService.exe 5952] 4.24884 75a8: ServerReplicator:processTicket - remoteProtocolVersion = 36
+ 80.954 [RCCService.exe 5952] 
+ 80.954 [RCCService.exe 5952] 4.24984 75a8: ServerReplicator:processTicket - sendTop
+ 80.955 [RCCService.exe 5952] 
+ 80.955 [RCCService.exe 5952] 4.24984 75a8: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 80.955 [RCCService.exe 5952] 
+ 80.956 [RCCService.exe 5952] 4.25084 75a8: ServerReplicator::teachSchema()
+ 80.956 [RCCService.exe 5952] 
+ 80.956 [RCCService.exe 5952] 4.25084 75a8: ServerReplicator:sendTop - begin
+ 80.956 [RCCService.exe 5952] 
+ 80.956 [RCCService.exe 5952] 4.25184 75a8: Player authenticated = 1
+ 80.957 [RCCService.exe 5952] 
+ 80.957 [RCCService.exe 5952] 4.25184 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadata
+ 80.957 [RCCService.exe 5952] 
+ 80.957 [RCCService.exe 5952] 4.25284 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataClass
+ 80.958 [RCCService.exe 5952] 
+ 80.958 [RCCService.exe 5952] 4.25284 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataItem
+ 80.958 [RCCService.exe 5952] 
+ 80.959 [RCCService.exe 5952] 4.25384 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 80.959 [RCCService.exe 5952] 
+ 80.959 [RCCService.exe 5952] 4.25384 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 80.959 [RCCService.exe 5952] 
+ 80.960 [RCCService.exe 5952] 4.25484 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 80.960 [RCCService.exe 5952] 
+ 80.960 [RCCService.exe 5952] 4.25584 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataMember
+ 80.961 [RCCService.exe 5952] 
+ 80.961 [RCCService.exe 5952] 4.25584 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 80.961 [RCCService.exe 5952] 
+ 80.962 [RCCService.exe 5952] 4.25684 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 80.962 [RCCService.exe 5952] 
+ 80.962 [RCCService.exe 5952] 4.25684 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 80.963 [RCCService.exe 5952] 
+ 80.963 [RCCService.exe 5952] 4.25784 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 80.963 [RCCService.exe 5952] 
+ 80.964 [RCCService.exe 5952] 4.25884 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 80.964 [RCCService.exe 5952] 
+ 80.965 [RCCService.exe 5952] 4.25983 75a8: Warning: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 80.965 [RCCService.exe 5952] 
+ 80.965 [RCCService.exe 5952] 4.26083 75a8: Warning: ClassDescriptor failed to learn RenderSettings
+ 80.966 [RCCService.exe 5952] 
+ 80.972 [RCCService.exe 5952] 4.26683 75a8: Warning: Type failed to learn Resolution
+ 80.972 [RCCService.exe 5952] 
+ 80.973 [RCCService.exe 5952] 4.26683 75a8: Warning: Type failed to learn QualityLevel
+ 80.973 [RCCService.exe 5952] 
+ 80.973 [RCCService.exe 5952] 4.26683 75a8: Warning: Type failed to learn Antialiasing
+ 80.973 [RCCService.exe 5952] 
+ 80.973 [RCCService.exe 5952] 4.26883 75a8: Warning: Type failed to learn FramerateManagerMode
+ 80.974 [RCCService.exe 5952] 
+ 80.974 [RCCService.exe 5952] 4.26883 75a8: Warning: Type failed to learn GraphicsMode
+ 80.974 [RCCService.exe 5952] 
+ 80.974 [RCCService.exe 5952] 4.26883 75a8: Warning: Type failed to learn AASamples
+ 80.974 [RCCService.exe 5952] 
+ 80.975 [RCCService.exe 5952] 4.26983 75a8: Time to learn dictionaries = 18.178400 ms
+ 80.975 [RCCService.exe 5952] 
+ 80.979 [RCCService.exe 5952] 4.27483 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadata
+ 80.980 [RCCService.exe 5952] 
+ 80.980 [RCCService.exe 5952] 4.27583 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClass
+ 80.980 [RCCService.exe 5952] 
+ 80.981 [RCCService.exe 5952] 4.27583 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataItem
+ 80.981 [RCCService.exe 5952] 
+ 80.981 [RCCService.exe 5952] 4.27683 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 80.981 [RCCService.exe 5952] 
+ 80.982 [RobloxPlayerBeta_patched.exe 28592] 1.35213 8170: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 80.982 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.982 [RCCService.exe 5952] 4.27683 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 80.982 [RCCService.exe 5952] 
+ 80.982 [RCCService.exe 5952] 4.27783 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 80.983 [RCCService.exe 5952] 
+ 80.983 [RobloxPlayerBeta_patched.exe 28592] 1.35313 8170: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+ 80.983 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.983 [RCCService.exe 5952] 4.27783 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataMember
+ 80.983 [RobloxPlayerBeta_patched.exe 28592] WARNING: ClassDescriptor failed to learn ThumbnailGenerator
+ 80.984 [RCCService.exe 5952] 
+ 80.984 [RCCService.exe 5952] 4.27883 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 80.984 [RCCService.exe 5952] 
+ 80.985 [RCCService.exe 5952] 4.27983 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 80.985 [RCCService.exe 5952] 
+ 80.985 [RCCService.exe 5952] 4.27983 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 80.985 [RCCService.exe 5952] 
+ 80.985 [RCCService.exe 5952] 4.27983 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 80.985 [RCCService.exe 5952] 
+ 80.986 [RCCService.exe 5952] 4.28083 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 80.986 [RCCService.exe 5952] 
+ 80.986 [RCCService.exe 5952] 4.28183 75a8: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 80.987 [RCCService.exe 5952] 
+ 80.987 [RCCService.exe 5952] 4.28183 75a8: [aglet] log: ClassDescriptor failed to learn RenderSettings
+ 80.987 [RCCService.exe 5952] 
+ 80.987 [RCCService.exe 5952] 4.28183 75a8: [aglet] log: Type failed to learn Resolution
+ 80.987 [RCCService.exe 5952] 
+ 80.988 [RCCService.exe 5952] 4.28283 75a8: [aglet] log: Type failed to learn QualityLevel
+ 80.988 [RCCService.exe 5952] 
+ 80.989 [RCCService.exe 5952] 4.28283 75a8: [aglet] log: Type failed to learn Antialiasing
+ 80.989 [RCCService.exe 5952] 
+ 80.989 [RCCService.exe 5952] 4.28383 75a8: [aglet] log: Type failed to learn FramerateManagerMode
+ 80.989 [RCCService.exe 5952] 
+ 80.989 [RobloxPlayerBeta_patched.exe 28592] 1.36018 8170: Time to learn dictionaries = 7.502600 ms
+ 80.990 [RCCService.exe 5952] 4.28483 75a8: [aglet] log: Type failed to learn GraphicsMode
+ 80.990 [RobloxPlayerBeta_patched.exe 28592] 
+ 80.990 [RCCService.exe 5952] 
+ 80.990 [RCCService.exe 5952] 4.28483 75a8: [aglet] log: Type failed to learn AASamples
+ 80.990 [RCCService.exe 5952] 
+ 81.009 [RCCService.exe 5952] 4.30389 75a8: ServerReplicator:InstallRemotePlayer. UserID: 1
+ 81.009 [RCCService.exe 5952] 
+ 81.009 [RCCService.exe 5952] 4.30389 75a8: [aglet] diag3 added AGLET userId=1 parent=Players
+ 81.010 [RCCService.exe 5952] 
+ 81.010 [RCCService.exe 5952] 4.30489 75a8: [aglet] player added: AGLET 1
+ 81.010 [RCCService.exe 5952] 
+ 81.011 [RCCService.exe 5952] 4.30589 75a8: [aglet] diag3 ancestry changed, new parent=Players
+ 81.011 [RCCService.exe 5952] 
+ 81.011 [RCCService.exe 5952] 4.30689 75a8: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 81.012 [RCCService.exe 5952] 
+ 81.012 [RCCService.exe 5952] 4.30689 75a8: [aglet] diag3 player property changed: Parent
+ 81.012 [RCCService.exe 5952] 
+ 81.013 [RCCService.exe 5952] 4.30789 75a8: ServerReplicator:InstallRemotePlayer - LoadCharacter
+ 81.013 [RCCService.exe 5952] 
+ 81.014 [RCCService.exe 5952] 4.30789 75a8: Removing replicator instance: 0F88D6E4
+ 81.014 [RCCService.exe 5952] 
+ 81.014 [RCCService.exe 5952] 4.30889 75a8: [aglet] diag3 removing AGLET
+ 81.014 [RCCService.exe 5952] 
+ 81.015 [RCCService.exe 5952] 4.30989 75a8: Stack Begin
+Script 'aglet-gameserver', Line 38
+Stack End
+ 81.015 [RCCService.exe 5952] 
+ 81.016 [RCCService.exe 5952] 4.31089 75a8: [aglet] player removing: AGLET
+ 81.016 [RCCService.exe 5952] 
+ 81.016 [RCCService.exe 5952] 4.31089 75a8: [aglet] diag3 ancestry changed, new parent=nil
+ 81.017 [RCCService.exe 5952] 
+ 81.017 [RobloxPlayerBeta_patched.exe 28592] 1.38636 9484: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 116
+ 81.017 [RobloxPlayerBeta_patched.exe 28592] 
+ 81.018 [RCCService.exe 5952] 4.31189 75a8: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 81.018 [RCCService.exe 5952] 
+ 81.018 [RCCService.exe 5952] 4.31289 75a8: [aglet] diag3 player property changed: Parent
+ 81.018 [RCCService.exe 5952] 
+ 81.020 [RCCService.exe 5952] 4.31389 18c8: Completed Player's JSON parsing...
+ 81.020 [RCCService.exe 5952] 
+ 81.020 [RCCService.exe 5952] 4.31489 18c8: loadChatInfoInternal.chatFilterType: blacklist
+ 81.020 [RCCService.exe 5952] 
+ 81.043 [RobloxPlayerBeta_patched.exe 28592] 1.41299 3734: Reporting network metric: RemoteActiveDisconnect_AfterLoadFinished. Time since last metric = 24
+ 81.043 [RobloxPlayerBeta_patched.exe 28592] 
+ 81.053 [RobloxPlayerBeta_patched.exe 28592] 1.42293 8170: Disconnecto from 127.0.0.1|53640: ID_DISCONNECTION_NOTIFICATION
+ 81.054 [RobloxPlayerBeta_patched.exe 28592] 
+ 81.054 [RobloxPlayerBeta_patched.exe 28592] 1.42293 8170: Disconnect from 127.0.0.1|53640
+ 81.054 [RobloxPlayerBeta_patched.exe 28592] 
+ 81.054 [RobloxPlayerBeta_patched.exe 28592] : Disconnect from 127.0.0.1|53640
+ 81.061 [RobloxPlayerBeta_patched.exe 28592] 1.43087 8e00: Removing replicator instance: 219A6014
+ 81.061 [RobloxPlayerBeta_patched.exe 28592] 
+ 81.064 [RobloxPlayerBeta_patched.exe 28592] 1.43286 8e00: Replicator destroyed: 219A6014
+ 81.064 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.851 [RobloxPlayerBeta_patched.exe 28592] 6.22068 24f4: closeDataModel - 0721E534
+ 85.851 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.855 [RobloxPlayerBeta_patched.exe 28592] 6.22568 24f4: Wait returned 1
+ 85.856 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.857 [RobloxPlayerBeta_patched.exe 28592] 6.22769 24f4: Finished waiting on lock
+ 85.857 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.858 [RobloxPlayerBeta_patched.exe 28592] 6.22769 24f4: doCloseDataModel - 0721E534
+ 85.858 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.858 [RobloxPlayerBeta_patched.exe 28592] 6.22769 24f4: Raising close..
+ 85.858 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.858 [RobloxPlayerBeta_patched.exe 28592] 6.22769 24f4: Client:Disconnect
+ 85.858 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.889 [RobloxPlayerBeta_patched.exe 28592] 6.25970 24f4: Removing all players
+ 85.889 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.890 [RobloxPlayerBeta_patched.exe 28592] 6.25970 24f4: Clearing contents...
+ 85.890 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.890 [RobloxPlayerBeta_patched.exe 28592] 6.25970 24f4: Closing Script Context
+ 85.890 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.894 [RobloxPlayerBeta_patched.exe 28592] 6.26370 24f4: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+ 85.895 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.895 [RobloxPlayerBeta_patched.exe 28592] 6.26470 24f4: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+ 85.895 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.895 [RobloxPlayerBeta_patched.exe 28592] 6.26470 24f4: Clearing World -- 0 Contacts, 0 Joints, 2 Primitives
+ 85.895 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.895 [RobloxPlayerBeta_patched.exe 28592] 6.26470 24f4: Clearing Workspace -- 4 Instances, 2 Parts, 0 Scripts
+ 85.895 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.895 [RobloxPlayerBeta_patched.exe 28592] 6.26470 24f4: Clearing StarterPack -- 1 Instances
+ 85.896 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.896 [RobloxPlayerBeta_patched.exe 28592] 6.26570 24f4: Clearing StarterPlayer -- 41 Instances
+ 85.896 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.896 [RobloxPlayerBeta_patched.exe 28592] 6.26570 24f4: Clearing StarterGui -- 1 Instances
+ 85.896 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.896 [RobloxPlayerBeta_patched.exe 28592] 6.26570 24f4: Clearing CoreGui -- 611 Instances
+ 85.897 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.899 [RobloxPlayerBeta_patched.exe 28592] 6.26870 24f4: Clearing Teams -- 1 Instances
+ 85.899 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.899 [RobloxPlayerBeta_patched.exe 28592] 6.26870 24f4: Clearing ChangeHistoryService -- 0 waypoints
+ 85.899 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.900 [RobloxPlayerBeta_patched.exe 28592] 6.26970 24f4: Clearing Lighting -- 1 Instances
+ 85.900 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.900 [RobloxPlayerBeta_patched.exe 28592] 6.26970 24f4: Clearing JointsService -- 1 Instances
+ 85.900 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.900 [RobloxPlayerBeta_patched.exe 28592] 6.26970 24f4: Clearing TestService -- 1 Instances
+ 85.900 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.900 [RobloxPlayerBeta_patched.exe 28592] 6.26970 24f4: Clearing ReplicatedStorage -- 16 Instances
+ 85.900 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 6.26970 24f4: Clearing RobloxReplicatedStorage -- 5 Instances
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 6.27070 24f4: Clearing ReplicatedFirst -- 1 Instances
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 6.27070 24f4: Clearing ChatService -- 53 Instances
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 6.27070 24f4: Clearing LocalizationService-- 1 Instances
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.901 [RobloxPlayerBeta_patched.exe 28592] 6.27070 24f4: Visiting children with unlockParent...
+ 85.902 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.902 [RobloxPlayerBeta_patched.exe 28592] 6.27170 24f4: Removing all Children...
+ 85.902 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.902 [RobloxPlayerBeta_patched.exe 28592] 6.27170 24f4: Client:Disconnect
+ 85.902 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.907 [RobloxPlayerBeta_patched.exe 28592] 6.27671 24f4: Resetting workspace...
+ 85.907 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.907 [RobloxPlayerBeta_patched.exe 28592] 6.27671 24f4: Resetting runService...
+ 85.907 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.907 [RobloxPlayerBeta_patched.exe 28592] 6.27671 24f4: Resetting starterPackService...
+ 85.907 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.907 [RobloxPlayerBeta_patched.exe 28592] 6.27671 24f4: Resetting starterGuiService...
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 6.27771 24f4: Resetting starterPlayerService...
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 6.27771 24f4: Resetting guiRoot...
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 6.27771 24f4: Clearing services...
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 6.27771 24f4: NetworkClient:Remove
+ 85.908 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.909 [RobloxPlayerBeta_patched.exe 28592] 6.27871 24f4: Removing GenericJobs...
+ 85.909 [RobloxPlayerBeta_patched.exe 28592] 
+ 85.909 [RobloxPlayerBeta_patched.exe 28592] 6.27871 24f4: Close DataModel Done!
+ 85.910 [RobloxPlayerBeta_patched.exe 28592] 
+ 11.222 [RCCService.exe 20828] 0.01800 345c: CrashReporter Start
+ 11.223 [RCCService.exe 20828] 
+ 11.223 [RCCService.exe 20828] 0.01800 2438: WatcherThread Started
+ 11.223 [RCCService.exe 20828] 
+ 11.225 [RCCService.exe 20828] 0.02000 345c: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+ 11.225 [RCCService.exe 20828] 
+ 11.225 [RCCService.exe 20828] 0.02100 345c: setAssetFolder C:\Users\BestComp.cz\Downloads\aglet2\RCCService\RCC2017\Content\
+ 11.225 [RCCService.exe 20828] 
+ 11.227 [RCCService.exe 20828] 0.02200 345c: Info: Initializing Roblox Web Service
+ 11.227 [RCCService.exe 20828] 
+ 11.290 [RCCService.exe 20828] 0.08600 345c: Initializing CrashEvent request, url: http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F986E0%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+ 11.290 [RCCService.exe 20828] 
+ 11.380 [RCCService.exe 20828] 0.17255 345c: Service Started on port 64991
+ 11.380 [RCCService.exe 20828] 
+ 11.382 [RCCService.exe 20828] 0.17451 345c: Create DataModel - heartbeat(1)
+ 11.382 [RCCService.exe 20828] 
+ 11.391 [RCCService.exe 20828] 0.18333 345c: DataModel created: 076DF3BC
+ 11.391 [RCCService.exe 20828] 
+ 12.523 [RCCService.exe 20828] 1.31710 0c78: Create DataModel - heartbeat(1)
+ 12.523 [RCCService.exe 20828] 
+ 12.528 [RCCService.exe 20828] 1.32210 0c78: DataModel created: 0F0DCFCC
+ 12.528 [RCCService.exe 20828] 
+ 12.569 [RCCService.exe 20828] 1.36317 0c78: Info: DataModel Loading http://www.aglets.com/asset/place.ashx?id=5
+ 12.569 [RCCService.exe 20828] 
+ 12.570 [RCCService.exe 20828] 1.36417 0c78: Info: DataModel Loading rbxasset://aglet/places/5_1.rbxl
+ 12.570 [RCCService.exe 20828] 
+ 12.584 [RCCService.exe 20828] 1.37819 0c78: Setting place ID 5
+ 12.584 [RCCService.exe 20828] 
+ 12.585 [RCCService.exe 20828] 1.37920 0c78: NetworkServer:Create
+ 12.585 [RCCService.exe 20828] 
+ 12.601 [RCCService.exe 20828] 1.39522 0c78: [aglet] auth off via method: ok
+ 12.601 [RCCService.exe 20828] 
+ 12.602 [RCCService.exe 20828] 1.39522 0c78: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 12.602 [RCCService.exe 20828] 
+ 12.602 [RCCService.exe 20828] 1.39622 0c78: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 12.603 [RCCService.exe 20828] 
+ 12.603 [RCCService.exe 20828] 1.39722 0c78: [aglet] StarterPlayer: StarterPlayer.StarterPlayerScripts (StarterPlayerScripts)
+ 12.603 [RCCService.exe 20828] 
+ 12.603 [RCCService.exe 20828] 1.39722 0c78: [aglet] StarterPlayer: StarterPlayer.StarterCharacterScripts (StarterCharacterScripts)
+ 12.604 [RCCService.exe 20828] 
+ 12.604 [RCCService.exe 20828] 1.39788 0c78: [aglet] Workspace children: 3
+ 12.604 [RCCService.exe 20828] 
+ 12.604 [RCCService.exe 20828] 1.39788 0c78: [aglet] diag3 CharacterAutoLoads=true
+ 12.604 [RCCService.exe 20828] 
+ 12.605 [RCCService.exe 20828] 1.39888 0c78: [aglet] diag3 setup done
+ 12.605 [RCCService.exe 20828] 
+ 12.605 [RCCService.exe 20828] 1.39888 0c78: [aglet] diag4 Players.MaxPlayers = 12
+ 12.605 [RCCService.exe 20828] 
+ 12.605 [RCCService.exe 20828] 1.39888 0c78: [aglet] diag4 Players.MaxPlayersInternal = 12
+ 12.606 [RCCService.exe 20828] 
+ 12.606 [RCCService.exe 20828] 1.39988 0c78: [aglet] diag4 Players.PreferredPlayers = 0
+ 12.606 [RCCService.exe 20828] 
+ 12.606 [RCCService.exe 20828] 1.39988 0c78: [aglet] diag4 Players.NumPlayers = 0
+ 12.606 [RCCService.exe 20828] 
+ 12.606 [RCCService.exe 20828] 1.39988 0c78: [aglet] diag4 game.PlaceId = 5
+ 12.607 [RCCService.exe 20828] 
+ 12.607 [RCCService.exe 20828] 1.40087 0c78: [aglet] diag4 game.GameId = GameId is not a valid member of DataModel
+ 12.607 [RCCService.exe 20828] 
+ 12.607 [RCCService.exe 20828] 1.40087 0c78: [aglet] diag4 game.CreatorId = 0
+ 12.607 [RCCService.exe 20828] 
+ 12.607 [RCCService.exe 20828] 1.40087 0c78: [aglet] diag4 game.JobId = 6f7a7b9b-b5bc-48d6-9f1b-76cbdc7c53e2
+ 12.607 [RCCService.exe 20828] 
+ 12.608 [RCCService.exe 20828] 1.40187 0c78: [aglet] diag4 ns.Port = 0
+ 12.608 [RCCService.exe 20828] 
+ 12.608 [RCCService.exe 20828] 1.40187 0c78: [aglet] diag4 Players.NumPlayers type = number
+ 12.608 [RCCService.exe 20828] 
+ 12.608 [RCCService.exe 20828] 1.40187 0c78: NetworkServer:Start
+ 12.608 [RCCService.exe 20828] 
+ 12.621 [RCCService.exe 20828] 1.41485 0c78: Started network server 127.0.0.1|53640
+ 12.621 [RCCService.exe 20828] 
+ 12.624 [RCCService.exe 20828] 1.41684 0c78: [aglet] diag6 SetTimeout: ok
+ 12.624 [RCCService.exe 20828] 
+ 14.212 [RobloxPlayerBeta_patched.exe 23812] 0.07300 5464: setAssetFolder content
+ 14.212 [RobloxPlayerBeta_patched.exe 23812] 
+ 14.505 [RobloxPlayerBeta_patched.exe 23812] 0.36609 5464: Info: Exception thrown in loadState Not allowed to add that under settings
+ 14.505 [RobloxPlayerBeta_patched.exe 23812] 
+ 14.506 [RobloxPlayerBeta_patched.exe 23812] INFO: Exception thrown in loadState Not allowed to add that under settings
+ 14.508 [RobloxPlayerBeta_patched.exe 23812] 0.36907 5464: CrashReporter Start
+ 14.508 [RobloxPlayerBeta_patched.exe 23812] 
+ 14.508 [RobloxPlayerBeta_patched.exe 23812] 0.36907 7040: WatcherThread Started
+ 14.509 [RobloxPlayerBeta_patched.exe 23812] 
+ 14.509 [RobloxPlayerBeta_patched.exe 23812] 0.37007 5464: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F69306%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+ 14.509 [RobloxPlayerBeta_patched.exe 23812] 
+ 14.908 [RobloxPlayerBeta_patched.exe 23812] 0.76999 5464: Error: Important !Loading shader files
+ 14.908 [RobloxPlayerBeta_patched.exe 23812] 
+ 14.909 [RobloxPlayerBeta_patched.exe 23812] ERROR: Important !Loading shader files
+ 14.914 [RobloxPlayerBeta_patched.exe 23812] 0.77499 5464: Info: Initializing new game
+ 14.914 [RobloxPlayerBeta_patched.exe 23812] 
+ 14.914 [RobloxPlayerBeta_patched.exe 23812] INFO: Initializing new game
+ 14.921 [RobloxPlayerBeta_patched.exe 23812] 0.78299 5464: account = UA-43420590-13, schedule = 500
+ 14.922 [RobloxPlayerBeta_patched.exe 23812] 
+ 14.922 [RobloxPlayerBeta_patched.exe 23812] : account = UA-43420590-13, schedule = 500
+ 14.923 [RobloxPlayerBeta_patched.exe 23812] 0.78399 5464: Create DataModel - heartbeat(1)
+ 14.923 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.046 [RobloxPlayerBeta_patched.exe 23812] 0.90763 5464: DataModel created: 077904DC
+ 15.047 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.382 [RobloxPlayerBeta_patched.exe 23812] 1.24371 05c0: NetworkClient:Create
+ 15.383 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.398 [RobloxPlayerBeta_patched.exe 23812] 1.25966 05c0: Setting place ID 5
+ 15.398 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.399 [RobloxPlayerBeta_patched.exe 23812] 1.26065 05c0: ! Joining game '6f7a7b9b-b5bc-48d6-9f1b-76cbdc7c53e2' place 5 at 127.0.0.1
+ 15.400 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.400 [RobloxPlayerBeta_patched.exe 23812] : ! Joining game '6f7a7b9b-b5bc-48d6-9f1b-76cbdc7c53e2' place 5 at 127.0.0.1
+ 15.400 [RobloxPlayerBeta_patched.exe 23812] 1.26165 05c0: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+ 15.401 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.401 [RobloxPlayerBeta_patched.exe 23812] 1.26165 05c0: Reporting network metric: JoinStart. Time since last metric = 17
+ 15.401 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.445 [RobloxPlayerBeta_patched.exe 23812] 1.30713 05c0: Connecting to 127.0.0.1:53640
+ 15.445 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.445 [RobloxPlayerBeta_patched.exe 23812] : Connecting to 127.0.0.1:53640
+ 15.445 [RobloxPlayerBeta_patched.exe 23812] 1.30713 05c0: Connecting to server, IP(inet_addr): 16777343 Port: 53640
+ 15.445 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.466 [RobloxPlayerBeta_patched.exe 23812] 1.32818 7a38: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 65
+ 15.466 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.467 [RobloxPlayerBeta_patched.exe 23812] 1.32818 7a38: Connection accepted from 127.0.0.1|53640
+ 15.467 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.467 [RobloxPlayerBeta_patched.exe 23812] : Connection accepted from 127.0.0.1|53640
+ 15.467 [RobloxPlayerBeta_patched.exe 23812] 1.32918 7a38: serverId: 127.0.0.1|53640
+ 15.469 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.470 [RobloxPlayerBeta_patched.exe 23812] 1.33119 7a38: Replicator created for player 127.0.0.1|53640
+ 15.470 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.470 [RobloxPlayerBeta_patched.exe 23812] 1.33219 7a38: Replicator created: 2043B1EC
+ 15.470 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.490 [RCCService.exe 20828] 4.28573 4ab0: NetworkServer:NewIncomingConnection
+ 15.490 [RCCService.exe 20828] 
+ 15.491 [RCCService.exe 20828] 4.28573 4ab0: New connection from 127.0.0.1|60429
+ 15.491 [RCCService.exe 20828] 
+ 15.492 [RCCService.exe 20828] 4.28674 4ab0: Replicator created for player 127.0.0.1|60429
+ 15.492 [RCCService.exe 20828] 
+ 15.492 [RCCService.exe 20828] 4.28674 4ab0: Replicator created: 0F44301C
+ 15.492 [RCCService.exe 20828] 
+ 15.530 [RCCService.exe 20828] 4.32497 4ab0: ServerReplicator:processTicket
+ 15.530 [RCCService.exe 20828] 
+ 15.530 [RCCService.exe 20828] 4.32598 4ab0: ServerReplicator:processTicket - remoteProtocolVersion = 36
+ 15.531 [RCCService.exe 20828] 
+ 15.531 [RCCService.exe 20828] 4.32598 4ab0: ServerReplicator:processTicket - sendTop
+ 15.531 [RCCService.exe 20828] 
+ 15.531 [RCCService.exe 20828] 4.32598 4ab0: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 15.531 [RCCService.exe 20828] 
+ 15.532 [RCCService.exe 20828] 4.32698 4ab0: ServerReplicator::teachSchema()
+ 15.532 [RCCService.exe 20828] 
+ 15.532 [RCCService.exe 20828] 4.32698 4ab0: ServerReplicator:sendTop - begin
+ 15.532 [RCCService.exe 20828] 
+ 15.533 [RCCService.exe 20828] 4.32798 4ab0: Player authenticated = 1
+ 15.533 [RCCService.exe 20828] 
+ 15.533 [RCCService.exe 20828] 4.32798 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadata
+ 15.533 [RCCService.exe 20828] 
+ 15.533 [RCCService.exe 20828] 4.32898 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataClass
+ 15.534 [RCCService.exe 20828] 
+ 15.534 [RCCService.exe 20828] 4.32898 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataItem
+ 15.534 [RCCService.exe 20828] 
+ 15.534 [RCCService.exe 20828] 4.32898 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 15.534 [RCCService.exe 20828] 
+ 15.535 [RCCService.exe 20828] 4.32898 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 15.535 [RCCService.exe 20828] 
+ 15.535 [RCCService.exe 20828] 4.32998 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 15.535 [RCCService.exe 20828] 
+ 15.536 [RCCService.exe 20828] 4.32998 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataMember
+ 15.536 [RCCService.exe 20828] 
+ 15.536 [RCCService.exe 20828] 4.33099 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 15.536 [RCCService.exe 20828] 
+ 15.536 [RCCService.exe 20828] 4.33099 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 15.537 [RCCService.exe 20828] 
+ 15.537 [RCCService.exe 20828] 4.33199 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 15.537 [RCCService.exe 20828] 
+ 15.537 [RCCService.exe 20828] 4.33199 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 15.538 [RCCService.exe 20828] 
+ 15.538 [RCCService.exe 20828] 4.33299 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 15.538 [RCCService.exe 20828] 
+ 15.538 [RCCService.exe 20828] 4.33299 4ab0: Warning: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 15.539 [RCCService.exe 20828] 
+ 15.539 [RCCService.exe 20828] 4.33399 4ab0: Warning: ClassDescriptor failed to learn RenderSettings
+ 15.539 [RCCService.exe 20828] 
+ 15.545 [RCCService.exe 20828] 4.34100 4ab0: Warning: Type failed to learn Resolution
+ 15.546 [RCCService.exe 20828] 
+ 15.546 [RCCService.exe 20828] 4.34100 4ab0: Warning: Type failed to learn QualityLevel
+ 15.546 [RCCService.exe 20828] 
+ 15.547 [RCCService.exe 20828] 4.34201 4ab0: Warning: Type failed to learn Antialiasing
+ 15.547 [RCCService.exe 20828] 
+ 15.547 [RCCService.exe 20828] 4.34201 4ab0: Warning: Type failed to learn FramerateManagerMode
+ 15.547 [RCCService.exe 20828] 
+ 15.547 [RCCService.exe 20828] 4.34201 4ab0: Warning: Type failed to learn GraphicsMode
+ 15.547 [RCCService.exe 20828] 
+ 15.548 [RCCService.exe 20828] 4.34301 4ab0: Warning: Type failed to learn AASamples
+ 15.548 [RCCService.exe 20828] 
+ 15.548 [RCCService.exe 20828] 4.34401 4ab0: Time to learn dictionaries = 15.285800 ms
+ 15.548 [RCCService.exe 20828] 
+ 15.552 [RCCService.exe 20828] 4.34802 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadata
+ 15.553 [RCCService.exe 20828] 
+ 15.553 [RCCService.exe 20828] 4.34802 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClass
+ 15.553 [RCCService.exe 20828] 
+ 15.553 [RCCService.exe 20828] 4.34902 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataItem
+ 15.553 [RCCService.exe 20828] 
+ 15.554 [RCCService.exe 20828] 4.34902 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 15.554 [RCCService.exe 20828] 
+ 15.554 [RCCService.exe 20828] 4.34902 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 15.554 [RCCService.exe 20828] 
+ 15.554 [RCCService.exe 20828] 4.34902 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 15.554 [RCCService.exe 20828] 
+ 15.555 [RCCService.exe 20828] 4.34902 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataMember
+ 15.555 [RCCService.exe 20828] 
+ 15.555 [RCCService.exe 20828] 4.35002 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 15.555 [RCCService.exe 20828] 
+ 15.556 [RCCService.exe 20828] 4.35002 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 15.556 [RCCService.exe 20828] 
+ 15.556 [RCCService.exe 20828] 4.35102 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 15.557 [RCCService.exe 20828] 
+ 15.557 [RCCService.exe 20828] 4.35203 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 15.557 [RCCService.exe 20828] 
+ 15.557 [RCCService.exe 20828] 4.35203 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 15.557 [RCCService.exe 20828] 
+ 15.558 [RCCService.exe 20828] 4.35203 4ab0: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 15.558 [RCCService.exe 20828] 
+ 15.558 [RCCService.exe 20828] 4.35303 4ab0: [aglet] log: ClassDescriptor failed to learn RenderSettings
+ 15.558 [RCCService.exe 20828] 
+ 15.559 [RCCService.exe 20828] 4.35303 4ab0: [aglet] log: Type failed to learn Resolution
+ 15.559 [RCCService.exe 20828] 
+ 15.559 [RCCService.exe 20828] 4.35503 4ab0: [aglet] log: Type failed to learn QualityLevel
+ 15.560 [RCCService.exe 20828] 
+ 15.560 [RobloxPlayerBeta_patched.exe 23812] 1.42183 032c: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 15.560 [RCCService.exe 20828] 4.35503 4ab0: [aglet] log: Type failed to learn Antialiasing
+ 15.560 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.561 [RCCService.exe 20828] 
+ 15.561 [RCCService.exe 20828] 4.35603 4ab0: [aglet] log: Type failed to learn FramerateManagerMode
+ 15.561 [RCCService.exe 20828] 
+ 15.561 [RCCService.exe 20828] 4.35703 4ab0: [aglet] log: Type failed to learn GraphicsMode
+ 15.562 [RobloxPlayerBeta_patched.exe 23812] 1.42383 032c: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+ 15.562 [RCCService.exe 20828] 
+ 15.562 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.562 [RobloxPlayerBeta_patched.exe 23812] WARNING: ClassDescriptor failed to learn ThumbnailGenerator
+ 15.562 [RCCService.exe 20828] 4.35703 4ab0: [aglet] log: Type failed to learn AASamples
+ 15.562 [RCCService.exe 20828] 
+ 15.569 [RobloxPlayerBeta_patched.exe 23812] 1.43081 032c: Time to learn dictionaries = 8.478800 ms
+ 15.569 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.596 [RobloxPlayerBeta_patched.exe 23812] 1.45775 05c0: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 129
+ 15.596 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.597 [RCCService.exe 20828] 4.39210 4ab0: ServerReplicator:InstallRemotePlayer. UserID: 1
+ 15.598 [RCCService.exe 20828] 
+ 15.598 [RCCService.exe 20828] 4.39310 4ab0: [aglet] diag3 added AGLET userId=1 parent=Players
+ 15.599 [RCCService.exe 20828] 
+ 15.599 [RCCService.exe 20828] 4.39410 4ab0: [aglet] player added: AGLET 1
+ 15.599 [RCCService.exe 20828] 
+ 15.600 [RCCService.exe 20828] 4.39510 4ab0: [aglet] diag3 ancestry changed, new parent=Players
+ 15.600 [RCCService.exe 20828] 
+ 15.601 [RCCService.exe 20828] 4.39611 4ab0: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 15.601 [RCCService.exe 20828] 
+ 15.602 [RCCService.exe 20828] 4.39711 4ab0: [aglet] diag3 player property changed: Parent
+ 15.602 [RCCService.exe 20828] 
+ 15.603 [RCCService.exe 20828] 4.39811 4ab0: ServerReplicator:InstallRemotePlayer - LoadCharacter
+ 15.603 [RCCService.exe 20828] 
+ 15.603 [RCCService.exe 20828] 4.39811 4ab0: Removing replicator instance: 0F44301C
+ 15.604 [RCCService.exe 20828] 
+ 15.604 [RCCService.exe 20828] 4.39811 4ab0: [aglet] diag3 removing AGLET
+ 15.604 [RCCService.exe 20828] 
+ 15.605 [RCCService.exe 20828] 4.39811 4ab0: Stack Begin
+Script 'aglet-gameserver', Line 38
+Stack End
+ 15.605 [RCCService.exe 20828] 
+ 15.605 [RCCService.exe 20828] 4.39985 4ab0: [aglet] player removing: AGLET
+ 15.606 [RCCService.exe 20828] 
+ 15.606 [RCCService.exe 20828] 4.39985 4ab0: [aglet] diag3 ancestry changed, new parent=nil
+ 15.606 [RCCService.exe 20828] 
+ 15.607 [RCCService.exe 20828] 4.40084 4ab0: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 15.607 [RCCService.exe 20828] 
+ 15.607 [RCCService.exe 20828] 4.40084 4ab0: [aglet] diag3 player property changed: Parent
+ 15.607 [RCCService.exe 20828] 
+ 15.608 [RCCService.exe 20828] 4.40183 1a1c: Completed Player's JSON parsing...
+ 15.609 [RCCService.exe 20828] 
+ 15.609 [RCCService.exe 20828] 4.40282 1a1c: loadChatInfoInternal.chatFilterType: blacklist
+ 15.609 [RCCService.exe 20828] 
+ 15.630 [RobloxPlayerBeta_patched.exe 23812] 1.49168 6b50: Reporting network metric: RemoteActiveDisconnect_AfterLoadFinished. Time since last metric = 33
+ 15.631 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.645 [RobloxPlayerBeta_patched.exe 23812] 1.50744 7d14: Disconnecto from 127.0.0.1|53640: ID_DISCONNECTION_NOTIFICATION
+ 15.646 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.646 [RobloxPlayerBeta_patched.exe 23812] 1.50744 7d14: Disconnect from 127.0.0.1|53640
+ 15.646 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.646 [RobloxPlayerBeta_patched.exe 23812] : Disconnect from 127.0.0.1|53640
+ 15.653 [RobloxPlayerBeta_patched.exe 23812] 1.51548 440c: Removing replicator instance: 2043B1EC
+ 15.653 [RobloxPlayerBeta_patched.exe 23812] 
+ 15.655 [RobloxPlayerBeta_patched.exe 23812] 1.51648 440c: Replicator destroyed: 2043B1EC
+ 15.655 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.795 [RobloxPlayerBeta_patched.exe 23812] 5.65670 5464: closeDataModel - 077904DC
+ 19.795 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.796 [RobloxPlayerBeta_patched.exe 23812] 5.65769 5464: Wait returned 1
+ 19.796 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.799 [RobloxPlayerBeta_patched.exe 23812] 5.66068 5464: Finished waiting on lock
+ 19.799 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.799 [RobloxPlayerBeta_patched.exe 23812] 5.66068 5464: doCloseDataModel - 077904DC
+ 19.800 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.800 [RobloxPlayerBeta_patched.exe 23812] 5.66068 5464: Raising close..
+ 19.800 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.800 [RobloxPlayerBeta_patched.exe 23812] 5.66167 5464: Client:Disconnect
+ 19.800 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.831 [RobloxPlayerBeta_patched.exe 23812] 5.69254 5464: Removing all players
+ 19.831 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.831 [RobloxPlayerBeta_patched.exe 23812] 5.69254 5464: Clearing contents...
+ 19.832 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.832 [RobloxPlayerBeta_patched.exe 23812] 5.69254 5464: Closing Script Context
+ 19.832 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.837 [RobloxPlayerBeta_patched.exe 23812] 5.69752 5464: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+ 19.837 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.837 [RobloxPlayerBeta_patched.exe 23812] 5.69851 5464: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+ 19.837 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.837 [RobloxPlayerBeta_patched.exe 23812] 5.69851 5464: Clearing World -- 0 Contacts, 0 Joints, 2 Primitives
+ 19.838 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.838 [RobloxPlayerBeta_patched.exe 23812] 5.69851 5464: Clearing Workspace -- 4 Instances, 2 Parts, 0 Scripts
+ 19.838 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.838 [RobloxPlayerBeta_patched.exe 23812] 5.70023 5464: Clearing StarterPack -- 1 Instances
+ 19.838 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.839 [RobloxPlayerBeta_patched.exe 23812] 5.70023 5464: Clearing StarterPlayer -- 41 Instances
+ 19.839 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.839 [RobloxPlayerBeta_patched.exe 23812] 5.70023 5464: Clearing StarterGui -- 1 Instances
+ 19.839 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.839 [RobloxPlayerBeta_patched.exe 23812] 5.70123 5464: Clearing CoreGui -- 611 Instances
+ 19.839 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.841 [RobloxPlayerBeta_patched.exe 23812] 5.70324 5464: Clearing Teams -- 1 Instances
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 5.70324 5464: Clearing ChangeHistoryService -- 0 waypoints
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 5.70324 5464: Clearing Lighting -- 1 Instances
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 5.70424 5464: Clearing JointsService -- 1 Instances
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 5.70424 5464: Clearing TestService -- 1 Instances
+ 19.842 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.843 [RobloxPlayerBeta_patched.exe 23812] 5.70424 5464: Clearing ReplicatedStorage -- 16 Instances
+ 19.843 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.843 [RobloxPlayerBeta_patched.exe 23812] 5.70424 5464: Clearing RobloxReplicatedStorage -- 5 Instances
+ 19.843 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.843 [RobloxPlayerBeta_patched.exe 23812] 5.70524 5464: Clearing ReplicatedFirst -- 1 Instances
+ 19.843 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.843 [RobloxPlayerBeta_patched.exe 23812] 5.70524 5464: Clearing ChatService -- 53 Instances
+ 19.843 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.844 [RobloxPlayerBeta_patched.exe 23812] 5.70524 5464: Clearing LocalizationService-- 1 Instances
+ 19.844 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.844 [RobloxPlayerBeta_patched.exe 23812] 5.70524 5464: Visiting children with unlockParent...
+ 19.844 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.844 [RobloxPlayerBeta_patched.exe 23812] 5.70625 5464: Removing all Children...
+ 19.844 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.844 [RobloxPlayerBeta_patched.exe 23812] 5.70625 5464: Client:Disconnect
+ 19.844 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.848 [RobloxPlayerBeta_patched.exe 23812] 5.71026 5464: Resetting workspace...
+ 19.848 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.848 [RobloxPlayerBeta_patched.exe 23812] 5.71026 5464: Resetting runService...
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 5.71026 5464: Resetting starterPackService...
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 5.71026 5464: Resetting starterGuiService...
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 5.71026 5464: Resetting starterPlayerService...
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 5.71126 5464: Resetting guiRoot...
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 5.71126 5464: Clearing services...
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.849 [RobloxPlayerBeta_patched.exe 23812] 5.71126 5464: NetworkClient:Remove
+ 19.850 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.850 [RobloxPlayerBeta_patched.exe 23812] 5.71226 5464: Removing GenericJobs...
+ 19.851 [RobloxPlayerBeta_patched.exe 23812] 
+ 19.851 [RobloxPlayerBeta_patched.exe 23812] 5.71226 5464: Close DataModel Done!
+ 19.851 [RobloxPlayerBeta_patched.exe 23812] 
+ 25.408 [RCCService.exe 376] 0.02000 3aa8: CrashReporter Start
+ 25.408 [RCCService.exe 376] 
+ 25.409 [RCCService.exe 376] 0.02100 0bd0: WatcherThread Started
+ 25.409 [RCCService.exe 376] 
+ 25.411 [RCCService.exe 376] 0.02300 3aa8: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+ 25.411 [RCCService.exe 376] 
+ 25.411 [RCCService.exe 376] 0.02400 3aa8: setAssetFolder C:\Users\BestComp.cz\Downloads\aglet2\RCCService\RCC2017\Content\
+ 25.412 [RCCService.exe 376] 
+ 25.413 [RCCService.exe 376] 0.02600 3aa8: Info: Initializing Roblox Web Service
+ 25.413 [RCCService.exe 376] 
+ 25.478 [RCCService.exe 376] 0.09100 3aa8: Initializing CrashEvent request, url: http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F73217%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+ 25.478 [RCCService.exe 376] 
+ 25.558 [RCCService.exe 376] 0.16221 3aa8: Service Started on port 64991
+ 25.558 [RCCService.exe 376] 
+ 25.559 [RCCService.exe 376] 0.16421 3aa8: Create DataModel - heartbeat(1)
+ 25.560 [RCCService.exe 376] 
+ 25.570 [RCCService.exe 376] 0.17421 3aa8: DataModel created: 0B3ED5A4
+ 25.570 [RCCService.exe 376] 
+ 26.700 [RCCService.exe 376] 1.30501 7f9c: Create DataModel - heartbeat(1)
+ 26.700 [RCCService.exe 376] 
+ 26.705 [RCCService.exe 376] 1.31102 7f9c: DataModel created: 0B5DD094
+ 26.706 [RCCService.exe 376] 
+ 26.747 [RCCService.exe 376] 1.35308 7f9c: Info: DataModel Loading http://www.aglets.com/asset/place.ashx?id=5
+ 26.747 [RCCService.exe 376] 
+ 26.748 [RCCService.exe 376] 1.35408 7f9c: Info: DataModel Loading rbxasset://aglet/places/5_1.rbxl
+ 26.749 [RCCService.exe 376] 
+ 26.762 [RCCService.exe 376] 1.36710 7f9c: Setting place ID 5
+ 26.762 [RCCService.exe 376] 
+ 26.763 [RCCService.exe 376] 1.36810 7f9c: NetworkServer:Create
+ 26.763 [RCCService.exe 376] 
+ 26.778 [RCCService.exe 376] 1.38312 7f9c: [aglet] auth off via method: ok
+ 26.778 [RCCService.exe 376] 
+ 26.778 [RCCService.exe 376] 1.38312 7f9c: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 26.779 [RCCService.exe 376] 
+ 26.779 [RCCService.exe 376] 1.38412 7f9c: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+ 26.780 [RCCService.exe 376] 
+ 26.780 [RCCService.exe 376] 1.38412 7f9c: [aglet] StarterPlayer: StarterPlayer.StarterPlayerScripts (StarterPlayerScripts)
+ 26.780 [RCCService.exe 376] 
+ 26.781 [RCCService.exe 376] 1.38612 7f9c: [aglet] StarterPlayer: StarterPlayer.StarterCharacterScripts (StarterCharacterScripts)
+ 26.781 [RCCService.exe 376] 
+ 26.781 [RCCService.exe 376] 1.38712 7f9c: [aglet] Workspace children: 3
+ 26.782 [RCCService.exe 376] 
+ 26.782 [RCCService.exe 376] 1.38813 7f9c: [aglet] diag3 CharacterAutoLoads=true
+ 26.782 [RCCService.exe 376] 
+ 26.783 [RCCService.exe 376] 1.38813 7f9c: [aglet] diag3 setup done
+ 26.783 [RCCService.exe 376] 
+ 26.783 [RCCService.exe 376] 1.38913 7f9c: [aglet] diag4 Players.MaxPlayers = 12
+ 26.784 [RCCService.exe 376] 
+ 26.784 [RCCService.exe 376] 1.38913 7f9c: [aglet] diag4 Players.MaxPlayersInternal = 12
+ 26.784 [RCCService.exe 376] 
+ 26.784 [RCCService.exe 376] 1.39013 7f9c: [aglet] diag4 Players.PreferredPlayers = 757935405
+ 26.784 [RCCService.exe 376] 
+ 26.785 [RCCService.exe 376] 1.39013 7f9c: [aglet] diag4 Players.NumPlayers = 0
+ 26.785 [RCCService.exe 376] 
+ 26.785 [RCCService.exe 376] 1.39113 7f9c: [aglet] diag4 game.PlaceId = 5
+ 26.785 [RCCService.exe 376] 
+ 26.785 [RCCService.exe 376] 1.39113 7f9c: [aglet] diag4 game.GameId = GameId is not a valid member of DataModel
+ 26.785 [RCCService.exe 376] 
+ 26.786 [RCCService.exe 376] 1.39113 7f9c: [aglet] diag4 game.CreatorId = 0
+ 26.786 [RCCService.exe 376] 
+ 26.786 [RCCService.exe 376] 1.39213 7f9c: [aglet] diag4 game.JobId = 9f83a29a-a3a7-48fc-979e-a364ba84ca1d
+ 26.786 [RCCService.exe 376] 
+ 26.786 [RCCService.exe 376] 1.39213 7f9c: [aglet] diag4 ns.Port = 0
+ 26.786 [RCCService.exe 376] 
+ 26.787 [RCCService.exe 376] 1.39213 7f9c: [aglet] diag4 Players.NumPlayers type = number
+ 26.787 [RCCService.exe 376] 
+ 26.787 [RCCService.exe 376] 1.39213 7f9c: NetworkServer:Start
+ 26.787 [RCCService.exe 376] 
+ 26.810 [RCCService.exe 376] 1.41544 7f9c: Started network server 127.0.0.1|53640
+ 26.810 [RCCService.exe 376] 
+ 26.814 [RCCService.exe 376] 1.41842 7f9c: [aglet] diag6 SetTimeout: ok
+ 26.814 [RCCService.exe 376] 
+ 28.379 [RobloxPlayerBeta_patched.exe 15224] 0.07300 6e24: setAssetFolder content
+ 28.379 [RobloxPlayerBeta_patched.exe 15224] 
+ 28.650 [RobloxPlayerBeta_patched.exe 15224] 0.34188 6e24: Info: Exception thrown in loadState Not allowed to add that under settings
+ 28.650 [RobloxPlayerBeta_patched.exe 15224] 
+ 28.650 [RobloxPlayerBeta_patched.exe 15224] INFO: Exception thrown in loadState Not allowed to add that under settings
+ 28.652 [RobloxPlayerBeta_patched.exe 15224] 0.34486 6e24: CrashReporter Start
+ 28.652 [RobloxPlayerBeta_patched.exe 15224] 
+ 28.652 [RobloxPlayerBeta_patched.exe 15224] 0.34486 07a0: WatcherThread Started
+ 28.652 [RobloxPlayerBeta_patched.exe 15224] 
+ 28.653 [RobloxPlayerBeta_patched.exe 15224] 0.34585 6e24: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F09371%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+ 28.653 [RobloxPlayerBeta_patched.exe 15224] 
+ 28.971 [RobloxPlayerBeta_patched.exe 15224] 0.66470 6e24: Error: Important !Loading shader files
+ 28.971 [RobloxPlayerBeta_patched.exe 15224] 
+ 28.971 [RobloxPlayerBeta_patched.exe 15224] ERROR: Important !Loading shader files
+ 28.973 [RobloxPlayerBeta_patched.exe 15224] 0.66670 6e24: Info: Initializing new game
+ 28.974 [RobloxPlayerBeta_patched.exe 15224] 
+ 28.974 [RobloxPlayerBeta_patched.exe 15224] INFO: Initializing new game
+ 28.981 [RobloxPlayerBeta_patched.exe 15224] 0.67371 6e24: account = UA-43420590-13, schedule = 500
+ 28.981 [RobloxPlayerBeta_patched.exe 15224] 
+ 28.981 [RobloxPlayerBeta_patched.exe 15224] : account = UA-43420590-13, schedule = 500
+ 28.982 [RobloxPlayerBeta_patched.exe 15224] 0.67471 6e24: Create DataModel - heartbeat(1)
+ 28.982 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.113 [RobloxPlayerBeta_patched.exe 15224] 0.80690 6e24: DataModel created: 0763D854
+ 29.113 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.449 [RobloxPlayerBeta_patched.exe 15224] 1.14278 5f54: NetworkClient:Create
+ 29.449 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.466 [RobloxPlayerBeta_patched.exe 15224] 1.15978 5f54: Setting place ID 5
+ 29.466 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.467 [RobloxPlayerBeta_patched.exe 15224] 1.16078 5f54: ! Joining game '9f83a29a-a3a7-48fc-979e-a364ba84ca1d' place 5 at 127.0.0.1
+ 29.467 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.467 [RobloxPlayerBeta_patched.exe 15224] : ! Joining game '9f83a29a-a3a7-48fc-979e-a364ba84ca1d' place 5 at 127.0.0.1
+ 29.468 [RobloxPlayerBeta_patched.exe 15224] 1.16178 5f54: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+ 29.468 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.468 [RobloxPlayerBeta_patched.exe 15224] 1.16178 5f54: Reporting network metric: JoinStart. Time since last metric = 18
+ 29.468 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.512 [RobloxPlayerBeta_patched.exe 15224] 1.20599 5f54: playerConnect connecting to server @ 1.205987 s
+ 29.513 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.513 [RobloxPlayerBeta_patched.exe 15224] 1.20599 5f54: Connecting to localhost:53640
+ 29.513 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.513 [RobloxPlayerBeta_patched.exe 15224] : Connecting to localhost:53640
+ 29.513 [RobloxPlayerBeta_patched.exe 15224] 1.20599 5f54: Connecting to server, IP(inet_addr): 4294967295 Port: 53640
+ 29.513 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.539 [RobloxPlayerBeta_patched.exe 15224] 1.23179 8120: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 69
+ 29.539 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.539 [RobloxPlayerBeta_patched.exe 15224] 1.23179 8120: Connection accepted from 127.0.0.1|53640
+ 29.540 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.541 [RobloxPlayerBeta_patched.exe 15224] : Connection accepted from 127.0.0.1|53640
+ 29.541 [RobloxPlayerBeta_patched.exe 15224] 1.23378 8120: serverId: 127.0.0.1|53640
+ 29.541 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.542 [RobloxPlayerBeta_patched.exe 15224] 1.23477 8120: Replicator created for player 127.0.0.1|53640
+ 29.543 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.543 [RobloxPlayerBeta_patched.exe 15224] 1.23477 8120: Replicator created: 21DBEDD4
+ 29.543 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.546 [RCCService.exe 376] 4.15073 a280: NetworkServer:NewIncomingConnection
+ 29.546 [RCCService.exe 376] 
+ 29.546 [RCCService.exe 376] 4.15073 a280: Server::OnReceive new connection @ 4.150735 s
+ 29.547 [RCCService.exe 376] 
+ 29.547 [RCCService.exe 376] 4.15073 a280: New connection from 127.0.0.1|63783
+ 29.547 [RCCService.exe 376] 
+ 29.548 [RCCService.exe 376] 4.15173 a280: Replicator created for player 127.0.0.1|63783
+ 29.548 [RCCService.exe 376] 
+ 29.548 [RCCService.exe 376] 4.15272 a280: Replicator created: 0FAE2004
+ 29.549 [RCCService.exe 376] 
+ 29.586 [RCCService.exe 376] 4.19049 a280: ServerReplicator:processTicket
+ 29.586 [RCCService.exe 376] 
+ 29.586 [RCCService.exe 376] 4.19049 a280: ServerReplicator:processTicket - remoteProtocolVersion = 36
+ 29.586 [RCCService.exe 376] 
+ 29.587 [RCCService.exe 376] 4.19049 a280: ServerReplicator:processTicket - sendTop
+ 29.587 [RCCService.exe 376] 
+ 29.587 [RCCService.exe 376] 4.19210 a280: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 29.587 [RCCService.exe 376] 
+ 29.587 [RCCService.exe 376] 4.19210 a280: ServerReplicator::teachSchema()
+ 29.587 [RCCService.exe 376] 
+ 29.587 [RCCService.exe 376] 4.19210 a280: ServerReplicator:sendTop - begin
+ 29.588 [RCCService.exe 376] 
+ 29.588 [RCCService.exe 376] 4.19310 a280: addTopReplicationContainers started at 4.193104 s
+ 29.588 [RCCService.exe 376] 
+ 29.588 [RCCService.exe 376] 4.19310 a280: Created JoinDataItem(0x0B69FA34)
+ 29.588 [RCCService.exe 376] 
+ 29.588 [RCCService.exe 376] 4.19310 a280: addTopReplicationContainer for Workspace called @ 4.193104 s
+ 29.588 [RCCService.exe 376] 
+ 29.588 [RCCService.exe 376] 4.19310 a280: addTopReplicationContainer for Workspace ended @ 4.193104 s
+ 29.588 [RCCService.exe 376] 
+ 29.588 [RCCService.exe 376] 4.19310 a280: addTopReplicationContainers JoinDataItem(0x0B69FA34) size 46
+ 29.589 [RCCService.exe 376] 
+ 29.589 [RCCService.exe 376] 4.19410 a280: addTopReplicationContainers ended at 4.194104 s
+ 29.589 [RCCService.exe 376] 
+ 29.589 [RCCService.exe 376] 4.19410 a280: Player authenticated = 1
+ 29.590 [RCCService.exe 376] 
+ 29.590 [RCCService.exe 376] 4.19410 a280: initialSpawnName:
+ 29.590 [RCCService.exe 376] 
+ 29.590 [RCCService.exe 376] 4.19510 a280: Warning: ClassDescriptor failed to learn ReflectionMetadata
+ 29.590 [RCCService.exe 376] 
+ 29.591 [RCCService.exe 376] 4.19510 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataClass
+ 29.591 [RCCService.exe 376] 
+ 29.592 [RCCService.exe 376] 4.19610 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataItem
+ 29.592 [RCCService.exe 376] 
+ 29.592 [RCCService.exe 376] 4.19710 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 29.592 [RCCService.exe 376] 
+ 29.593 [RCCService.exe 376] 4.19810 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 29.593 [RCCService.exe 376] 
+ 29.593 [RCCService.exe 376] 4.19810 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 29.593 [RCCService.exe 376] 
+ 29.594 [RCCService.exe 376] 4.19810 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataMember
+ 29.594 [RCCService.exe 376] 
+ 29.595 [RCCService.exe 376] 4.20010 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 29.595 [RCCService.exe 376] 
+ 29.595 [RCCService.exe 376] 4.20010 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 29.596 [RCCService.exe 376] 
+ 29.596 [RCCService.exe 376] 4.20010 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 29.596 [RCCService.exe 376] 
+ 29.596 [RCCService.exe 376] 4.20110 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 29.597 [RCCService.exe 376] 
+ 29.597 [RCCService.exe 376] 4.20110 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 29.597 [RCCService.exe 376] 
+ 29.598 [RCCService.exe 376] 4.20210 a280: Warning: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 29.598 [RCCService.exe 376] 
+ 29.598 [RCCService.exe 376] 4.20310 a280: Warning: ClassDescriptor failed to learn RenderSettings
+ 29.599 [RCCService.exe 376] 
+ 29.605 [RCCService.exe 376] 4.20910 a280: Warning: Type failed to learn Resolution
+ 29.605 [RCCService.exe 376] 
+ 29.606 [RCCService.exe 376] 4.21010 a280: Warning: Type failed to learn QualityLevel
+ 29.606 [RCCService.exe 376] 
+ 29.606 [RCCService.exe 376] 4.21010 a280: Warning: Type failed to learn Antialiasing
+ 29.606 [RCCService.exe 376] 
+ 29.607 [RCCService.exe 376] 4.21110 a280: Warning: Type failed to learn FramerateManagerMode
+ 29.607 [RCCService.exe 376] 
+ 29.607 [RCCService.exe 376] 4.21110 a280: Warning: Type failed to learn GraphicsMode
+ 29.607 [RCCService.exe 376] 
+ 29.608 [RCCService.exe 376] 4.21210 a280: Warning: Type failed to learn AASamples
+ 29.608 [RCCService.exe 376] 
+ 29.609 [RCCService.exe 376] 4.21311 a280: Time to learn dictionaries = 18.532000 ms
+ 29.609 [RCCService.exe 376] 
+ 29.613 [RCCService.exe 376] 4.21811 a280: JoinDataItem(0x0B69FA34) Finished writing 130 instances
+ 29.613 [RCCService.exe 376] 
+ 29.614 [RCCService.exe 376] 4.21811 a280: 	Time: 4.000252 ms
+ 29.614 [RCCService.exe 376] 
+ 29.614 [RCCService.exe 376] 4.21911 a280: ~JoinDataItem(0x0B69FA34) handled 130 instances over 1 invocations
+ 29.614 [RCCService.exe 376] 
+ 29.614 [RCCService.exe 376] 4.21911 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadata
+ 29.614 [RCCService.exe 376] 
+ 29.615 [RCCService.exe 376] 4.21911 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClass
+ 29.615 [RCCService.exe 376] 
+ 29.615 [RCCService.exe 376] 4.22011 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataItem
+ 29.615 [RCCService.exe 376] 
+ 29.616 [RCCService.exe 376] 4.22011 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClasses
+ 29.616 [RCCService.exe 376] 
+ 29.616 [RCCService.exe 376] 4.22111 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataFunctions
+ 29.616 [RCCService.exe 376] 
+ 29.616 [RCCService.exe 376] 4.22111 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+ 29.617 [RCCService.exe 376] 
+ 29.617 [RCCService.exe 376] 4.22111 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataMember
+ 29.617 [RCCService.exe 376] 
+ 29.617 [RCCService.exe 376] 4.22211 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataProperties
+ 29.617 [RCCService.exe 376] 
+ 29.618 [RCCService.exe 376] 4.22211 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEvents
+ 29.618 [RCCService.exe 376] 
+ 29.619 [RCCService.exe 376] 4.22311 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+ 29.619 [RCCService.exe 376] 
+ 29.619 [RCCService.exe 376] 4.22411 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnums
+ 29.620 [RCCService.exe 376] 
+ 29.620 [RCCService.exe 376] 4.22411 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnum
+ 29.620 [RCCService.exe 376] 
+ 29.620 [RCCService.exe 376] 4.22511 a280: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+ 29.621 [RCCService.exe 376] 
+ 29.621 [RCCService.exe 376] 4.22511 a280: [aglet] log: ClassDescriptor failed to learn RenderSettings
+ 29.621 [RCCService.exe 376] 
+ 29.621 [RCCService.exe 376] 4.22511 a280: [aglet] log: Type failed to learn Resolution
+ 29.621 [RCCService.exe 376] 
+ 29.622 [RCCService.exe 376] 4.22611 a280: [aglet] log: Type failed to learn QualityLevel
+ 29.622 [RCCService.exe 376] 
+ 29.622 [RCCService.exe 376] 4.22611 a280: [aglet] log: Type failed to learn Antialiasing
+ 29.622 [RCCService.exe 376] 
+ 29.623 [RCCService.exe 376] 4.22711 a280: [aglet] log: Type failed to learn FramerateManagerMode
+ 29.623 [RCCService.exe 376] 
+ 29.623 [RobloxPlayerBeta_patched.exe 15224] 1.31634 1fd0: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+ 29.623 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.623 [RCCService.exe 376] 4.22711 a280: [aglet] log: Type failed to learn GraphicsMode
+ 29.624 [RCCService.exe 376] 
+ 29.624 [RCCService.exe 376] 4.22811 a280: [aglet] log: Type failed to learn AASamples
+ 29.624 [RCCService.exe 376] 
+ 29.624 [RobloxPlayerBeta_patched.exe 15224] 1.31734 1fd0: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+ 29.625 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.625 [RobloxPlayerBeta_patched.exe 15224] WARNING: ClassDescriptor failed to learn ThumbnailGenerator
+ 29.631 [RobloxPlayerBeta_patched.exe 15224] 1.32436 1fd0: Time to learn dictionaries = 7.046100 ms
+ 29.631 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.638 [RobloxPlayerBeta_patched.exe 15224] 1.33137 1fd0: addTopReplicationContainers started at 1.331375 s
+ 29.639 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.639 [RobloxPlayerBeta_patched.exe 15224] 1.33137 1fd0: Created JoinDataItem(0x21DEC2A4)
+ 29.639 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.639 [RobloxPlayerBeta_patched.exe 15224] 1.33238 1fd0: addTopReplicationContainer for Workspace called @ 1.332377 s
+ 29.639 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.640 [RobloxPlayerBeta_patched.exe 15224] 1.33238 1fd0: addTopReplicationContainer for Workspace ended @ 1.332377 s
+ 29.640 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.640 [RobloxPlayerBeta_patched.exe 15224] 1.33238 1fd0: addTopReplicationContainers JoinDataItem(0x21DEC2A4) size 0
+ 29.640 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.640 [RobloxPlayerBeta_patched.exe 15224] 1.33338 1fd0: addTopReplicationContainers ended at 1.333380 s
+ 29.640 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.642 [RobloxPlayerBeta_patched.exe 15224] 1.33438 1fd0: JoinDataItem(0x21DEC2A4) Finished writing 3 instances
+ 29.642 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.642 [RobloxPlayerBeta_patched.exe 15224] 1.33538 1fd0: 	Time: 1.002536 ms
+ 29.642 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.642 [RobloxPlayerBeta_patched.exe 15224] 1.33639 1fd0: ~JoinDataItem(0x21DEC2A4) handled 3 instances over 1 invocations
+ 29.642 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.659 [RCCService.exe 376] 4.26411 a280: receiveData bitstream 0B652CB8, read offset 8
+ 29.659 [RCCService.exe 376] 
+ 29.659 [RCCService.exe 376] 4.26411 a280: readItem 5, bitStream 0B652CB8, offset 15
+ 29.660 [RCCService.exe 376] 
+ 29.660 [RCCService.exe 376] 4.26411 a280: readItem 5, bitStream 0B652CB8, offset 151
+ 29.660 [RCCService.exe 376] 
+ 29.660 [RCCService.exe 376] 4.26411 a280: readItem 11, bitStream 0B652CB8, offset 287
+ 29.660 [RCCService.exe 376] 
+ 29.660 [RCCService.exe 376] 4.26411 a280: ServerReplicator:InstallRemotePlayer. UserID: 1
+ 29.661 [RCCService.exe 376] 
+ 29.661 [RCCService.exe 376] 4.26511 a280: [aglet] diag3 added AGLET userId=1 parent=Players
+ 29.661 [RCCService.exe 376] 
+ 29.661 [RCCService.exe 376] 4.26511 a280: [aglet] player added: AGLET 1
+ 29.662 [RCCService.exe 376] 
+ 29.663 [RCCService.exe 376] 4.26711 a280: [aglet] diag3 ancestry changed, new parent=Players
+ 29.663 [RCCService.exe 376] 
+ 29.663 [RCCService.exe 376] 4.26811 a280: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 29.663 [RCCService.exe 376] 
+ 29.664 [RCCService.exe 376] 4.26811 a280: [aglet] diag3 player property changed: Parent
+ 29.665 [RobloxPlayerBeta_patched.exe 15224] 1.35744 51f8: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 125
+ 29.665 [RCCService.exe 376] 
+ 29.665 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.666 [RCCService.exe 376] 4.27111 a280: ServerReplicator:InstallRemotePlayer - LoadCharacter
+ 29.666 [RCCService.exe 376] 
+ 29.667 [RCCService.exe 376] 4.27211 a280: Removing replicator instance: 0FAE2004
+ 29.667 [RCCService.exe 376] 
+ 29.668 [RCCService.exe 376] 4.27311 a280: [aglet] diag3 removing AGLET
+ 29.668 [RCCService.exe 376] 
+ 29.669 [RCCService.exe 376] 4.27311 a280: Stack Begin
+Script 'aglet-gameserver', Line 38
+Stack End
+ 29.669 [RCCService.exe 376] 
+ 29.669 [RCCService.exe 376] 4.27411 a280: [aglet] player removing: AGLET
+ 29.670 [RCCService.exe 376] 
+ 29.670 [RCCService.exe 376] 4.27511 a280: [aglet] diag3 ancestry changed, new parent=nil
+ 29.670 [RCCService.exe 376] 
+ 29.671 [RCCService.exe 376] 4.27511 a280: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+ 29.671 [RCCService.exe 376] 
+ 29.671 [RCCService.exe 376] 4.27611 a280: [aglet] diag3 player property changed: Parent
+ 29.671 [RCCService.exe 376] 
+ 29.672 [RCCService.exe 376] 4.27611 2154: Completed Player's JSON parsing...
+ 29.672 [RCCService.exe 376] 
+ 29.673 [RCCService.exe 376] 4.27711 2154: loadChatInfoInternal.chatFilterType: blacklist
+ 29.673 [RCCService.exe 376] 
+ 29.692 [RobloxPlayerBeta_patched.exe 15224] 1.38551 1224: Reporting network metric: RemoteActiveDisconnect_AfterLoadFinished. Time since last metric = 26
+ 29.692 [RCCService.exe 376] 4.29801 263c: Raknet: connection lost
+ 29.692 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.692 [RCCService.exe 376] 
+ 29.692 [RobloxPlayerBeta_patched.exe 15224] 1.38551 1224: Raknet: connection lost
+ 29.693 [RCCService.exe 376] 4.29801 263c: Raknet: connection lost: connectMode: 1, timeMS:228470995, connectionTime 228470827
+ 29.693 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.693 [RCCService.exe 376] 
+ 29.693 [RobloxPlayerBeta_patched.exe 15224] 1.38651 1224: Raknet: connection lost: connectMode: 3, timeMS:228470995, connectionTime 228470827
+ 29.694 [RCCService.exe 376] 4.29902 263c: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+ 29.694 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.694 [RCCService.exe 376] 
+ 29.694 [RobloxPlayerBeta_patched.exe 15224] 1.38752 1224: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+ 29.694 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.696 [RobloxPlayerBeta_patched.exe 15224] 1.38952 6394: Disconnecto from 127.0.0.1|53640: ID_DISCONNECTION_NOTIFICATION
+ 29.697 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.697 [RobloxPlayerBeta_patched.exe 15224] 1.39052 6394: Disconnect from 127.0.0.1|53640
+ 29.697 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.697 [RobloxPlayerBeta_patched.exe 15224] : Disconnect from 127.0.0.1|53640
+ 29.702 [RobloxPlayerBeta_patched.exe 15224] 1.39554 6394: Removing replicator instance: 21DBEDD4
+ 29.702 [RobloxPlayerBeta_patched.exe 15224] 
+ 29.704 [RobloxPlayerBeta_patched.exe 15224] 1.39754 6394: Replicator destroyed: 21DBEDD4
+ 29.704 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.145 [RobloxPlayerBeta_patched.exe 15224] 6.83867 6e24: closeDataModel - 0763D854
+ 35.145 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.146 [RobloxPlayerBeta_patched.exe 15224] 6.84068 6e24: Wait returned 1
+ 35.147 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.148 [RobloxPlayerBeta_patched.exe 15224] 6.84268 6e24: Finished waiting on lock
+ 35.149 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.149 [RobloxPlayerBeta_patched.exe 15224] 6.84268 6e24: doCloseDataModel - 0763D854
+ 35.149 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.149 [RobloxPlayerBeta_patched.exe 15224] 6.84268 6e24: Raising close..
+ 35.149 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.149 [RobloxPlayerBeta_patched.exe 15224] 6.84368 6e24: Client:Disconnect
+ 35.149 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.181 [RobloxPlayerBeta_patched.exe 15224] 6.87474 6e24: Removing all players
+ 35.181 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.181 [RobloxPlayerBeta_patched.exe 15224] 6.87474 6e24: Clearing contents...
+ 35.182 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.182 [RobloxPlayerBeta_patched.exe 15224] 6.87574 6e24: Closing Script Context
+ 35.182 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.186 [RobloxPlayerBeta_patched.exe 15224] 6.87975 6e24: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+ 35.186 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.186 [RobloxPlayerBeta_patched.exe 15224] 6.87975 6e24: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+ 35.186 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.187 [RobloxPlayerBeta_patched.exe 15224] 6.87975 6e24: Clearing World -- 0 Contacts, 0 Joints, 2 Primitives
+ 35.187 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.187 [RobloxPlayerBeta_patched.exe 15224] 6.88075 6e24: Clearing Workspace -- 4 Instances, 2 Parts, 0 Scripts
+ 35.187 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.187 [RobloxPlayerBeta_patched.exe 15224] 6.88075 6e24: Clearing StarterPack -- 1 Instances
+ 35.187 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.188 [RobloxPlayerBeta_patched.exe 15224] 6.88075 6e24: Clearing StarterPlayer -- 41 Instances
+ 35.188 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.188 [RobloxPlayerBeta_patched.exe 15224] 6.88175 6e24: Clearing StarterGui -- 1 Instances
+ 35.188 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.188 [RobloxPlayerBeta_patched.exe 15224] 6.88175 6e24: Clearing CoreGui -- 611 Instances
+ 35.188 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.191 [RobloxPlayerBeta_patched.exe 15224] 6.88476 6e24: Clearing Teams -- 1 Instances
+ 35.191 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.191 [RobloxPlayerBeta_patched.exe 15224] 6.88476 6e24: Clearing ChangeHistoryService -- 0 waypoints
+ 35.191 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.191 [RobloxPlayerBeta_patched.exe 15224] 6.88476 6e24: Clearing Lighting -- 1 Instances
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 6.88476 6e24: Clearing JointsService -- 1 Instances
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 6.88576 6e24: Clearing TestService -- 1 Instances
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 6.88576 6e24: Clearing ReplicatedStorage -- 16 Instances
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 6.88576 6e24: Clearing RobloxReplicatedStorage -- 5 Instances
+ 35.192 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.193 [RobloxPlayerBeta_patched.exe 15224] 6.88576 6e24: Clearing ReplicatedFirst -- 1 Instances
+ 35.193 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.193 [RobloxPlayerBeta_patched.exe 15224] 6.88676 6e24: Clearing ChatService -- 53 Instances
+ 35.193 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.193 [RobloxPlayerBeta_patched.exe 15224] 6.88676 6e24: Clearing LocalizationService-- 1 Instances
+ 35.193 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.193 [RobloxPlayerBeta_patched.exe 15224] 6.88676 6e24: Visiting children with unlockParent...
+ 35.193 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.194 [RobloxPlayerBeta_patched.exe 15224] 6.88676 6e24: Removing all Children...
+ 35.194 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.194 [RobloxPlayerBeta_patched.exe 15224] 6.88776 6e24: Client:Disconnect
+ 35.194 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.214 [RobloxPlayerBeta_patched.exe 15224] 6.90763 6e24: Resetting workspace...
+ 35.214 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.214 [RobloxPlayerBeta_patched.exe 15224] 6.90763 6e24: Resetting runService...
+ 35.214 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.214 [RobloxPlayerBeta_patched.exe 15224] 6.90863 6e24: Resetting starterPackService...
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 6.90863 6e24: Resetting starterGuiService...
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 6.90863 6e24: Resetting starterPlayerService...
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 6.90863 6e24: Resetting guiRoot...
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 6.90963 6e24: Clearing services...
+ 35.215 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.216 [RobloxPlayerBeta_patched.exe 15224] 6.90963 6e24: NetworkClient:Remove
+ 35.216 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.217 [RobloxPlayerBeta_patched.exe 15224] 6.91063 6e24: Removing GenericJobs...
+ 35.217 [RobloxPlayerBeta_patched.exe 15224] 
+ 35.217 [RobloxPlayerBeta_patched.exe 15224] 6.91063 6e24: Close DataModel Done!
+ 35.217 [RobloxPlayerBeta_patched.exe 15224] 

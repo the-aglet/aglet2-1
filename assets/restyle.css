@@ -1,0 +1,58 @@
+/* AGLET shared 2016-era visual system: neutral page chrome, square panels,
+   consistent typography and spacing across Home, Games and Catalog. */
+:root {
+  --background-color:#e7e7e7; --background-color-rgb:231,231,231;
+  --panel-border:#c9c9c9; --panel-muted:#ededed; --panel-radius:0px;
+  --section-shadow:none; --subtle-blue:#f0f0f0; --subtle-blue-hover:#e7e7e7;
+  --action-blue:#0876b9; --action-blue-hover:#06649e;
+}
+html,body{background:#e7e7e7;color:#333}
+.topbar{background:var(--action-blue)!important;color:#fff!important;border-bottom:1px solid #06649e;box-shadow:none!important}
+.topbar-inner{min-height:56px}
+.top-username{color:#edf8ff!important}
+.top-nav button,.top-nav .top-link{color:#fff!important;border-radius:0!important;background:transparent!important}
+.top-nav button:hover,.top-nav .top-link:hover{background:#ffffff26!important}
+.top-nav .top-link.active{background:#ffffff26!important;color:#fff!important}
+.balance,.settings-button{color:#fff!important;background:transparent!important;border-radius:0!important}
+.balance:hover,.settings-button:hover{background:#ffffff26!important}
+.search,.search-button{border-radius:0!important}
+.layout{background:#e7e7e7}
+.sidebar{background:#f5f5f5!important;border-right:1px solid #c9c9c9!important}
+.account-preview{border-bottom:1px solid #d0d0d0!important}
+.nav-item,.nav-item.active,.nav-item:hover,.nav-item.active:hover{background:transparent!important;color:#333!important;border-radius:0!important}
+.nav-item::before,.nav-item.active::before{display:none!important;content:none!important}
+.nav-item:hover{background:#e8e8e8!important}
+.nav-item.active{font-weight:600}
+.nav-icon,.nav-icon.has-asset,.nav-item.active .nav-icon{border:0!important;background:transparent!important;border-radius:0!important}
+.nav-icon img{border:0!important}
+.main{background:#e7e7e7}
+.content{max-width:1120px}
+.greeting{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;min-height:110px}
+.avatar-render{border-radius:50%;box-shadow:none!important}
+.home-section{margin-bottom:22px}
+.section-header{border-bottom:1px solid #c8c8c8;padding-bottom:5px;margin-bottom:8px}
+.section-header h2{color:#444!important;font-size:17px!important}
+.see-all{border-radius:0!important}
+.friends-empty,.games-empty,.feed-empty,.news-empty,.section-content,.section-content-off{border-radius:0!important;box-shadow:none!important;border:1px solid #c9c9c9!important}
+.games-empty{background:#f4f4f4!important;border-style:solid!important}
+.upgrade{border-radius:0!important}
+/* Games page */
+.games-main{background:#e7e7e7!important;padding:18px 25px 42px!important}
+.games-main .content{max-width:1120px!important;padding-top:0!important}
+.games-filter-panel{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+.filter-field.genre-field select{border-radius:0!important;border-color:#bdbdbd!important;background:#fff!important}
+.game-category .section-header{border-bottom:1px solid #c8c8c8;padding-bottom:5px;margin-bottom:8px}
+.game-category .section-header h2{color:#444!important}
+.game-category .see-all{background:#777!important;border-radius:0!important}
+.game-category .see-all:hover{background:#555!important}
+.game-card{border:1px solid #c7c7c7!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}
+.game-cover{background:#dcdcdc!important}
+.row-arrow{border-radius:0!important;background:#eee!important;border-color:#c7c7c7!important}
+@media(max-width:760px){.games-main{padding:14px!important}.main{padding:16px 13px 30px!important}}
+
+/* gear dropdown + hide balance */
+.hide-balance .top-account .balance{display:none!important}
+.gear-menu{position:absolute;z-index:1000;width:220px;background:#fff;box-shadow:0 4px 20px rgba(25,25,25,.25);user-select:none;margin-top:6px}
+.gear-item{white-space:nowrap;display:flex;justify-content:space-between;align-items:center;width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;font-size:16px;color:#191919;background:#fff;border:0;border-left:4px solid transparent;text-align:left;cursor:pointer}
+.gear-item:hover,.gear-item:focus-visible{background:#eaeaea;border-left-color:#0074BD;outline:none}
+.gear-check{color:#0074BD;font-weight:700;width:16px;text-align:center}

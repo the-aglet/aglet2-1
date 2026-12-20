@@ -1,0 +1,10 @@
+# HTTPS front for the RCC (it only calls https://*.aglets.com). Forwards to the site on port 8000.
+{
+	auto_https disable_redirects
+	local_certs
+}
+
+https://aglets.com, https://www.aglets.com, https://api.aglets.com, https://data.aglets.com, https://assetgame.aglets.com, https://cdn.aglets.com, https://setup.aglets.com, https://chat.aglets.com, https://versioncompatibility.api.aglets.com, https://clientsettings.api.aglets.com {
+	tls internal
+	reverse_proxy 127.0.0.1:8000
+}

@@ -1,0 +1,53 @@
+/* Support — follows the supplied help components: banner + "Help Articles" hub of
+   four topic cards, and article pages with breadcrumbs, an "Articles in this
+   section" selector and the article body. */
+.support-content { max-width: 1120px; margin: 0 auto; }
+.support-banner { height: 220px; margin: -25px -30px 0; padding: 0 20px; display: flex; align-items: center; justify-content: center; background: linear-gradient(120deg, var(--secondary-color) 0%, var(--primary-color) 60%, #a8685b 100%); color: #fff; position: relative; overflow: hidden; }
+.support-banner::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 80% 20%, rgba(255,255,255,.14), transparent 45%); pointer-events: none; }
+.support-banner h2 { position: relative; z-index: 1; margin: 0; font-size: 22px; font-weight: 400; letter-spacing: .02em; text-align: center; }
+.support-hub { display: flex; flex-direction: column; padding: 12px; width: 100%; }
+.support-hub h1 { text-align: center; font-size: 48px; font-weight: 800; margin: 24px 0 30px; line-height: 1.1; }
+.support-cards { display: flex; flex-wrap: wrap; justify-content: flex-start; list-style: none; margin: 0 -15px 30px; padding: 0; }
+.support-card { display: flex; flex-direction: column; justify-content: center; margin: 0 15px 30px; flex: 1 0 calc(50% - 30px); max-width: 100%; border-radius: 3px; border: 1px solid transparent; color: var(--primary-color); background: var(--white-color); box-shadow: var(--section-shadow); cursor: pointer; transition: background-color .15s ease; }
+.support-card a { display: flex; flex-direction: column; flex: 1; padding: 20px 30px; color: inherit; user-select: none; }
+.support-card .t { font-size: 18px; line-height: 1.5; }
+.support-card .d { margin-top: 10px; color: var(--text-color-tertiary); font-size: 14px; }
+.support-card:hover { background: var(--primary-color); color: var(--text-color-primary); }
+.support-card:hover .d { color: var(--text-color-primary); }
+
+/* article page */
+.support-article { background: var(--white-color); border: 1px solid var(--panel-border); box-shadow: var(--section-shadow); padding: 15px; }
+.sa-nav { display: flex; justify-content: space-between; gap: 15px 30px; margin-bottom: 40px; flex-wrap: wrap; }
+.sa-crumbs { margin: 0; padding: 0; list-style: none; }
+.sa-crumbs li { display: inline; font-size: 13px; font-weight: 300; color: var(--text-color-primary); max-width: 450px; overflow: hidden; text-overflow: ellipsis; }
+.sa-crumbs li:not(:first-child)::before { content: ">"; margin: 0 4px; }
+.sa-crumbs a { color: var(--action-blue); }
+.sa-crumbs a:hover { text-decoration: underline; }
+.sa-body { display: flex; text-align: start; }
+.sa-selector { flex: 0 0 240px; padding-right: 10px; border-right: 1px solid var(--text-color-secondary); margin-right: 30px; align-self: flex-start; }
+.sa-selector b { display: block; font-size: 15px; }
+.sa-opts { margin-top: 16px; }
+.sa-opt { display: block; width: 100%; text-align: left; padding: 10px; margin-bottom: 10px; background: none; border: 0; border-radius: 5px; font-size: 15px; line-height: 1.5; color: var(--text-color-primary); cursor: pointer; user-select: none; }
+.sa-opt:hover, .sa-opt.selected { background: var(--primary-color); color: #fff; }
+.sa-text { flex: 1; min-width: 0; padding-right: 20px; }
+.sa-text h1 { margin: 0 0 12px; font-weight: 700; font-size: 28px; line-height: 1.2; }
+.sa-text p, .sa-text li { font-size: 15px; line-height: 1.6; }
+.sa-text p { margin: 0 0 14px; }
+.sa-text ol, .sa-text ul { margin: 0 0 14px; padding-left: 22px; }
+.sa-text li { margin-bottom: 6px; }
+.sa-text a { color: var(--action-blue); text-decoration: underline; }
+.sa-note { background: #f4f4f4; border-left: 4px solid var(--primary-color); padding: 10px 14px; font-size: 14px; }
+
+@media (max-width: 760px) {
+  .support-banner { margin: -16px -13px 0; height: 150px; }
+  .support-hub h1 { font-size: 34px; }
+  .support-card { flex-basis: 100%; margin: 0 0 14px; }
+  .support-cards { margin: 0 0 20px; }
+  .sa-body { flex-direction: column; }
+  .sa-selector { flex: none; width: 100%; border-right: 0; border-bottom: 1px solid var(--text-color-secondary); margin: 0 0 18px; padding: 0 0 6px; }
+  .sa-text { padding-right: 0; }
+  .sa-nav { margin-bottom: 20px; }
+}
+
+.home-page .support-card { border-radius: 3px !important; }
+.home-page .sa-opt { border-radius: 5px !important; }

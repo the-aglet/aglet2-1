@@ -1,0 +1,16 @@
+.perks-grid{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:14px}
+.perks-grid th,.perks-grid td{border:1px solid #ccc;padding:6px 8px;text-align:center}
+.perks-grid td:first-child,.perks-grid th:first-child{text-align:left;font-weight:600}
+.perks-grid .mine{background:#e8f3ff;font-weight:700}
+.perk-box{border:1px solid #ccc;background:#fff;padding:12px 14px;margin:0 0 14px}
+.perk-box h3{margin:0 0 6px}
+.perk-box.locked{background:#f3f3f3;color:#666}
+.perk-lock{font-size:13px;color:#a33;margin:0 0 6px}
+.perk-row{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.perk-row input,.perk-row select{max-width:220px}
+.perk-list div{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #eee;padding:5px 0}
+.perk-msg{margin:6px 0;font-size:13px;color:#1a6b2a}.perk-msg.bad{color:#b00020}
+.ad-banner{display:block;margin:10px auto;max-width:728px;width:100%;text-align:center}
+.ad-banner img{max-width:100%;height:auto;border:1px solid #999}
+.ad-banner small{display:block;color:#777;font-size:11px}
+.perk-notice{background:#fff4d6;border:1px solid #e0b84a;padding:8px 12px;margin:8px 0;font-size:14px}

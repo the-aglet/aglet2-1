@@ -1,0 +1,303 @@
+/* Two-column account layout inspired by the uploaded visual components.
+   Aglet retains its own original scenic presentation, colors and artwork. */
+.welcome-page .topbar-inner { gap: 20px; }
+.welcome-page .welcome-brand {
+  width: 106px;
+  height: 45px;
+  border-radius: 4px;
+  overflow: hidden;
+  flex: 0 0 106px;
+}
+.welcome-logo {
+  display: block;
+  width: 106px;
+  height: 43px;
+  position: relative;
+  overflow: hidden;
+}
+.welcome-logo img {
+  position: absolute;
+  width: 196px;
+  height: auto;
+  max-width: none;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.header-actions .button { min-width: 82px; font-size: 15px; }
+.welcome-page .hero {
+  min-height: 0;
+  background: #315a70 url('/assets/islands.webp') center 50% / cover no-repeat;
+}
+.welcome-page .hero-shade {
+  background: linear-gradient(180deg, #0f232ccc 0%, #17323f66 45%, #0f1f29c4 100%);
+}
+.welcome-page .hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+  min-height: 660px;
+  padding: 46px 28px 84px;
+}
+.welcome-page .hero-copy {
+  align-self: center;
+  max-width: 800px;
+  padding: 0;
+  text-align: center;
+}
+.welcome-page .hero-copy h1 {
+  font-size: clamp(32px, 4vw, 56px);
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+.welcome-page .hero-copy p {
+  margin: 8px auto 0;
+  max-width: 580px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.auth-grid {
+  width: 100%;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: stretch;
+  background: var(--white-color);
+  color: var(--text-color-primary);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.auth-column { min-width: 0; scroll-margin-top: 20px; }
+.signin-panel {
+  background: #f7f9fa;
+  border-right: 1px solid var(--panel-border);
+  display: flex;
+  flex-direction: column;
+}
+.auth-heading, .welcome-page .auth-grid .signup-header {
+  padding: 24px 26px 18px;
+  min-height: 105px;
+  border-bottom: 1px solid var(--panel-border);
+}
+.auth-heading h2, .welcome-page .auth-grid .signup-header h2 {
+  font-size: 28px;
+  line-height: 1.16;
+  font-weight: 600;
+  color: var(--text-color-primary);
+  letter-spacing: -.5px;
+}
+.auth-heading p, .welcome-page .auth-grid .signup-header p {
+  margin: 7px 0 0;
+  font-size: 15px;
+  color: var(--text-color-secondary-dark);
+  line-height: 1.4;
+}
+.signin-form, .welcome-page .auth-grid .signup-form {
+  display: grid;
+  gap: 7px;
+  padding: 21px 26px 23px;
+}
+.signin-form>label, .welcome-page .auth-grid .signup-form>label, .welcome-page .auth-grid .signup-form legend {
+  color: var(--text-color-secondary-dark);
+  font-size: 14px;
+  font-weight: 600;
+}
+.signin-form>input, .welcome-page .auth-grid .signup-form>input {
+  font-size: 15px;
+  height: 42px;
+  margin-bottom: 8px;
+  border: 1px solid var(--text-color-secondary);
+  border-radius: var(--input-radius);
+  background: var(--white-color);
+}
+.signin-form>input:focus, .welcome-page .auth-grid .signup-form>input:focus {
+  border-color: var(--blue-color);
+}
+.demo-info {
+  border-left: 3px solid var(--blue-color);
+  background: var(--subtle-blue);
+  color: var(--text-color-primary);
+  display: grid;
+  gap: 3px;
+  margin: 3px 0 9px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.demo-info span { color: var(--text-color-secondary-dark); }
+.signin-button, .welcome-page .auth-grid .signup-button {
+  min-height: 43px;
+  font-size: 16px;
+  width: 100%;
+}
+.welcome-page #loginError {
+  color: #a42323;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.guest-access {
+  margin: 0 26px 25px;
+  padding-top: 17px;
+  border-top: 1px solid var(--panel-border);
+}
+.guest-button {
+  width: 100%;
+  min-height: 39px;
+  justify-content: space-between;
+  color: var(--action-blue);
+  font-size: 15px;
+}
+.welcome-page .auth-grid .signup-panel {
+  width: 100%;
+  max-width: none;
+  justify-self: stretch;
+  align-self: stretch;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--white-color);
+}
+.welcome-page .auth-grid .signup-form .avatar-choices { gap: 10px; }
+.welcome-page .auth-grid .signup-form .avatar-choice { font-size: 13px; }
+.welcome-page .auth-grid .signup-form .form-note {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-color-secondary-dark);
+}
+.welcome-page .scene-credit { bottom: 23px; }
+@media (max-width: 760px) {
+  .welcome-page .topbar-inner { gap: 8px 13px; }
+  .welcome-page .welcome-brand { width: 84px; height: 37px; flex-basis: 84px; }
+  .welcome-logo { width: 84px; height: 37px; }
+  .welcome-logo img { width: 165px; }
+  .welcome-page .welcome-nav { height: 36px; gap: 15px; }
+  .header-actions { gap: 6px; }
+  .header-actions .button { min-width: 62px; padding: 7px 11px; }
+  .welcome-page .hero-inner { padding: 31px 17px 72px; min-height: 0; gap: 22px; }
+  .welcome-page .hero-copy h1 { font-size: clamp(32px, 6vw, 42px); }
+  .welcome-page .hero-copy p { font-size: 17px; }
+  .auth-grid { grid-template-columns: 1fr; max-width: 485px; }
+  .signin-panel { border-right: 0; border-bottom: 1px solid var(--panel-border); }
+  .auth-heading, .welcome-page .auth-grid .signup-header { min-height: 0; padding: 21px 21px 15px; }
+  .signin-form, .welcome-page .auth-grid .signup-form { padding: 19px 21px 21px; }
+  .guest-access { margin: 0 21px 22px; }
+  .welcome-page .scene-credit { bottom: 20px; left: 18px; }
+}
+@media (max-width: 555px) {
+  .header-actions { flex: 1 0 100%; margin-left: 0; }
+  .header-actions .button { flex: 1; }
+  .welcome-page .hero-copy h1 { letter-spacing: -.7px; }
+}
+
+/* Compact landing navigation and native, optional gender selection. */
+.welcome-page .topbar-inner { min-height: 54px; padding-top: 5px; padding-bottom: 5px; gap: 16px; }
+.welcome-page .welcome-brand { height: 38px; width: 94px; flex-basis: 94px; }
+.welcome-logo { width: 94px; height: 37px; }
+.welcome-logo img { width: 174px; }
+.welcome-page .welcome-nav { height: 36px; }
+.header-actions .button { min-height: 31px; padding: 6px 13px; }
+.welcome-page .hero-inner { padding-bottom: 44px; }
+.gender-choices { display: flex; flex-wrap: wrap; gap: 7px; }
+.gender-choice {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 34px;
+  padding: 5px 9px; border: 1px solid var(--panel-border);
+  border-radius: var(--input-radius); background: var(--white-color);
+  color: var(--text-color-primary); cursor: pointer; font-size: 14px;
+}
+.gender-choice input { margin: 0; accent-color: var(--action-blue); }
+.gender-choice:has(input:checked) { background: var(--subtle-blue); border-color: var(--action-blue); }
+.welcome-page .device-art {
+  display: block; width: min(100%, 1050px); height: auto;
+  margin: 25px auto 28px; object-fit: contain;
+}
+.welcome-page .about-copy h2, .welcome-page .platform-section h2 { letter-spacing: -.3px; }
+.welcome-page .world-strip a { aspect-ratio: 2.1; }
+@media (max-width: 760px) {
+  .welcome-page .topbar-inner { padding: 5px 15px; gap: 6px 12px; }
+  .welcome-page .welcome-brand { width: 80px; height: 33px; flex-basis: 80px; }
+  .welcome-logo { width: 80px; height: 33px; }
+  .welcome-logo img { width: 150px; }
+  .welcome-page .welcome-nav { gap: 13px; height: 33px; }
+  .welcome-page .hero-inner { padding-bottom: 34px; }
+  .welcome-page .world-strip a { aspect-ratio: 2.4; }
+}
+
+/* Fixed glass navigation with a single sliding section indicator. */
+.welcome-page .topbar{position:sticky;top:0;z-index:1000;background:rgba(185,185,185,.78);color:#fff;box-shadow:0 1px 5px #0002;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:background .22s ease,box-shadow .22s ease}
+.welcome-page .topbar.is-scrolled{background:rgba(12,12,12,.76);box-shadow:0 2px 12px #0003}
+.welcome-page .welcome-nav{position:relative}
+.welcome-page .welcome-nav a{color:#fff;text-shadow:0 1px 2px #0003}
+.welcome-page .welcome-nav a:after{display:none!important}
+.welcome-page .welcome-nav .nav-underline{position:absolute;left:0;bottom:0;height:2px;width:0;background:#fff;transform:translateX(0);transition:transform .28s ease,width .28s ease;pointer-events:none}
+@media(max-width:760px){.welcome-page .topbar{position:sticky}.welcome-page .welcome-nav .nav-underline{bottom:-1px}}
+
+/* Scenic artwork: about section background and the world strip. */
+.welcome-page .about-section {
+  background: #233741 url('/assets/fortress.webp') center 40% / cover no-repeat;
+}
+.world-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; background: #fff; border-bottom: 4px solid #fff; }
+.world-strip a { position: relative; display: block; overflow: hidden; aspect-ratio: 2.1; }
+.world-strip a img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.world-strip a:hover img { transform: scale(1.05); }
+.world-strip span { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 12px 9px; color: #fff; font-size: 14px; font-weight: 600; background: linear-gradient(transparent, #0d1c26cc); }
+@media (max-width: 760px) { .world-strip { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .welcome-page .about-section:before { background: #14232ccc; } }
+
+
+/* ---- Landing: small "Log in" window next to a larger "Sign up" card ---- */
+.welcome-page .auth-grid {
+  max-width: 880px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+}
+.welcome-page .auth-grid .signin-panel,
+.welcome-page .auth-grid .signup-panel {
+  background: var(--white-color);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.welcome-page .auth-grid .signin-panel { flex: 0 0 290px; width: 290px; }
+.welcome-page .auth-grid .signup-panel { flex: 1 1 0; max-width: 480px; width: auto; justify-self: auto; }
+.welcome-page .auth-grid .auth-heading {
+  min-height: 0;
+  padding: 11px 18px;
+  background: var(--action-blue, #335fff);
+  border-bottom: 0;
+}
+.welcome-page .auth-grid .auth-heading h2 { font-size: 17px; font-weight: 600; letter-spacing: 0; color: #fff; }
+.welcome-page .auth-grid .signin-form { padding: 16px 18px 18px; gap: 5px; }
+.welcome-page .auth-grid .signin-form>label { font-size: 13px; }
+.welcome-page .auth-grid .signin-form>input { height: 38px; font-size: 14px; margin-bottom: 6px; }
+.welcome-page .auth-grid .signin-button { min-height: 39px; font-size: 15px; margin-top: 4px; }
+.welcome-page .auth-grid .signup-header { min-height: 0; padding: 18px 26px 14px; }
+.welcome-page .auth-grid .signup-header h2 { font-size: 24px; }
+.welcome-page .auth-grid .signup-header p { font-size: 14px; }
+.welcome-page .auth-grid .signup-panel .guest-access { margin: 0; padding: 0 26px 24px; border-top: 0; }
+.or-divider { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; color: var(--text-color-secondary-dark); font-size: 14px; font-weight: 600; }
+.or-divider:before, .or-divider:after { content: ''; flex: 1; height: 1px; background: var(--panel-border); }
+.welcome-page .auth-grid .guest-button { width: 100%; min-height: 42px; justify-content: space-between; gap: 10px; text-align: left; color: var(--action-blue); font-size: 15px; font-weight: 600; }
+@media (max-width: 760px) {
+  .welcome-page .auth-grid { flex-direction: column; align-items: stretch; max-width: 485px; gap: 18px; }
+  .welcome-page .auth-grid .signin-panel { flex: none; width: 100%; }
+  .welcome-page .auth-grid .signup-panel { flex: none; max-width: none; width: 100%; }
+  .welcome-page .auth-grid .signup-panel .guest-access { padding: 0 21px 22px; }
+}

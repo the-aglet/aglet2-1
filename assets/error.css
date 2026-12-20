@@ -1,0 +1,15 @@
+/* Error page (404, 403, 500 ...) — adapted from the supplied errorPage component. */
+.error-content { max-width: 970px; margin: 0 auto; }
+.error-box { display: flex; justify-content: space-between; align-items: center; gap: 24px; width: 100%; max-width: 800px; margin: 8% auto 0; padding: 20px; background: var(--white-color); border: 1px solid var(--panel-border); box-shadow: var(--section-shadow); }
+.error-text { display: flex; flex-direction: column; justify-content: space-between; flex: 1 1 50%; min-height: 220px; text-align: start; }
+.error-copy h3 { margin: 0 0 12px; padding: 5px 0; font-size: 32px; font-weight: 500; line-height: 1em; }
+.error-copy h4 { margin: 0 0 12px; padding: 5px 0; font-size: 16px; font-weight: 400; line-height: 1.2em; color: var(--text-color-primary); }
+.error-sep { padding: 0 5px; }
+.error-buttons { display: flex; gap: 12px; padding: 3px 0; }
+.error-buttons .btn { width: 90px; padding: 9px; font-size: 18px; line-height: 18px; }
+.error-img { display: block; width: 300px; height: 300px; margin: 20px 0; object-fit: contain; flex: 0 0 auto; }
+@media (max-width: 720px) {
+  .error-box { flex-direction: column-reverse; margin-top: 24px; }
+  .error-text { min-height: 0; width: 100%; }
+  .error-img { width: 200px; height: 200px; margin: 0; }
+}

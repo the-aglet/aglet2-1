@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aglet</title>
+  <link rel="stylesheet" href="/assets/globals.css">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/login-layout.css">
+</head>
+<body class="welcome-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand welcome-brand" href="/" aria-label="Aglet start page"><span class="welcome-logo"><img src="/assets/icons/aglet-logo.png" alt="Aglet"></span></a>
+      <nav class="welcome-nav" aria-label="Main navigation">
+        <span class="nav-underline" aria-hidden="true"></span>
+        <a class="active" href="#play">Play</a>
+        <a href="#about">About</a>
+        <a href="#platforms">Devices</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#signin" class="button button-outline">Log in</a>
+        <a href="#signup" class="button button-green">Sign up</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="play" aria-labelledby="welcomeHeadline">
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 id="welcomeHeadline">Your world. Your adventure.</h1>
+          <p>Explore new places, play together and create something of your own.</p>
+        </div>
+        <div class="auth-grid" aria-label="Aglet login and sign up">
+          <section class="signin-panel auth-column" id="signin" aria-labelledby="signinTitle">
+            <div class="auth-heading">
+              <h2 id="signinTitle">Log in</h2>
+            </div>
+            <form class="signin-form" id="loginForm" autocomplete="on">
+              <label for="loginUser">Username</label>
+              <input id="loginUser" class="inputTextStyle" type="text" placeholder="Username" maxlength="24" minlength="3" required autocomplete="username">
+              <label for="loginPassword">Password</label>
+              <input id="loginPassword" class="inputTextStyle" type="password" placeholder="Password" required autocomplete="current-password">
+              <p class="form-error" id="loginError" role="status"></p>
+              <button type="submit" class="button button-blue signin-button">Log in</button>
+            </form>
+          </section>
+          <section class="signup-panel auth-column" id="signup" aria-labelledby="signupTitle">
+            <div class="signup-header">
+              <h2 id="signupTitle">Sign up</h2>
+              <p>New to Aglet? Create an account in a few seconds.</p>
+            </div>
+            <form id="signupForm" class="signup-form" autocomplete="off">
+              <label for="registerUser">Username</label>
+              <input id="registerUser" placeholder="Choose a username" maxlength="24" minlength="3" required class="inputTextStyle">
+              <label for="registerPassword">Password</label>
+              <input type="password" id="registerPassword" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required class="inputTextStyle">
+              <label for="confirmPassword">Confirm password</label>
+              <input type="password" id="confirmPassword" placeholder="Repeat password" minlength="8" autocomplete="new-password" required class="inputTextStyle">
+              <fieldset class="gender-fieldset">
+                <legend>Choose your gender</legend>
+                <div class="gender-choices">
+                  <label class="gender-choice"><input type="radio" name="gender" value="male"><span>Male</span></label>
+                  <label class="gender-choice"><input type="radio" name="gender" value="female"><span>Female</span></label>
+                  <label class="gender-choice"><input type="radio" name="gender" value="unspecified" checked><span>Prefer not to say</span></label>
+                </div>
+              </fieldset>
+              <p class="form-note">Local test site. Do not reuse a password from a real account.</p>
+              <p class="form-error" id="signupError" role="status"></p>
+              <button type="submit" class="button button-green signup-button">Sign up</button>
+            </form>
+            <div class="guest-access">
+              <div class="or-divider" aria-hidden="true"><span>Or</span></div>
+              <button type="button" class="button button-neutral guest-button" id="guestButton"><span>Become Guest and try out AGLET Today</span> <span aria-hidden="true">→</span></button>
+              <p class="form-error" id="guestError" role="status"></p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+    <nav class="world-strip" aria-label="Featured worlds">
+      <a href="/games" aria-label="Explore worlds"><img src="/assets/islands.webp" alt="" loading="lazy" data-optional-image></a>
+      <a href="/games" aria-label="Explore worlds"><img src="/assets/park.webp" alt="" loading="lazy" data-optional-image></a>
+      <a href="/games" aria-label="Explore worlds"><img src="/assets/fortress.webp" alt="" loading="lazy" data-optional-image></a>
+      <a href="/games" aria-label="Explore worlds"><img src="/assets/village.webp" alt="" loading="lazy" data-optional-image></a>
+    </nav>
+    <section id="about" class="about-section">
+      <div class="about-inner">
+        <div class="about-copy">
+          <h2>WHAT IS AGLET?</h2>
+          <p>AGLET is the best place to Imagine with Friends™. With the largest user-generated online gaming platform, and over 15 million games created by users, AGLET is the #1 gaming site for kids and teens (comScore). Every day, virtual explorers come to AGLET to create adventures, play games, role play, and learn with their friends in a family-friendly, immersive, 3D environment.</p>
+          <a href="/games" class="button button-outline">Explore worlds</a>
+        </div>
+      </div>
+    </section>
+<section id="platforms" class="platform-section">
+      <h2>AGLET ON YOUR DEVICE</h2>
+      <p>You can't access AGLET on PC, Mac, iOS or Android yet, but they are coming in the future!</p>
+      <img class="device-art" src="/assets/RobloxOnYourDevice.png" width="1621" height="587" alt="Aglet on supported devices" data-optional-image>
+      <a class="button button-blue" href="#signup">Sign up to get started</a>
+    </section>
+  </main>
+  <footer class="footer"><nav aria-label="Footer navigation"><a href="#about">About</a><a href="#platforms">Devices</a><a href="/games">Explore</a><button type="button" class="plain-link" id="privacyButton">Privacy</button></nav><small>Independent demo gaming portal • Original worlds and artwork</small></footer>
+  <dialog id="privacyDialog"><form method="dialog"><h2>Privacy</h2><p>Your username, optional gender selection and a hashed password are stored in the local database file (aglet.db) on this computer. Nothing is sent anywhere else.</p><button class="button button-blue">Close</button></form></dialog>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

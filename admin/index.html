@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | AGLET</title>
+  <link rel="stylesheet" href="/assets/globals.css">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/restyle.css">
+  <link rel="stylesheet" href="/assets/buttons.css">
+  <link rel="stylesheet" href="/assets/admin.css">
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="menu-toggle" id="toggleSidebar" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false"><span class="menu-icon has-asset" data-icon="menu" aria-hidden="true"><img src="/assets/icons/menu.svg" alt=""></span></button>
+      <a class="brand" href="/home" aria-label="Aglet home">
+        <span class="brand-slot has-asset" data-icon="logo"><img src="/assets/icons/aglet-logo.png" alt="Aglet"></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="/games" class="top-link">Games</a>
+        <a href="/catalog" class="top-link">Catalog</a>
+        <a href="/create" class="top-link">Create</a>
+        <a href="/donate" class="top-link">Donate</a>
+      </nav>
+      <form class="search" id="searchForm" action="/games" method="get" role="search">
+        <input type="search" name="keyword" id="searchInput" aria-label="Search" placeholder="Search" required>
+        <button type="submit" class="search-button" aria-label="Search"><span class="search-icon has-asset" data-icon="search" aria-hidden="true"><img src="/assets/icons/search.svg" alt=""></span></button>
+      </form>
+      <div class="top-account">
+        <span class="top-username">OnlyTwentyCharacters</span>
+        <button type="button" class="balance" data-section="Robux" aria-label="Robux balance: 0"><span class="currency-icon has-asset" data-icon="robux" aria-hidden="true"><img src="/assets/icons/robux.svg" alt=""></span><span>0</span></button>
+        <button type="button" class="balance" data-section="Tix" aria-label="Tix balance: 0"><span class="currency-icon ticket has-asset" data-icon="tix" aria-hidden="true"><img src="/assets/icons/tix.svg" alt=""></span><span>0</span></button>
+        <button type="button" class="settings-button" data-section="Settings" aria-label="Settings"><span class="settings-icon has-asset" data-icon="settings" aria-hidden="true"><img src="/assets/icons/settings.svg" alt=""></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="account-preview">
+        <span class="avatar-render small" data-render-slot="sidebar"><img data-avatar-head alt="" hidden></span>
+        <span class="username">OnlyTwentyCharacters</span>
+      </div>
+      <nav class="side-nav" aria-label="Account navigation">
+        <a class="nav-item" href="/home"><span class="nav-icon has-asset" data-icon="home" aria-hidden="true"><img src="/assets/icons/home.svg" alt=""></span><span>Home</span></a>
+        <a class="nav-item" href="/profile"><span class="nav-icon has-asset" data-icon="profile" aria-hidden="true"><img src="/assets/icons/profile.svg" alt=""></span><span>Profile</span></a>
+        <a class="nav-item" href="/messages"><span class="nav-icon has-asset" data-icon="messages" aria-hidden="true"><img src="/assets/icons/messages.svg" alt=""></span><span>Messages</span></a>
+        <a class="nav-item" href="/friends"><span class="nav-icon has-asset" data-icon="friends" aria-hidden="true"><img src="/assets/icons/friends.svg" alt=""></span><span>Friends</span></a>
+        <a class="nav-item" href="/avatar"><span class="nav-icon has-asset" data-icon="avatar" aria-hidden="true"><img src="/assets/icons/avatar.svg" alt=""></span><span>Avatar</span></a>
+        <a class="nav-item" href="/inventory"><span class="nav-icon has-asset" data-icon="inventory" aria-hidden="true"><img src="/assets/icons/inventory.svg" alt=""></span><span>Inventory</span></a>
+        <a class="nav-item" href="/trades"><span class="nav-icon has-asset" data-icon="trade" aria-hidden="true"><img src="/assets/icons/trade.svg" alt=""></span><span>Trade</span></a>
+        <a class="nav-item" href="/groups"><span class="nav-icon has-asset" data-icon="groups" aria-hidden="true"><img src="/assets/icons/groups.svg" alt=""></span><span>Groups</span></a>
+        <a class="nav-item" href="/forums"><span class="nav-icon has-asset" data-icon="forums" aria-hidden="true"><img src="/assets/icons/forums.svg" alt=""></span><span>Forums</span></a>
+        <a class="nav-item" href="/support"><span class="nav-icon has-asset" data-icon="support" aria-hidden="true"><img src="/assets/icons/support.svg" alt=""></span><span>Support</span></a>
+      </nav>
+      <button type="button" class="upgrade" data-section="Upgrade">Upgrade Now</button>
+    </aside>
+    <div class="mobile-backdrop" id="mobileBackdrop" hidden></div>
+    <main class="main">
+      <div class="content admin-content">
+        <div class="admin-page">
+          <div class="admin-header"><h1>Admin</h1></div>
+          <div class="admin-box">
+            <h3 class="admin-box-title">Copy Item from Roblox</h3>
+            <p class="admin-help">Paste a Roblox catalog link. The name, description, price and picture are copied into the Aglet catalog.</p>
+            <form id="copyForm" autocomplete="off">
+              <label for="copyUrl" class="admin-label">Roblox URL</label>
+              <input class="inputTextStyle admin-input" type="text" id="copyUrl" placeholder="https://www.roblox.com/catalog/17238615/Burro-Pinata" maxlength="300" required>
+              <div class="admin-check"><input type="checkbox" id="copyForce"><label for="copyForce">Replace if this item was already copied</label></div>
+              <button type="submit" class="btn btn-buy" id="copyBtn">Copy Item</button>
+            </form>
+            <div class="admin-msg" id="copyMsg" role="status" hidden></div>
+            <div class="admin-result" id="copyResult" hidden></div>
+          </div>
+          <div class="admin-box">
+            <h3 class="admin-box-title">Add Item by Hand</h3>
+            <p class="admin-help">Adds an item to the catalog without Roblox. It gets the next item number. Use Copy Item above for hats that must show on the avatar.</p>
+            <form id="addForm" autocomplete="off">
+              <label class="admin-label" for="addName">Name</label><input class="inputTextStyle admin-input" id="addName" maxlength="100" required>
+              <label class="admin-label" for="addDesc">Description</label><input class="inputTextStyle admin-input" id="addDesc" maxlength="1000">
+              <div class="admin-row">
+                <div><label class="admin-label" for="addType">Type</label><select class="admin-select" id="addType"><option value="8">Hat</option><option value="41">Hair</option><option value="11">Shirt</option><option value="2">T-Shirt</option><option value="12">Pants</option><option value="17">Head</option><option value="18">Face</option><option value="19">Gear</option><option value="32">Package</option></select></div>
+                <div><label class="admin-label" for="addPrice">Robux price</label><input class="inputTextStyle admin-input" type="number" min="0" step="1" id="addPrice" placeholder="0 = off sale"></div>
+              </div>
+              <label class="admin-label" for="addFile">Picture (PNG or JPG, optional)</label><input type="file" id="addFile" accept="image/png,image/jpeg">
+              <button type="submit" class="btn btn-buy">Add Item</button>
+            </form>
+            <div class="admin-msg" id="addMsg" role="status" hidden></div>
+          </div>
+          <div class="admin-box admin-wide">
+            <h3 class="admin-box-title">Asset Moderation <span class="admin-count" id="modCount"></span></h3>
+            <p class="admin-help">New shirts, pants, T-shirts, sounds and group icons uploaded by users wait here and stay hidden until you approve them. Delete removes the upload. Delete &amp; Ban also bans the uploader and removes their other waiting uploads.</p>
+            <div class="mod-list" id="modList"></div>
+            <div class="admin-msg" id="modMsg" role="status" hidden></div>
+          </div>
+          <div class="admin-box admin-wide">
+            <h3 class="admin-box-title">Users &amp; Badges</h3>
+            <p class="admin-help">Search a username. <b>Verify</b> adds the Verified icon next to their name everywhere on the site. <b>Make Administrator</b> gives them admin access and the Administrator badge.</p>
+            <input class="inputTextStyle admin-input" type="search" id="userSearch" placeholder="Search by username" maxlength="24" aria-label="Search users" autocomplete="off">
+            <div class="user-list" id="userList"></div>
+            <div class="admin-msg" id="userMsg" role="status" hidden></div>
+          </div>
+          <div class="admin-box">
+            <h3 class="admin-box-title">Give Robux &amp; Tix</h3>
+            <p class="admin-help">Add Robux and/or Tix to a user's balance. Leave one empty to give only the other.</p>
+            <form id="giveForm" autocomplete="off">
+              <label for="giveUser" class="admin-label">Username</label>
+              <input class="inputTextStyle admin-input" type="text" id="giveUser" maxlength="24" required>
+              <div class="admin-row">
+                <div><label class="admin-label" for="giveRobux">Robux</label><input class="inputTextStyle admin-input" type="number" min="0" max="1000000" step="1" id="giveRobux" placeholder="0"></div>
+                <div><label class="admin-label" for="giveTix">Tix</label><input class="inputTextStyle admin-input" type="number" min="0" max="1000000" step="1" id="giveTix" placeholder="0"></div>
+              </div>
+              <button type="submit" class="btn btn-buy" id="giveBtn">Give</button>
+            </form>
+            <div class="admin-msg" id="giveMsg" role="status" hidden></div>
+          </div>
+          <div class="admin-box">
+            <h3 class="admin-box-title">Give Item To</h3>
+            <p class="admin-help">Put a catalog item straight into a user's inventory. Use the item number from Edit Items.</p>
+            <form id="giveItemForm" autocomplete="off">
+              <label for="giveItemUser" class="admin-label">Username</label>
+              <input class="inputTextStyle admin-input" type="text" id="giveItemUser" maxlength="24" required>
+              <label for="giveItemNum" class="admin-label">Item number</label>
+              <input class="inputTextStyle admin-input" type="text" id="giveItemNum" placeholder="e.g. 2" maxlength="20" required>
+              <button type="submit" class="btn btn-buy">Give Item</button>
+            </form>
+            <div class="admin-msg" id="giveItemMsg" role="status" hidden></div>
+          </div>
+          <div class="admin-box admin-wide">
+            <h3 class="admin-box-title">Groups</h3>
+            <p class="admin-help">Search a group name. <b>Verify</b> adds the Verified check next to the group's name on the groups pages. Leave the box empty to see the newest groups.</p>
+            <input class="inputTextStyle admin-input" type="search" id="groupSearch" placeholder="Search by group name" maxlength="50" aria-label="Search groups" autocomplete="off">
+            <div class="user-list" id="groupList"></div>
+            <div class="admin-msg" id="groupMsg" role="status" hidden></div>
+          </div>
+          <div class="admin-box admin-wide">
+            <h3 class="admin-box-title">Edit Items</h3>
+            <p class="admin-help">Set whether an item is for sale, its prices, when it releases and whether it is limited.</p>
+            <input class="inputTextStyle admin-input" type="search" id="itemSearch" placeholder="Search by name, number or id" maxlength="100" aria-label="Search items">
+            <div class="admin-items" id="itemList"></div>
+            <form id="editForm" class="admin-edit" autocomplete="off" hidden>
+              <h4 class="admin-edit-title" id="editTitle"></h4>
+              <div class="admin-check"><input type="checkbox" id="editSale"><label for="editSale">For sale</label></div>
+              <div class="admin-row">
+                <div><label class="admin-label" for="editRobux">Robux price</label><input class="inputTextStyle admin-input" type="number" min="0" step="1" id="editRobux" placeholder="None"></div>
+                <div><label class="admin-label" for="editTix">Tix price</label><input class="inputTextStyle admin-input" type="number" min="0" step="1" id="editTix" placeholder="None"></div>
+              </div>
+              <label class="admin-label" for="editRelease">Release time (your local time)</label>
+              <div class="admin-row-inline">
+                <input class="inputTextStyle admin-input" type="datetime-local" id="editRelease">
+                <button type="button" class="btn btn-box" id="editReleaseClear">Release now</button>
+              </div>
+              <p class="admin-hint">Until this time the item is hidden from the catalog. Leave empty for released.</p>
+              <label class="admin-label" for="editLimited">Limited</label>
+              <div class="admin-row-inline">
+                <select class="admin-select" id="editLimited">
+                  <option value="none">Not limited</option>
+                  <option value="Limited">Limited</option>
+                  <option value="LimitedUnique">Limited Unique</option>
+                </select>
+                <img id="editLimitedIcon" class="admin-limited-icon" alt="" hidden>
+              </div>
+              <div id="copiesWrap" hidden>
+                <label class="admin-label" for="editCopies">Copies available</label>
+                <input class="inputTextStyle admin-input" type="number" min="0" step="1" id="editCopies" placeholder="Unlimited">
+              </div>
+              <div class="admin-actions">
+                <button type="submit" class="btn btn-buy" id="editSave">Save</button>
+                <button type="button" class="btn btn-cancel" id="editCancel">Cancel</button>
+              </div>
+              <div class="admin-msg" id="editMsg" role="status" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <dialog class="section-dialog" id="sectionDialog">
+    <div class="dialog-body">
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogText"></p>
+      <div class="dialog-actions">
+        <button type="button" class="dialog-close" id="closeDialog">Close</button>
+        <button type="button" class="logout" id="logout" hidden>Log out</button>
+      </div>
+    </div>
+  </dialog>
+  <script src="/assets/auth.js"></script>
+  <script src="/assets/home.js"></script>
+  <script src="/assets/admin.js"></script>
+</body>
+</html>

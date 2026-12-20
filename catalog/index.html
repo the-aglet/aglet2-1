@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalog | AGLET</title>
+  <link rel="stylesheet" href="/assets/globals.css">
+  <link rel="stylesheet" href="/assets/home.css">
+  <link rel="stylesheet" href="/assets/restyle.css">
+  <link rel="stylesheet" href="/assets/buttons.css">
+  <link rel="stylesheet" href="/assets/catalog.css">
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="menu-toggle" id="toggleSidebar" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false"><span class="menu-icon has-asset" data-icon="menu" aria-hidden="true"><img src="/assets/icons/menu.svg" alt=""></span></button>
+      <a class="brand" href="/home" aria-label="Aglet home">
+        <span class="brand-slot has-asset" data-icon="logo"><img src="/assets/icons/aglet-logo.png" alt="Aglet"></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="/games" class="top-link">Games</a>
+        <a href="/catalog" class="top-link active" aria-current="page">Catalog</a>
+        <a href="/create" class="top-link">Create</a>
+        <a href="/donate" class="top-link">Donate</a>
+      </nav>
+      <form class="search" id="searchForm" action="/games" method="get" role="search">
+        <input type="search" name="keyword" id="searchInput" aria-label="Search" placeholder="Search" required>
+        <button type="submit" class="search-button" aria-label="Search"><span class="search-icon has-asset" data-icon="search" aria-hidden="true"><img src="/assets/icons/search.svg" alt=""></span></button>
+      </form>
+      <div class="top-account">
+        <span class="top-username">OnlyTwentyCharacters</span>
+        <button type="button" class="balance" data-section="Robux" aria-label="Robux balance: 0"><span class="currency-icon has-asset" data-icon="robux" aria-hidden="true"><img src="/assets/icons/robux.svg" alt=""></span><span>0</span></button>
+        <button type="button" class="balance" data-section="Tix" aria-label="Tix balance: 0"><span class="currency-icon ticket has-asset" data-icon="tix" aria-hidden="true"><img src="/assets/icons/tix.svg" alt=""></span><span>0</span></button>
+        <button type="button" class="settings-button" data-section="Settings" aria-label="Settings"><span class="settings-icon has-asset" data-icon="settings" aria-hidden="true"><img src="/assets/icons/settings.svg" alt=""></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="account-preview">
+        <span class="avatar-render small" data-render-slot="sidebar"><img data-avatar-head alt="" hidden></span>
+        <span class="username">OnlyTwentyCharacters</span>
+      </div>
+      <nav class="side-nav" aria-label="Account navigation">
+        <a class="nav-item" href="/home"><span class="nav-icon has-asset" data-icon="home" aria-hidden="true"><img src="/assets/icons/home.svg" alt=""></span><span>Home</span></a>
+        <a class="nav-item" href="/profile"><span class="nav-icon has-asset" data-icon="profile" aria-hidden="true"><img src="/assets/icons/profile.svg" alt=""></span><span>Profile</span></a>
+        <a class="nav-item" href="/messages"><span class="nav-icon has-asset" data-icon="messages" aria-hidden="true"><img src="/assets/icons/messages.svg" alt=""></span><span>Messages</span></a>
+        <a class="nav-item" href="/friends"><span class="nav-icon has-asset" data-icon="friends" aria-hidden="true"><img src="/assets/icons/friends.svg" alt=""></span><span>Friends</span></a>
+        <a class="nav-item" href="/avatar"><span class="nav-icon has-asset" data-icon="avatar" aria-hidden="true"><img src="/assets/icons/avatar.svg" alt=""></span><span>Avatar</span></a>
+        <a class="nav-item" href="/inventory"><span class="nav-icon has-asset" data-icon="inventory" aria-hidden="true"><img src="/assets/icons/inventory.svg" alt=""></span><span>Inventory</span></a>
+        <a class="nav-item" href="/trades"><span class="nav-icon has-asset" data-icon="trade" aria-hidden="true"><img src="/assets/icons/trade.svg" alt=""></span><span>Trade</span></a>
+        <a class="nav-item" href="/groups"><span class="nav-icon has-asset" data-icon="groups" aria-hidden="true"><img src="/assets/icons/groups.svg" alt=""></span><span>Groups</span></a>
+        <a class="nav-item" href="/forums"><span class="nav-icon has-asset" data-icon="forums" aria-hidden="true"><img src="/assets/icons/forums.svg" alt=""></span><span>Forums</span></a>
+        <a class="nav-item" href="/support"><span class="nav-icon has-asset" data-icon="support" aria-hidden="true"><img src="/assets/icons/support.svg" alt=""></span><span>Support</span></a>
+      </nav>
+      <button type="button" class="upgrade" data-section="Upgrade">Upgrade Now</button>
+    </aside>
+    <div class="mobile-backdrop" id="mobileBackdrop" hidden></div>
+    <main class="main">
+      <div class="content catalog-content">
+        <div class="catalog-page">
+          <div class="catalog-header">
+            <h1><a href="/catalog">Catalog</a></h1>
+            <form class="catalog-inputs" id="catalogSearch" role="search">
+              <input class="inputTextStyle" type="search" id="catalogSearchInput" placeholder="Search" aria-label="Search the catalog" maxlength="100">
+              <select class="catalog-cat-select" id="catalogCategory" aria-label="Search category"></select>
+              <button type="submit" class="catalog-search-btn" aria-label="Search"><img src="/assets/icons/search.svg" alt=""></button>
+            </form>
+          </div>
+          <button type="button" class="btn btn-box catalog-nav-toggle" id="catNavToggle">Categories &amp; filters</button>
+          <div class="catalog-body">
+            <div class="catalog-options" id="catOptions">
+              <div class="opt-wrap cat-wrap">
+                <h3 class="opt-header">Category</h3>
+                <div id="catNav" aria-label="Catalog categories"></div>
+              </div>
+              <div class="opt-wrap filter-wrap">
+                <h3 class="opt-header">Filters</h3>
+                <h5 class="filter-header">Genre</h5>
+                <button type="button" class="all-genres" id="allGenres">All Genres</button>
+                <div id="genreList"></div>
+                <h5 class="filter-header">Creator</h5>
+                <div class="filter-opt"><input type="radio" name="creator" id="creator-all" value="all" checked><label for="creator-all">All Creators</label></div>
+                <div class="filter-opt"><input type="radio" name="creator" id="creator-aglet" value="aglet"><label for="creator-aglet">AGLET</label></div>
+                <div class="filter-opt"><input type="radio" name="creator" id="creator-name" value="name">
+                  <div class="stack"><input class="inputTextStyle" type="text" id="creatorName" placeholder="Username" maxlength="100" pattern="[a-zA-Z0-9_ ]{0,100}" aria-label="Creator username"><button type="button" class="btn btn-continue go-btn" id="creatorGo">Go</button></div></div>
+                <h5 class="filter-header">Creator Type</h5>
+                <div class="filter-opt"><input type="radio" name="ctype" id="ctype-user" value="User"><label for="ctype-user">User</label></div>
+                <div class="filter-opt"><input type="radio" name="ctype" id="ctype-group" value="Group"><label for="ctype-group">Group</label></div>
+                <h5 class="filter-header">Currency</h5>
+                <div class="filter-opt"><input type="radio" name="currency" id="cur-any" value="any" checked><label for="cur-any">Any</label></div>
+                <div class="filter-opt"><input type="radio" name="currency" id="cur-robux" value="robux"><label for="cur-robux">Robux</label></div>
+                <div class="filter-opt"><input type="radio" name="currency" id="cur-tix" value="tickets"><label for="cur-tix">Tickets</label></div>
+                <h5 class="filter-header">Price</h5>
+                <div class="filter-opt"><input type="radio" name="price" id="price-any" value="any" checked><label for="price-any">Any Price</label></div>
+                <div class="filter-opt"><input type="radio" name="price" id="price-range" value="range">
+                  <div class="stack"><input class="inputTextStyle" type="number" min="0" id="priceMin" placeholder="Min" aria-label="Minimum price"><input class="inputTextStyle" type="number" min="0" id="priceMax" placeholder="Max" aria-label="Maximum price"><button type="button" class="btn btn-continue go-btn" id="priceGo">Go</button></div></div>
+              </div>
+            </div>
+            <div class="catalog-results-col">
+              <div class="crumbs">
+                <div class="crumbs-path" id="crumbPath"></div>
+                <div class="crumbs-count" id="crumbCount"></div>
+                <div class="sort-row"><select class="sort-select" id="catalogSort" aria-label="Sort catalog items"></select></div>
+              </div>
+              <div class="catalog-grid" id="catalogGrid"></div>
+              <div class="catalog-pager" id="catalogPager" hidden>
+                <button type="button" id="pgPrev" aria-label="Previous page">&lsaquo;</button>
+                <span class="pages" id="pgText"></span>
+                <button type="button" id="pgNext" aria-label="Next page">&rsaquo;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <dialog class="section-dialog" id="sectionDialog">
+    <div class="dialog-body">
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogText"></p>
+      <div class="dialog-actions">
+        <button type="button" class="dialog-close" id="closeDialog">Close</button>
+        <button type="button" class="logout" id="logout" hidden>Log out</button>
+      </div>
+    </div>
+  </dialog>
+  <script src="/assets/auth.js"></script>
+  <script src="/assets/home.js"></script>
+  <script src="/assets/catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+.donate-content{max-width:1000px}
+.donate-hero{background:linear-gradient(135deg,#f3f8fb,#fff);border:1px solid var(--panel-border);padding:26px 22px;text-align:center;margin-bottom:16px}
+.donate-hero h1{font-size:30px;font-weight:600;margin:0 0 10px}.donate-hero p{max-width:640px;margin:0 auto 8px;font-size:14px;line-height:1.5;color:var(--text-color-secondary-dark)}
+.chips{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:14px}.chips span{background:#e6eff4;border-radius:20px;font-size:12px;font-weight:600;padding:6px 11px}
+.demo-banner{background:#fff8e1;border:1px solid #f0d98a;padding:10px 14px;font-size:13px;margin-bottom:18px}
+.tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.tier{background:#fff;border:2px solid transparent;box-shadow:0 1px 3px rgba(25,25,25,.15);padding:14px;display:flex;flex-direction:column;align-items:center;text-align:center;font:inherit;position:relative;transition:transform .15s}
+.tier:hover{transform:translateY(-3px)}.tier[aria-pressed=true]{border-color:var(--action-blue)}
+.tier .art{width:100%;aspect-ratio:1;background:#e3e3e3;display:grid;place-items:center;font-size:44px;margin-bottom:10px}
+.tier .amount{font-size:26px;font-weight:700;color:var(--action-blue)}.tier .tname{font-size:14px;font-weight:600;margin:2px 0 6px}.tier .robux{font-size:13px;margin-bottom:10px}
+.tier .cta{width:100%;margin-top:auto;background:var(--action-blue);color:#fff;border-radius:4px;padding:7px 0;font-size:14px}
+.tier[aria-pressed=true] .cta{background:var(--success-color)}
+.tag{position:absolute;top:8px;right:8px;background:var(--action-blue);color:#fff;font-size:10px;padding:4px 6px;border-radius:3px}
+.donate-section{margin-top:34px}.donate-section h2{font-size:21px;font-weight:600;border-bottom:1px solid var(--text-color-secondary);padding-bottom:6px;margin-bottom:12px}
+.pay-box,.perks{background:#fff;box-shadow:0 1px 3px rgba(25,25,25,.15);padding:16px 20px;font-size:14px;line-height:1.5}
+.perks p{margin:0 0 10px}.perks p:last-child{margin:0}
+.perk-tag{display:inline-block;background:var(--action-blue);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:4px;margin-right:10px;text-transform:uppercase;letter-spacing:.5px}
+.pay-box p{margin:0 0 8px}.pay-box ul{margin:8px 0 0;padding-left:20px}
