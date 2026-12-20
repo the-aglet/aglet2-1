@@ -1,0 +1,92 @@
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_217A4_1.txt  (24 lines, 0 interesting)
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_C1F10_2.txt  (580 lines, 16 interesting)
+4.32599 95ac: Replicator created for player 127.0.0.1|56492
+4.32599 95ac: Replicator created: 0F9148E4
+4.35680 95ac: ServerReplicator:processTicket
+4.35680 95ac: ServerReplicator:processTicket - remoteProtocolVersion = 36
+4.35680 95ac: ServerReplicator:processTicket - sendTop
+4.35680 95ac: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+4.35680 95ac: ServerReplicator::teachSchema()
+4.35680 95ac: ServerReplicator:sendTop - begin
+4.35680 95ac: Player authenticated = 1
+4.45794 95ac: ServerReplicator:InstallRemotePlayer. UserID: 2
+4.45794 95ac: ServerReplicator:InstallRemotePlayer - LoadCharacter
+55.16425 5d3c: Raknet: connection lost
+55.16425 5d3c: Raknet: connection lost: connectMode: 3, timeMS:243717782, connectionTime 243666909
+55.16425 5d3c: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+55.19375 95ac: Disconnecto from 127.0.0.1|56492: ID_DISCONNECTION_NOTIFICATION
+55.22255 95ac: Removing replicator instance: 0F9148E4
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_C1F10_1.txt  (100 lines, 8 interesting)
+1.46615 2f40: [aglet] auth off via method: ok
+1.46615 2f40: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+1.46615 2f40: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+1.49515 2f40: [aglet] diag6 SetTimeout: ok
+4.45794 95ac: [aglet] diag9 player added, CharacterAutoLoads=true
+4.45794 95ac: [aglet] player added: Hello123 2
+55.19375 95ac: Disconnect from 127.0.0.1|56492
+55.22255 95ac: [aglet] player removing: Hello123
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_217A4_2.txt  (70 lines, 12 interesting)
+1.35120 58d4: playerConnect connecting to server @ 1.351200 s
+1.38614 10c8: Replicator created for player 127.0.0.1|53640
+1.38714 10c8: Replicator created: 2219281C
+1.46955 14dc: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+52.21397 0828: Reporting network metric: OtherDisconnect_AfterLoadFinished. Time since last metric = 50708
+52.21397 0828: Client:Disconnect
+52.22595 0828: Replicator destroyed: 2219281C
+52.23493 9f20: Raknet: connection lost
+52.23493 9f20: Raknet: connection lost: connectMode: 1, timeMS:243717782, connectionTime 243666909
+52.23493 9f20: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+52.27683 0828: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+52.28182 0828: Client:Disconnect
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_4EA9C_1.txt  (7 lines, 0 interesting)
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_4EA9C_2.txt  (34 lines, 1 interesting)
+1.40237 7010: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_0AC16_1.txt  (22 lines, 0 interesting)
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_AD3D0_2.txt  (418 lines, 16 interesting)
+4.43856 3d6c: Replicator created for player 127.0.0.1|53041
+4.43856 3d6c: Replicator created: 0F76DE04
+4.47757 3d6c: ServerReplicator:processTicket
+4.47757 3d6c: ServerReplicator:processTicket - remoteProtocolVersion = 36
+4.47757 3d6c: ServerReplicator:processTicket - sendTop
+4.47757 3d6c: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+4.47757 3d6c: ServerReplicator::teachSchema()
+4.47757 3d6c: ServerReplicator:sendTop - begin
+4.47857 3d6c: Player authenticated = 1
+4.55686 3d6c: ServerReplicator:InstallRemotePlayer. UserID: 2
+4.56087 3d6c: ServerReplicator:InstallRemotePlayer - LoadCharacter
+40.73139 9890: Raknet: connection lost
+40.73139 9890: Raknet: connection lost: connectMode: 3, timeMS:244315800, connectionTime 244279478
+40.73139 9890: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+40.74574 3d6c: Disconnecto from 127.0.0.1|53041: ID_DISCONNECTION_NOTIFICATION
+40.76104 3d6c: Removing replicator instance: 0F76DE04
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_AD3D0_1.txt  (104 lines, 8 interesting)
+2.44988 19bc: [aglet] auth off via method: ok
+2.44988 19bc: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+2.44988 19bc: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+2.47982 19bc: [aglet] diag6 SetTimeout: ok
+4.55787 3d6c: [aglet] diag9 player added, CharacterAutoLoads=true
+4.55887 3d6c: [aglet] player added: Hello123 2
+40.74574 3d6c: Disconnect from 127.0.0.1|53041
+40.76104 3d6c: [aglet] player removing: Hello123
+
+=== C:\Users\BestComp.cz\AppData\Local\Roblox\logs\log_0AC16_2.txt  (70 lines, 12 interesting)
+1.46677 68bc: playerConnect connecting to server @ 1.466767 s
+1.49866 7d1c: Replicator created for player 127.0.0.1|53640
+1.49866 7d1c: Replicator created: 217DFF2C
+1.59619 2674: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+37.78035 30a0: Reporting network metric: OtherDisconnect_AfterLoadFinished. Time since last metric = 36149
+37.78035 30a0: Client:Disconnect
+37.79238 30a0: Replicator destroyed: 217DFF2C
+37.80025 4734: Raknet: connection lost
+37.80025 4734: Raknet: connection lost: connectMode: 1, timeMS:244315800, connectionTime 244279478
+37.80025 4734: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+37.81627 30a0: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+37.82328 30a0: Client:Disconnect

@@ -4,7 +4,7 @@
 	local_certs
 }
 
-https://aglets.com, https://www.aglets.com, https://api.aglets.com, https://data.aglets.com, https://assetgame.aglets.com, https://cdn.aglets.com, https://setup.aglets.com, https://chat.aglets.com, https://versioncompatibility.api.aglets.com, https://clientsettings.api.aglets.com {
+https://aglets.com, https://www.aglets.com, https://api.aglets.com, https://data.aglets.com, https://assetgame.aglets.com, https://cdn.aglets.com, https://setup.aglets.com, https://chat.aglets.com, https://versioncompatibility.api.aglets.com, https://clientsettings.api.aglets.com, https://versioncompatibility.api.w.aglets.com, https://api.w.aglets.com, https://clientsettings.api.w.aglets.com {
 	tls internal
 	reverse_proxy 127.0.0.1:8000
 }

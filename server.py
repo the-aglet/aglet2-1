@@ -2163,6 +2163,16 @@ class Handler(SimpleHTTPRequestHandler):
         for n in 'Network NetworkJoin NetworkReplicator NetworkPeer NetworkSchema NetworkReadItem NetworkStreaming NetworkCache NetworkOwnership Replicator Replication ReplicationCall ClientReplicator ServerReplicator ReplicatorAdded RakNet Raknet RakNetDisconnect RakNetExploit Join ServerJoin ClientJoin_All JoinConfigLog JoinTimeCounters Hash HashRejected HashStats HashNew HashLocal HashMisc HashGold Security SecurityKey SecurityKeyDuringJoin SecurityKeyMismatch SecurityKeyRejected SecurityMismatch SecurityDev SecurityException SecurityDataUpdater Kick ServerLuaKick ServerDisconnectReason Disconnect DisconnectReport2 ClientDisconnectReason PlayerDisconnecting Players PlayersService PlayerAdded PlayerAddedEarly PlayerRemoving PlayerInstalled PlayerConnecting PlayerConnect Ticket TicketProcessed Authentication ClientLoad ClientNetwork NetPmc NetPmcError NetPmcPending PmcModified DataModel DataModelJob DataModelArbiter Player PlayerlessDuringJoin ServerPlayerFilterConfig'.split():
             d['FLog' + n] = '7'
             d['DFLog' + n] = '7'
+        # diag10: anti-cheat / challenge settings off
+        for n in ('NewChallenges', 'ChallengeActions', 'AacReportPerMyriad', 'DisconnectReportPermyriad', 'AslrPmcPermyriad'):
+            for pre, val in (('DFFlag', 'False'), ('FFlag', 'False'), ('DFInt', '0'), ('FInt', '0'), ('DFString', ''), ('FString', '')):
+                d[pre + n] = val
+        # diag16: script hash / security flags
+        for pre in ('FFlag', 'DFFlag', 'SFFlag'):
+            d[pre + 'VerifyScriptHash'] = 'False'
+        for pre in ('FLog', 'DFLog'):
+            for n in ('ScriptSecurityError', 'VerifyScriptHash'):
+                d[pre + n] = '7'
         d['FFlagDebugLocalRccServerConnection'] = 'True'
         d['DFFlagDebugLocalRccServerConnection'] = 'True'
         d['DFFlagDebugDisableTimeoutDisconnect'] = 'True'
@@ -2205,7 +2215,7 @@ class Handler(SimpleHTTPRequestHandler):
         """RCC downloads which client builds it accepts (versioncompatibility.api host). An empty list = every client is dropped."""
         if low == '/getallowedmd5hashes':
             data = self.client_md5s() + ['c69dd7a97028338d58f0b49304be8d91', 'random']
-        elif low == '/getsecurityKeys'.lower():
+        elif low in ('/getallowedsecuritykeys', '/getsecuritykeys'):
             data = ['test', '^7O^lE^', '^7O^lE^\u0011', 'dev', '0.1.0.0', '0.1.0.1', '0.1.0.2']
         else:
             data = ['0.%d.%dpcplayer' % (a, b) for a in range(200, 330) for b in (0, 1)] + ['INTERNALiosapp', '2.271.0androidapp']
@@ -2233,8 +2243,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json(200, {'success': True, 'userList': [], 'total': 0})
         if low in ('/universes/validate-place-join', '/game/validate-place-join'):
             return self.rcc_validate()
-        if low.rstrip('/') in ('/getallowedmd5hashes', '/getallowedsecurityversions', '/getsecuritykeys'):
-            return self.rcc_security(low.rstrip('/'))
+        if norm.rstrip('/') in ('/getallowedmd5hashes', '/getallowedsecurityversions', '/getallowedsecuritykeys', '/getsecuritykeys'):
+            return self.rcc_security(norm.rstrip('/'))
         if low == '/login/negotiate.ashx':
             return self.send_bytes(200, b'0', 'text/plain')
         if low.startswith('/game/'):

@@ -1,0 +1,24 @@
+0.08400 0828: setAssetFolder content
+0.42727 0828: Info: Exception thrown in loadState Not allowed to add that under settings
+0.43026 0828: CrashReporter Start
+0.43026 5e28: WatcherThread Started
+0.43126 0828: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F217A4%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+0.78074 0828: Error: Important !Loading shader files
+0.78472 0828: Info: Initializing new game
+0.79168 0828: account = UA-43420590-13, schedule = 500
+1.31726 58d4: ! Joining game '716b8154-2167-4ea0-b721-ab46eeeec5e4' place 4 at 127.0.0.1
+1.35120 58d4: Connecting to localhost:53640
+1.38514 10c8: Connection accepted from 127.0.0.1|53640
+1.47055 14dc: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+1.55508 3bac: Error: Players.Hello123.PlayerGui.AgletLocalTest
+1.55608 3bac: Error: Players.Hello123.PlayerScripts.ControlScript
+1.55608 3bac: Error: Players.Hello123.PlayerScripts.CameraScript
+1.55608 3bac: Error: Players.Hello123.PlayerScripts.ChatScript
+1.55608 3bac: Error: Players.Hello123.PlayerScripts.BubbleChat
+1.62379 7e84: Error: Workspace.Hello123.Sound.LocalSound
+1.62379 7e84: Error: Workspace.Hello123.Animate
+5.22252 1be4: Error: Image "https://www.roblox.com/asset/?id=261882463" failed to load in "CoreGui.RobloxGui.DeveloperConsole.OptionsButton.Image.Image": Request failed
+5.22252 79f0: Error: Image "https://www.roblox.com/asset/?id=261878266" failed to load in "CoreGui.RobloxGui.DeveloperConsole.Exit.Image.Image": Request failed
+5.22453 7640: Error: Image "https://www.roblox.com/asset/?id=261880743" failed to load in "CoreGui.RobloxGui.DeveloperConsole.Resize.Image.Image": Request failed
+16.42676 1be4: Error: Image "https://www.roblox.com/asset/?id=261880783" failed to load in "CoreGui.RobloxGui.DeveloperConsole.Scrollbar.Frame.Up.Image": Request failed
+16.42775 96d8: Error: Image "https://www.roblox.com/asset/?id=261904959" failed to load in "CoreGui.RobloxGui.DeveloperConsole.Scrollbar.Frame.Bar.Image.Image": Request failed

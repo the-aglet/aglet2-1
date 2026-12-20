@@ -1,0 +1,154 @@
+00ba8a40  boost::thread_resource_error
+00baaa48  Invalid download
+00baab54  ValidateBootstrapperVersion Fail Loading Version Info
+00bb2aac  ErrorUploader
+00bb87f8  Failed to upload video
+00bb9464  fetchAndValidateScript %s failed to http.get because %s
+00bba170  GameStartFailureJoinScript
+00bba18c  PlaceLauncher failure - failed to fetch join script.
+00bba1c4  Could not connect to game due to join script failure
+00bba37c  Failed to Load Client Settings
+00bba4d8  PlaceLauncher: Teleport failed because join script failed to load
+00bbcf6f  B%s "%s" failed to load in "%s": %s
+00bbcf94  %s "%s" failed to load: %s
+00bc084c  LoadingScript Error: %s
+00bc20b0  DataModel::gameStartInfoLoadedHelperError
+00bc20dc  DataModel::gameStartInfoLoadedHelperError %s
+00bc47f0  invalid vector<T> subscript
+00bc4910  Content failed to load for %s because %s
+00bc497c  ContentProvider:Preload() failed for %s
+00bc49a4  ContentProvider:PreloadAsync() failed for %s
+00bc4a0c  Unable to load %s
+00bc4ae0  ContentProvider::getFileAsync_loaded cannot register file
+00bce850  %s failed to load %s because %s
+00bcfff4  SoundChannel loadState(%d) setSoundId cannot load
+00bd00b0  onSoundLoaded cannot load sound %s
+00bd0de8  Solid Model - failed to load physics data: %s
+00bd2cc8  Error loading file.
+00bd35a0  A call to a standard soundcard driver failed, which could possibly mean a bug in the driver or resources were missing or exhausted.
+00bd3790  A resource that the plugin requires cannot be found. (ie the DLS file for MIDI playback)
+00bd4504  RCCLoadFMOD-FailSysCreate
+00bd45cc  RCCLoadFMOD-FMODInitFailure
+00bd45e8  RCCLoadFailure
+00bd4a60  SoundService:PlayLocalSound failed (Sound could not be loaded)
+00bd8d50  Players:GetCharacterAppearanceAsync() Error loading character appearance %s: %s
+00bd9544  Cannot kick a non-local Player from a LocalScript
+00bdc0b0  ScriptsDisabled
+00bdc3d8  Requested module experienced an error while loading
+00bdc594  Unprotected error in call to Lua API (%s)
+00bdc690  Failed to create Lua state
+00bdcd50  Unknown error with remote module loading asset id %d
+00bdcfe0  Error occurred, no output from Lua.
+00be3894  PlaceFilter_LegacyBodyColorsOnCharacterLoadFailure
+00be38c8  LegacyBodyColorsOnCharacterLoadFailure
+00be3a6c  ScriptSecurityError
+00be43dc  Cannot load data from Player that is not in DataModel
+00be4480  LocalScripts cannot use LoadNumber
+00be44d8  LocalScripts cannot use SaveNumber
+00be452c  LocalScripts cannot use LoadBoolean
+00be4550  LocalScripts cannot use SaveBoolean
+00be45a8  LocalScripts cannot use LoadString
+00be45cc  LocalScripts cannot use SaveString
+00be4620  LocalScripts cannot use LoadInstance
+00be4648  LocalScripts cannot use SaveInstance
+00be483c  Error loading character gear %s: %s
+00be48c4  LoadCharacter: Failed to spawn player, player not in world.
+00be4938  LoadCharacter: Failed to apply character appearance, player not in world.
+00bedc7c  LuaTypeErrors
+00bef0f8  PANIC: unprotected error in call to Lua API (%s)
+00beff78  Unable to query property %s. It is not scriptable
+00bf002c  Unable to assign property %s. It is not scriptable
+00bf0060  Unable to assign property %s. Script write access is restricted
+00bf45c0  Animation failed to load
+00bf45dc  Animation failed to load, assetId: %s
+00bf7c00  Calling FilterString from LocalScripts is deprecated and will be disabled in the future. Please do your text filtering from server-side Scripts.
+00bf9050  PlaceFilter_UploadUntranslatedRejectUsernames
+00bf9080  UploadUntranslatedRejectUsernames
+00bf944c  Error in loading CorescriptLocalization.json file
+00bf9494  LocalizationTable::loadTermsFromContents ERROR1
+00bf94cc  LocalizationTable::loadTermsFromContents ERROR2
+00bf94fc  LocalizationTable::loadTermsFromContents ERROR3
+00bf952c  LocalizationTable::loadTermsFromContents ERROR4
+00bf955c  LocalizationTable::loadTermsFromContents ERROR5
+00bf958c  LocalizationTable::loadTermsFromContents ERROR6(%s)
+00bfc0d4  %s failed because not called from server script.
+00bfc4d4  PointsService requires loadstring to be disabled.
+00bfd464  LuaWebService error
+00c00328  TweenService:Create unable to assign property '%s' on object '%s'. Script write access is restricted
+00c017f0  VerifyScriptHash
+00c01d40  Error loading core script %s
+00c028d8  Failed to start test scripts
+00c028f8  Unable to start test script
+00c02914  Unable to stop test script
+00c04040  402: Request Failed. LuaWebService Inaccessible when game shutting down.
+00c04654  Cannot access LuaWebService
+00c16e54  Failed to get script context from %s
+00c16f60  Failed to fetch source of MergeSort corescript
+00c19830  PlaceFilter_SoundLoadAsyncFailureDetailed
+00c1985c  SoundLoadAsyncFailureDetailed
+00c19958  Sound failed to load %s : %s because %s
+00c199b0  Sound load failed, context is null.
+00c199d4  Sound load failed(%s) for context(%s)
+00c19a28  tryLoadAsync_contentProviderLoaded failed, soundService null
+00c19a68  tryLoadAsync_contentProviderLoaded failed, fmod system null
+00c19aa4  tryLoadAsync_contentProviderLoaded failed, isfilemodel
+00c19adc  tryLoadAsync_contentProviderLoaded failed, invalidateloadasync
+00c19b40  Sound::tryLoadContentAsync_contentProviderLoaded createStream fail(%d)
+00c19b88  Sound::tryLoadAsync_contentProviderLoaded cannot find ContentProvider
+00c19c20  Sound::tryLoadContentAsync_contentProviderLoaded createSound fail(%d)
+00c19c68  Audio filed failed to load, unable to access FMOD UserData. Error(%d).
+00c19cb0  Audio file failed to load (%d).
+00c19d08  InvalidateAsyncLoad
+00c19d1c  Sound failed to load, file not found. 
+00c19d44  Sound failed to load, unsupported file format. 
+00c19d74  Sound failed to load, error code %d. 
+00c19dc4  SoundLoadAsyncFail-Total
+00c19de0  SoundLoadAsyncFail-WIN32
+00c19ef0  FMODPlaybackChannel::createFMODChannelIfPlayingAndReadyToLoad_SoundLoaded -- cannot find soundservice
+00c19f58  FMODPlaybackChannel::createFMODChannelIfPlayingAndReadyToLoad_SoundLoaded -- FMOD Sound failed to load
+00c281e8  Unable to load plugin icon.
+00c28238  Encountered error while loading plugin icon %s
+00c28f54  PlaceFilter_LuaDebuggerBreakOnError
+00c28f98  LuaDebuggerBreakOnError
+00c29670  Cannot attach debugger to a null script
+00c29698  Can't debug script %s because debugging is disabled
+00c29864  Debugger data cannot be loaded
+00c2d054  Upload GZip error %d, ZLib error %d, "%s"
+00c35678  MaterialTable: failed to load %s: %s
+00c39f84  Access denied to remote resource
+00c3a1c8  Upload failed (at start/before it took off)
+00c3a6e0  Failed to load CRL file (path? access rights?, format?)
+00e82128  compileModuleFolderFromPath cannot compile scripts
+00e88b08  ClassDescriptor failed to learn (invalid idx %s)
+00e88b3c  ClassDescriptor failed to learn %s
+00e88b60  EventDescriptor failed to learn (invalid idx %s)
+00e88bd4  EventDescriptor failed to learn %s
+00e88bf8  PropertyDescriptor failed to learn (invalid idx %s)
+00e8ef50  ERROR: %d resources are not destroyed!
+00e91a2c  Image failed to load: %s
+00e91ef0  Mesh manager: '%s' upload FAILED with '%s'
+00e93280  ERROR: Cannot load font file %s
+00e959e8  Invalid DDS header: unrecognized resource dimension (%d)
+00ee645c  Invalid progressive parameters at scan script entry %d
+00ee64ac  Invalid scan script at entry %d
+00eeb60c  Unable to load Vulkan API
+00eec108  VULKAN ERROR: vkResetDescriptorPool(device, pool, 0) returned %d
+00eec150  VULKAN ERROR: vkCreateDescriptorPool(device, &poolInfo, nullptr, &pool) returned %d
+00f01788  Unable to load d3d11.dll
+00f01acc  Error creating shader resource view: %x
+00f02af0  VULKAN ERROR: vkAllocateDescriptorSets(deviceVk, &allocInfo, sets + (bufferDirtyMask ? 0 : 1)) returned %d
+00f02f30  VULKAN ERROR: vkCreateDescriptorSetLayout(device, &layoutInfo, nullptr, &result) returned %d
+00f04554  (Unable to load LibOVR)
+00f061b4  VRInitError_Driver_NotLoaded
+01066868  CryptVerifySignatureA
+01077e90  .?AV?$clone_impl@U?$error_info_injector@Vthread_resource_error@boost@@@exception_detail@boost@@@exception_detail@boost@@
+01077f18  .?AU?$error_info_injector@Vthread_resource_error@boost@@@exception_detail@boost@@
+01077f74  .?AVthread_resource_error@boost@@
+0107be68  .?AV?$bind_t@W4work_result@worker_thread@RBX@@P6A?AW4123@V?$shared_ptr@Udata@ErrorUploader@@@boost@@@ZV?$list1@V?$value@V?$shared_ptr@Udata@ErrorUploader@@@boost@@@_bi@boost@@@_bi@5@@_bi@boost@@
+0107bfc8  .?AV?$sp_counted_impl_p@Udata@ErrorUploader@@@detail@boost@@
+0109d6f8  .?AV?$GetSetImpl@P8DebugSettings@RBX@@BE?AW4ErrorReporting@12@XZP812@AEXW4312@@Z@?$PropDescriptor@VDebugSettings@RBX@@W4ErrorReporting@12@@Reflection@RBX@@
+0109dfd0  .?AV?$EnumPropDescriptor@VDebugSettings@RBX@@W4ErrorReporting@12@@Reflection@RBX@@
+0109e030  .?AVGetSet@?$TypedPropertyDescriptor@W4ErrorReporting@DebugSettings@RBX@@@Reflection@RBX@@
+010cb648  .?AULuaSyntaxError@ScriptStartOptions@ScriptContext@RBX@@
+0118b774  .?AVscheduler_resource_allocation_error@Concurrency@@
+01299f8d  CryptVerifySignatureA

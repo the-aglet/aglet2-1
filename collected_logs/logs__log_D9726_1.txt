@@ -1,0 +1,26 @@
+0.06900 6a64: setAssetFolder content
+0.42073 6a64: Info: Exception thrown in loadState Not allowed to add that under settings
+0.42273 6a64: CrashReporter Start
+0.42273 15e8: WatcherThread Started
+0.42273 6a64: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5FD9726%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+0.78792 6a64: Error: Important !Loading shader files
+0.79383 6a64: Info: Initializing new game
+0.80216 6a64: account = UA-43420590-13, schedule = 500
+1.32993 3a38: ! Joining game '91fd70ad-1ab1-4635-9acb-12665c93a6d6' place 6 at 127.0.0.1
+1.36503 3a38: Connecting to localhost:53640
+1.39913 7ad0: Connection accepted from 127.0.0.1|53640
+1.48477 7ad0: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+1.55163 7ad0: Error: Players.Hello123.PlayerScripts.ControlScript
+1.55264 7ad0: Error: Players.Hello123.PlayerScripts.CameraScript
+1.55264 7ad0: Error: Players.Hello123.PlayerScripts.ChatScript
+1.55264 7ad0: Error: Players.Hello123.PlayerScripts.BubbleChat
+1.63853 37ac: Error: Workspace.Hello123.Sound.LocalSound
+1.63853 37ac: Error: Workspace.Hello123.Animate
+197.65825 9cd8: Info: SoundService::getSampleRate: system value = 07C2364C, enabled value = 1
+197.65825 9cd8: Info: SoundService::getSampleRate: result = 48000
+197.85521 9cd8: Info: SoundService::createDSP: system value = 07C2364C, enabled value = 1
+197.89517 9cd8: Info: Video recording started
+199.17471 530c: Error: Image "https://www.roblox.com/asset/?id=261878266" failed to load in "CoreGui.RobloxGui.DeveloperConsole.Exit.Image.Image": Request failed
+199.17471 5c9c: Error: Image "https://www.roblox.com/asset/?id=261880743" failed to load in "CoreGui.RobloxGui.DeveloperConsole.Resize.Image.Image": Request failed
+199.17773 4914: Error: Image "https://www.roblox.com/asset/?id=261882463" failed to load in "CoreGui.RobloxGui.DeveloperConsole.OptionsButton.Image.Image": Request failed
+201.60626 9cd8: Info: Video recording stopped

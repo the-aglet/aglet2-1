@@ -1,0 +1,90 @@
+0.02300 8a70: CrashReporter Start
+0.02300 88d0: WatcherThread Started
+0.02400 8a70: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+0.02400 8a70: setAssetFolder C:\Users\BestComp.cz\Downloads\shittotrasnfertoperson-main\shittotrasnfertoperson-main\RCCService\RCC2017\Content\
+0.02600 8a70: Info: Initializing Roblox Web Service
+0.09500 8a70: Initializing CrashEvent request, url: l>http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F04A77%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+0.29601 8a70: Service Started on port 64991
+2.39884 0844: Info: DataModel Loading http://www.aglets.com/asset/place.ashx?id=5
+2.39884 0844: Info: DataModel Loading rbxasset://aglet/places/5_1.rbxl
+2.43077 0844: [aglet] auth off via method: ok
+2.43077 0844: [aglet] auth off via property: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+2.43077 0844: [aglet] auth required now: IsPlayerAuthenticationRequired is not a valid member of NetworkServer
+2.43077 0844: [aglet] StarterPlayer: StarterPlayer.StarterPlayerScripts (StarterPlayerScripts)
+2.43077 0844: [aglet] StarterPlayer: StarterPlayer.StarterCharacterScripts (StarterCharacterScripts)
+2.43077 0844: [aglet] Workspace children: 3
+2.43177 0844: [aglet] diag3 CharacterAutoLoads=true
+2.43177 0844: [aglet] diag3 setup done
+2.43177 0844: [aglet] diag4 Players.MaxPlayers = 12
+2.43177 0844: [aglet] diag4 Players.MaxPlayersInternal = 12
+2.43276 0844: [aglet] diag4 Players.PreferredPlayers = 1596876396
+2.43276 0844: [aglet] diag4 Players.NumPlayers = 0
+2.43276 0844: [aglet] diag4 game.PlaceId = 5
+2.43276 0844: [aglet] diag4 game.GameId = GameId is not a valid member of DataModel
+2.43476 0844: [aglet] diag4 game.CreatorId = 0
+2.43476 0844: [aglet] diag4 game.JobId = 747e3cbc-7ef2-42a8-beae-ccd830860876
+2.43476 0844: [aglet] diag4 ns.Port = 0
+2.43476 0844: [aglet] diag4 Players.NumPlayers type = number
+2.45771 0844: Started network server 127.0.0.1|53640
+2.45970 0844: [aglet] diag6 SetTimeout: ok
+4.17014 5c84: New connection from 127.0.0.1|54122
+
+4.23579 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadata
+4.23579 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataClass
+4.23678 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataItem
+4.23678 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataClasses
+4.23678 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataFunctions
+4.23778 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+4.23778 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataMember
+4.23778 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataProperties
+4.23778 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataEvents
+4.23778 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+4.23878 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataEnums
+4.23878 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataEnum
+4.23878 5c84: Warning: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+4.23878 5c84: Warning: ClassDescriptor failed to learn RenderSettings
+4.24677 5c84: Warning: Type failed to learn Resolution
+4.24777 5c84: Warning: Type failed to learn QualityLevel
+4.24777 5c84: Warning: Type failed to learn Antialiasing
+4.24777 5c84: Warning: Type failed to learn FramerateManagerMode
+4.24777 5c84: Warning: Type failed to learn GraphicsMode
+4.24777 5c84: Warning: Type failed to learn AASamples
+4.24977 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadata
+4.24977 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClass
+4.24977 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataItem
+4.24977 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataClasses
+4.25077 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataFunctions
+4.25077 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataYieldFunctions
+4.25077 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataMember
+4.25077 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataProperties
+4.25177 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEvents
+4.25177 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataCallbacks
+4.25177 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnums
+4.25177 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnum
+4.25177 5c84: [aglet] log: ClassDescriptor failed to learn ReflectionMetadataEnumItem
+4.25177 5c84: [aglet] log: ClassDescriptor failed to learn RenderSettings
+4.25276 5c84: [aglet] log: Type failed to learn Resolution
+4.25276 5c84: [aglet] log: Type failed to learn QualityLevel
+4.25276 5c84: [aglet] log: Type failed to learn Antialiasing
+4.25276 5c84: [aglet] log: Type failed to learn FramerateManagerMode
+4.25276 5c84: [aglet] log: Type failed to learn GraphicsMode
+4.25376 5c84: [aglet] log: Type failed to learn AASamples
+4.29071 5c84: [aglet] diag9 player added, CharacterAutoLoads=false
+4.29071 5c84: [aglet] diag3 added AGLET userId=1 parent=Players
+4.29071 5c84: [aglet] player added: AGLET 1
+4.29271 5c84: [aglet] diag3 ancestry changed, new parent=Players
+4.29271 5c84: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+4.29271 5c84: [aglet] diag3 player property changed: Parent
+4.29471 5c84: [aglet] diag3 removing AGLET
+4.29471 5c84: Stack Begin
+Script 'aglet-gameserver', Line 38
+Stack End
+4.29571 5c84: [aglet] player removing: AGLET
+4.29571 5c84: [aglet] diag3 ancestry changed, new parent=nil
+4.29571 5c84: Stack Begin
+Script 'aglet-gameserver', Line 34
+Stack End
+4.29671 5c84: [aglet] diag3 player property changed: Parent
+6.32978 5c84: [aglet] diag9 2s later: parent=nil players=0

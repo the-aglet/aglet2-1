@@ -1,0 +1,288 @@
+0.19056 4734: Create DataModel - heartbeat(1)
+0.19855 4734: DataModel created: 07A1D074
+1.29756 82f4: Create DataModel - heartbeat(1)
+1.30153 82f4: DataModel created: 0F57CE54
+1.36996 82f4: Setting place ID 6
+1.37096 82f4: NetworkServer:Create
+1.39084 82f4: NetworkServer:Start
+4.27600 8d04: NetworkServer:NewIncomingConnection
+4.27600 8d04: Server::OnReceive new connection @ 4.275998 s
+4.27700 8d04: Replicator created for player 127.0.0.1|59874
+4.27700 8d04: Replicator created: 0F7A0774
+4.31480 8d04: ServerReplicator:processTicket
+4.31480 8d04: ServerReplicator:processTicket - remoteProtocolVersion = 36
+4.31480 8d04: ServerReplicator:processTicket - sendTop
+4.31480 8d04: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+4.31480 8d04: ServerReplicator::teachSchema()
+4.31480 8d04: ServerReplicator:sendTop - begin
+4.31480 8d04: addTopReplicationContainers started at 4.314795 s
+4.31480 8d04: Created JoinDataItem(0x0F6D4D8C)
+4.31480 8d04: addTopReplicationContainer for Workspace called @ 4.314795 s
+4.31480 8d04: addTopReplicationContainer for Workspace ended @ 4.314795 s
+4.31480 8d04: addTopReplicationContainers JoinDataItem(0x0F6D4D8C) size 46
+4.31679 8d04: addTopReplicationContainers ended at 4.316793 s
+4.31679 8d04: Player authenticated = 1
+4.31679 8d04: initialSpawnName: 
+4.32778 8d04: Time to learn dictionaries = 11.245000 ms
+4.36874 8d04: JoinDataItem(0x0F6D4D8C) Finished writing 130 instances
+4.37074 8d04: 	Time: 4.994610 ms
+4.37074 8d04: ~JoinDataItem(0x0F6D4D8C) handled 130 instances over 1 invocations
+4.38272 8d04: receiveData bitstream 07A199E0, read offset 8
+4.38272 8d04: readItem 5, bitStream 07A199E0, offset 15
+4.38272 8d04: readItem 5, bitStream 07A199E0, offset 151
+4.38272 8d04: readItem 11, bitStream 07A199E0, offset 287
+4.38272 8d04: ServerReplicator:InstallRemotePlayer. UserID: 2
+4.38672 8d04: ServerReplicator:InstallRemotePlayer - LoadCharacter
+4.40914 2b44: Completed Player's JSON parsing...
+4.40914 2b44: loadChatInfoInternal.chatFilterType: blacklist
+4.41215 8d04: setCharacter received character @ 4.412150 s
+4.45928 8d04: receiveData bitstream 07A0D1D0, read offset 8
+4.46028 8d04: readItem 7, bitStream 07A0D1D0, offset 15
+4.46028 8d04: readItem 6, bitStream 07A0D1D0, offset 767
+4.46028 8d04: readItem 6, bitStream 07A0D1D0, offset 903
+4.46028 8d04: readItem 6, bitStream 07A0D1D0, offset 1039
+4.46028 8d04: readItem 6, bitStream 07A0D1D0, offset 1175
+4.46028 8d04: readItem 6, bitStream 07A0D1D0, offset 1311
+4.46028 8d04: readItem 7, bitStream 07A0D1D0, offset 1447
+4.54423 8d04: receiveData bitstream 0F89DD78, read offset 8
+4.54423 8d04: readItem 3, bitStream 0F89DD78, offset 10
+4.54423 8d04: readItem 3, bitStream 0F89DD78, offset 64
+4.54423 8d04: readItem 3, bitStream 0F89DD78, offset 118
+4.54423 8d04: readItem 3, bitStream 0F89DD78, offset 172
+4.78873 8d04: receiveData bitstream 0F653870, read offset 8
+4.78873 8d04: readItem 5, bitStream 0F653870, offset 15
+4.87441 8d04: receiveData bitstream 07969338, read offset 8
+4.87441 8d04: readItem 6, bitStream 07969338, offset 15
+4.87441 8d04: readItem 6, bitStream 07969338, offset 151
+4.87441 8d04: readItem 6, bitStream 07969338, offset 287
+4.87441 8d04: readItem 6, bitStream 07969338, offset 423
+5.17621 8d04: receiveData bitstream 0F653870, read offset 8
+5.17621 8d04: readItem 7, bitStream 0F653870, offset 15
+5.29865 8d04: receiveData bitstream 0F6536D0, read offset 8
+5.29865 8d04: readItem 5, bitStream 0F6536D0, offset 15
+5.36859 8d04: receiveData bitstream 0F653770, read offset 8
+5.36859 8d04: readItem 6, bitStream 0F653770, offset 15
+5.78493 8d04: receiveData bitstream 0F653750, read offset 8
+5.78493 8d04: readItem 5, bitStream 0F653750, offset 15
+5.87031 8d04: receiveData bitstream 0F6537B0, read offset 8
+5.87031 8d04: readItem 6, bitStream 0F6537B0, offset 15
+6.18068 8d04: receiveData bitstream 0F6535B0, read offset 8
+6.18068 8d04: readItem 7, bitStream 0F6535B0, offset 15
+6.28631 8d04: receiveData bitstream 0F6536F0, read offset 8
+6.28631 8d04: readItem 5, bitStream 0F6536F0, offset 15
+6.37191 8d04: receiveData bitstream 0F6537F0, read offset 8
+6.37191 8d04: readItem 6, bitStream 0F6537F0, offset 15
+6.78589 8d04: receiveData bitstream 0F653890, read offset 8
+6.78589 8d04: readItem 5, bitStream 0F653890, offset 15
+6.87559 8d04: receiveData bitstream 0F653530, read offset 8
+6.87559 8d04: readItem 6, bitStream 0F653530, offset 15
+7.20061 8d04: receiveData bitstream 0F6538B0, read offset 8
+7.20061 8d04: readItem 7, bitStream 0F6538B0, offset 15
+7.21858 8d04: receiveData bitstream 0F801040, read offset 8
+7.30262 8d04: receiveData bitstream 0F653770, read offset 8
+7.30262 8d04: readItem 5, bitStream 0F653770, offset 15
+7.35361 8d04: receiveData bitstream 0F6535F0, read offset 8
+7.35361 8d04: readItem 6, bitStream 0F6535F0, offset 15
+7.80284 8d04: receiveData bitstream 0F653670, read offset 8
+7.80284 8d04: readItem 5, bitStream 0F653670, offset 15
+7.87090 8d04: receiveData bitstream 0F6536B0, read offset 8
+7.87090 8d04: readItem 6, bitStream 0F6536B0, offset 15
+8.20278 8d04: receiveData bitstream 0F653610, read offset 8
+8.20278 8d04: readItem 7, bitStream 0F653610, offset 15
+8.30657 8d04: receiveData bitstream 0F6538B0, read offset 8
+8.30657 8d04: readItem 5, bitStream 0F6538B0, offset 15
+8.37845 8d04: receiveData bitstream 0F653530, read offset 8
+8.37845 8d04: readItem 6, bitStream 0F653530, offset 15
+8.81111 8d04: receiveData bitstream 0F653770, read offset 8
+8.81111 8d04: readItem 5, bitStream 0F653770, offset 15
+8.88034 8d04: receiveData bitstream 0F653850, read offset 8
+8.88034 8d04: readItem 6, bitStream 0F653850, offset 15
+9.22793 8d04: receiveData bitstream 0F6536F0, read offset 8
+9.22793 8d04: readItem 7, bitStream 0F6536F0, offset 15
+9.29812 8d04: receiveData bitstream 0F653870, read offset 8
+9.29812 8d04: readItem 5, bitStream 0F653870, offset 15
+9.38227 8d04: receiveData bitstream 0F653890, read offset 8
+9.38227 8d04: readItem 6, bitStream 0F653890, offset 15
+9.81514 8d04: receiveData bitstream 0F653770, read offset 8
+9.81514 8d04: readItem 5, bitStream 0F653770, offset 15
+9.86623 8d04: receiveData bitstream 0F653510, read offset 8
+9.86623 8d04: readItem 6, bitStream 0F653510, offset 15
+10.23490 8d04: receiveData bitstream 0F653570, read offset 8
+10.23490 8d04: readItem 7, bitStream 0F653570, offset 15
+10.25291 8d04: receiveData bitstream 0F800EB0, read offset 8
+10.30689 8d04: receiveData bitstream 0F653770, read offset 8
+10.32289 8d04: receiveData bitstream 0F653650, read offset 8
+10.32289 8d04: readItem 5, bitStream 0F653650, offset 15
+10.39399 8d04: receiveData bitstream 0F6536D0, read offset 8
+10.39399 8d04: readItem 6, bitStream 0F6536D0, offset 15
+10.81372 8d04: receiveData bitstream 0F6535B0, read offset 8
+10.81372 8d04: readItem 5, bitStream 0F6535B0, offset 15
+10.86562 8d04: receiveData bitstream 0F653590, read offset 8
+10.86562 8d04: readItem 6, bitStream 0F653590, offset 15
+11.23181 8d04: receiveData bitstream 0F653850, read offset 8
+11.23181 8d04: readItem 7, bitStream 0F653850, offset 15
+11.30013 8d04: receiveData bitstream 0F6537B0, read offset 8
+11.30013 8d04: readItem 5, bitStream 0F6537B0, offset 15
+11.38532 8d04: receiveData bitstream 0F653850, read offset 8
+11.38532 8d04: readItem 6, bitStream 0F653850, offset 15
+11.78315 8d04: receiveData bitstream 0F653870, read offset 8
+11.78315 8d04: readItem 5, bitStream 0F653870, offset 15
+11.88810 8d04: receiveData bitstream 0F6536D0, read offset 8
+11.88810 8d04: readItem 6, bitStream 0F6536D0, offset 15
+12.23363 8d04: receiveData bitstream 0F653610, read offset 8
+12.23363 8d04: readItem 7, bitStream 0F653610, offset 15
+12.30116 8d04: receiveData bitstream 0F6537D0, read offset 8
+12.30116 8d04: readItem 5, bitStream 0F6537D0, offset 15
+12.38946 8d04: receiveData bitstream 0F6536D0, read offset 8
+12.38946 8d04: readItem 6, bitStream 0F6536D0, offset 15
+12.80422 8d04: receiveData bitstream 0F6535B0, read offset 8
+12.80422 8d04: readItem 5, bitStream 0F6535B0, offset 15
+12.89320 8d04: receiveData bitstream 0F6536F0, read offset 8
+12.89320 8d04: readItem 6, bitStream 0F6536F0, offset 15
+13.23725 8d04: receiveData bitstream 0F653590, read offset 8
+13.23725 8d04: readItem 7, bitStream 0F653590, offset 15
+13.27131 8d04: receiveData bitstream 0F800EB0, read offset 8
+13.28734 8d04: receiveData bitstream 0F653890, read offset 8
+13.28734 8d04: readItem 5, bitStream 0F653890, offset 15
+13.37324 8d04: receiveData bitstream 0F6536D0, read offset 8
+13.37324 8d04: readItem 6, bitStream 0F6536D0, offset 15
+13.80189 8d04: receiveData bitstream 0F653650, read offset 8
+13.80189 8d04: readItem 5, bitStream 0F653650, offset 15
+13.88792 8d04: receiveData bitstream 0F653530, read offset 8
+13.88792 8d04: readItem 6, bitStream 0F653530, offset 15
+14.25061 8d04: receiveData bitstream 0F653750, read offset 8
+14.25061 8d04: readItem 7, bitStream 0F653750, offset 15
+14.30188 8d04: receiveData bitstream 0F6537F0, read offset 8
+14.30188 8d04: readItem 5, bitStream 0F6537F0, offset 15
+14.37190 8d04: receiveData bitstream 0F653870, read offset 8
+14.37190 8d04: readItem 6, bitStream 0F653870, offset 15
+14.80429 8d04: receiveData bitstream 0F6538B0, read offset 8
+14.80429 8d04: readItem 5, bitStream 0F6538B0, offset 15
+14.89061 8d04: receiveData bitstream 0F653690, read offset 8
+14.89061 8d04: readItem 6, bitStream 0F653690, offset 15
+15.25536 8d04: receiveData bitstream 0F653870, read offset 8
+15.25536 8d04: readItem 7, bitStream 0F653870, offset 15
+15.29119 8d04: receiveData bitstream 0F653890, read offset 8
+15.29119 8d04: readItem 5, bitStream 0F653890, offset 15
+15.39887 8d04: receiveData bitstream 0F653850, read offset 8
+15.39887 8d04: readItem 6, bitStream 0F653850, offset 15
+15.79527 8d04: receiveData bitstream 0F653630, read offset 8
+15.79527 8d04: readItem 5, bitStream 0F653630, offset 15
+15.87956 8d04: receiveData bitstream 0F653730, read offset 8
+15.87956 8d04: readItem 6, bitStream 0F653730, offset 15
+16.27718 8d04: receiveData bitstream 0F6536D0, read offset 8
+16.27718 8d04: readItem 7, bitStream 0F6536D0, offset 15
+16.29434 8d04: receiveData bitstream 07CAB750, read offset 8
+16.29434 8d04: readItem 5, bitStream 07CAB750, offset 1534
+16.37961 8d04: receiveData bitstream 0F653510, read offset 8
+16.37961 8d04: readItem 6, bitStream 0F653510, offset 15
+16.80106 8d04: receiveData bitstream 0F653770, read offset 8
+16.80106 8d04: readItem 5, bitStream 0F653770, offset 15
+16.90314 8d04: receiveData bitstream 0F6537B0, read offset 8
+16.90314 8d04: readItem 6, bitStream 0F6537B0, offset 15
+17.28271 8d04: receiveData bitstream 0F653850, read offset 8
+17.28271 8d04: readItem 7, bitStream 0F653850, offset 15
+17.30087 8d04: receiveData bitstream 0F653550, read offset 8
+17.30087 8d04: readItem 5, bitStream 0F653550, offset 15
+17.40135 8d04: receiveData bitstream 0F653690, read offset 8
+17.40135 8d04: readItem 6, bitStream 0F653690, offset 15
+17.80393 8d04: receiveData bitstream 0F653690, read offset 8
+17.80393 8d04: readItem 5, bitStream 0F653690, offset 15
+17.90501 8d04: receiveData bitstream 0F653670, read offset 8
+17.90501 8d04: readItem 6, bitStream 0F653670, offset 15
+18.28535 8d04: receiveData bitstream 07BB3730, read offset 8
+18.28535 8d04: readItem 5, bitStream 07BB3730, offset 15
+18.28535 8d04: readItem 7, bitStream 07BB3730, offset 151
+18.30284 8d04: receiveData bitstream 0F6537F0, read offset 8
+18.40800 8d04: receiveData bitstream 0F653610, read offset 8
+18.40800 8d04: readItem 6, bitStream 0F653610, offset 15
+18.79501 8d04: receiveData bitstream 0F653750, read offset 8
+18.79501 8d04: readItem 5, bitStream 0F653750, offset 15
+18.89695 8d04: receiveData bitstream 0F653890, read offset 8
+18.89695 8d04: readItem 6, bitStream 0F653890, offset 15
+19.29527 8d04: receiveData bitstream 07BB3790, read offset 8
+19.29527 8d04: readItem 5, bitStream 07BB3790, offset 15
+19.29527 8d04: readItem 7, bitStream 07BB3790, offset 151
+19.31232 8d04: receiveData bitstream 0F801360, read offset 8
+19.38052 8d04: receiveData bitstream 0F6537F0, read offset 8
+19.38052 8d04: readItem 6, bitStream 0F6537F0, offset 15
+19.79662 8d04: receiveData bitstream 0F653670, read offset 8
+19.79662 8d04: readItem 5, bitStream 0F653670, offset 15
+19.88283 8d04: receiveData bitstream 0F653770, read offset 8
+19.88283 8d04: readItem 6, bitStream 0F653770, offset 15
+20.29814 8d04: receiveData bitstream 07BB3670, read offset 8
+20.29814 8d04: readItem 5, bitStream 07BB3670, offset 15
+20.29814 8d04: readItem 7, bitStream 07BB3670, offset 151
+20.40102 8d04: receiveData bitstream 0F653690, read offset 8
+20.40102 8d04: readItem 6, bitStream 0F653690, offset 15
+20.80018 8d04: receiveData bitstream 0F653810, read offset 8
+20.80018 8d04: readItem 5, bitStream 0F653810, offset 15
+20.90727 8d04: receiveData bitstream 0F653770, read offset 8
+20.90727 8d04: readItem 6, bitStream 0F653770, offset 15
+21.30514 8d04: receiveData bitstream 0F653750, read offset 8
+21.30514 8d04: readItem 5, bitStream 0F653750, offset 15
+21.30514 8d04: receiveData bitstream 0F6535F0, read offset 8
+21.30514 8d04: readItem 7, bitStream 0F6535F0, offset 15
+21.39399 8d04: receiveData bitstream 0F653570, read offset 8
+21.39399 8d04: readItem 6, bitStream 0F653570, offset 15
+21.79105 8d04: receiveData bitstream 0F653730, read offset 8
+21.79105 8d04: readItem 5, bitStream 0F653730, offset 15
+21.89344 8d04: receiveData bitstream 0F653870, read offset 8
+21.89344 8d04: readItem 6, bitStream 0F653870, offset 15
+22.31088 8d04: receiveData bitstream 0F6535F0, read offset 8
+22.31088 8d04: readItem 5, bitStream 0F6535F0, offset 15
+22.31088 8d04: receiveData bitstream 0F653530, read offset 8
+22.31088 8d04: readItem 7, bitStream 0F653530, offset 15
+22.34491 8d04: receiveData bitstream 0F801428, read offset 8
+22.39725 8d04: receiveData bitstream 0F653610, read offset 8
+22.39725 8d04: readItem 6, bitStream 0F653610, offset 15
+22.79816 8d04: receiveData bitstream 0F6536D0, read offset 8
+22.79816 8d04: readItem 5, bitStream 0F6536D0, offset 15
+22.90407 8d04: receiveData bitstream 0F653510, read offset 8
+22.90407 8d04: readItem 6, bitStream 0F653510, offset 15
+23.30152 8d04: receiveData bitstream 0F6535F0, read offset 8
+23.30152 8d04: readItem 5, bitStream 0F6535F0, offset 15
+23.33450 8d04: receiveData bitstream 0F6536F0, read offset 8
+23.33450 8d04: readItem 7, bitStream 0F6536F0, offset 15
+23.40416 8d04: receiveData bitstream 0F653870, read offset 8
+23.40416 8d04: readItem 6, bitStream 0F653870, offset 15
+23.77945 8d04: receiveData bitstream 0F6536F0, read offset 8
+23.77945 8d04: readItem 5, bitStream 0F6536F0, offset 15
+23.90243 8d04: receiveData bitstream 0F653730, read offset 8
+23.90243 8d04: readItem 6, bitStream 0F653730, offset 15
+24.28687 8d04: receiveData bitstream 0F653890, read offset 8
+24.28687 8d04: readItem 5, bitStream 0F653890, offset 15
+24.35510 8d04: receiveData bitstream 0F653590, read offset 8
+24.35510 8d04: readItem 7, bitStream 0F653590, offset 15
+24.42369 8d04: receiveData bitstream 0F653730, read offset 8
+24.42369 8d04: readItem 6, bitStream 0F653730, offset 15
+24.76854 8d04: receiveData bitstream 0F6538D0, read offset 8
+24.76854 8d04: readItem 5, bitStream 0F6538D0, offset 15
+24.90812 8d04: receiveData bitstream 0F653550, read offset 8
+24.90812 8d04: readItem 6, bitStream 0F653550, offset 15
+25.27315 8d04: receiveData bitstream 0F6537F0, read offset 8
+25.27315 8d04: readItem 5, bitStream 0F6537F0, offset 15
+25.37858 8d04: receiveData bitstream 07A0D1D0, read offset 8
+25.37858 8d04: readItem 7, bitStream 07A0D1D0, offset 1534
+25.43307 8d04: receiveData bitstream 0F6535B0, read offset 8
+25.43307 8d04: readItem 6, bitStream 0F6535B0, offset 15
+25.78131 8d04: receiveData bitstream 0F653630, read offset 8
+25.78131 8d04: readItem 5, bitStream 0F653630, offset 15
+25.91831 8d04: receiveData bitstream 0F653710, read offset 8
+25.91831 8d04: readItem 6, bitStream 0F653710, offset 15
+26.28144 8d04: receiveData bitstream 0F653770, read offset 8
+26.28144 8d04: readItem 5, bitStream 0F653770, offset 15
+26.31565 8d04: receiveData bitstream 0F6537B0, read offset 8
+26.38284 8d04: receiveData bitstream 0F653850, read offset 8
+26.38284 8d04: readItem 7, bitStream 0F653850, offset 15
+26.41933 8d04: receiveData bitstream 0F6535F0, read offset 8
+26.41933 8d04: readItem 6, bitStream 0F6535F0, offset 15
+26.79142 8d04: receiveData bitstream 0F653850, read offset 8
+26.79142 8d04: readItem 5, bitStream 0F653850, offset 15
+26.92747 8d04: receiveData bitstream 0F653510, read offset 8
+26.92747 8d04: readItem 6, bitStream 0F653510, offset 15
+27.06550 20d0: Raknet: connection lost
+27.06550 20d0: Raknet: connection lost: connectMode: 3, timeMS:242494597, connectionTime 242471777
+27.06550 20d0: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+27.08051 8d04: Disconnecto from 127.0.0.1|59874: ID_DISCONNECTION_NOTIFICATION
+27.08451 8d04: Removing replicator instance: 0F7A0774

@@ -173,6 +173,8 @@ local ok, err = pcall(function()
   pcall(function() game:GetService("ContentProvider"):SetBaseUrl({_lq(site_url() + '/')}) end)
   pcall(function() game:GetService("HttpService").HttpEnabled = true end)
   game:Load({_lq(place_url)})
+  game:GetService("ScriptContext").ScriptsDisabled = false -- diag12
+  print("[aglet] diag12 ScriptsDisabled=" .. tostring(game:GetService("ScriptContext").ScriptsDisabled))
 end)
 if not ok and {_lq(fallback_url)} ~= "" then
   ok, err = pcall(function() game:Load({_lq(fallback_url)}) end)
@@ -229,12 +231,53 @@ d4("game.CreatorId", function() return game.CreatorId end)
 d4("game.JobId", function() return game.JobId end)
 d4("ns.Port", function() return ns.Port end)
 d4("Players.NumPlayers type", function() return typeof(game:GetService("Players").NumPlayers) end)
-pcall(function() game:GetService("Players").CharacterAutoLoads = true end)
+pcall(function() game:GetService("Players").CharacterAutoLoads = true end) -- diag11: automatic LoadCharacter back on
+pcall(function()
+ game:GetService("Players").PlayerAdded:connect(function(p)
+  print("[aglet] diag9 player added, CharacterAutoLoads=" .. tostring(game:GetService("Players").CharacterAutoLoads))
+  pcall(function() -- diag14
+   local ls = Instance.new("LocalScript")
+   ls.Name = "AgletLocalTest"
+   local ok, e = pcall(function() ls.Source = [[print("[aglet] LOCALTEST ran on client") error("[aglet] LOCALTEST deliberate error")]] end)
+   print("[aglet] diag14 set Source: " .. tostring(ok) .. " " .. tostring(e))
+   local pg = p:FindFirstChild("PlayerGui")
+   print("[aglet] diag14 PlayerGui=" .. tostring(pg))
+   if pg then ls.Parent = pg end
+  end)
+  pcall(function() spawn(function()
+   wait(2)
+   local function probe(o, d)
+    for _, c in ipairs(o:GetChildren()) do
+     local info = c.ClassName
+     if c:IsA("LuaSourceContainer") then
+      local ok, s = pcall(function() return #c.Source end)
+      info = info .. " Disabled=" .. tostring(c.Disabled) .. " src=" .. tostring(ok and s or "unreadable")
+     end
+     print("[aglet] diag13 " .. c:GetFullName() .. " " .. info)
+     if d < 3 then probe(c, d + 1) end
+    end
+   end
+   pcall(function() probe(p:WaitForChild("PlayerScripts"), 0) end)
+   pcall(function() if p.Character then probe(p.Character, 0) end end)
+   print("[aglet] diag13 done")
+   print("[aglet] diag9 2s later: parent=" .. tostring(p.Parent) .. " players=" .. tostring(#game:GetService("Players"):GetPlayers()))
+  end) end)
+ end)
+end)
 local ok2, err2 = pcall(function() ns:Start({int(port)}, 20) end)
 if not ok2 then return "error: could not open the network server: " .. tostring(err2) end
 pcall(function() game:GetService("RunService"):Run() end)
 aglet_try("diag6 SetTimeout", function() game:GetService("ScriptContext"):SetTimeout(10) end)
 pcall(function() game:GetService("ScriptContext").ScriptsDisabled = false end)
+pcall(function() -- diag15
+ for _, parentName in ipairs({{"Workspace", "ServerScriptService"}}) do
+  local s = Instance.new("Script")
+  s.Name = "AgletServerTest"
+  local ok, e = pcall(function() s.Source = "print('[aglet] SERVERTEST ran in " .. parentName .. "')" end)
+  print("[aglet] diag15 set Source in " .. parentName .. ": " .. tostring(ok) .. " " .. tostring(e))
+  s.Parent = game:GetService(parentName)
+ end
+end)
 return "ready"
 '''
 

@@ -1,0 +1,219 @@
+0.28437 2e14: Create DataModel - heartbeat(1)
+0.29398 2e14: DataModel created: 07A5DF64
+1.36814 27f0: Create DataModel - heartbeat(1)
+1.37312 27f0: DataModel created: 0F572C64
+1.43297 27f0: Setting place ID 6
+1.43397 27f0: NetworkServer:Create
+1.45405 27f0: NetworkServer:Start
+4.26840 31cc: NetworkServer:NewIncomingConnection
+4.26840 31cc: Server::OnReceive new connection @ 4.268404 s
+4.27040 31cc: Replicator created for player 127.0.0.1|50748
+4.27040 31cc: Replicator created: 0F76DF34
+4.30887 31cc: ServerReplicator:processTicket
+4.30887 31cc: ServerReplicator:processTicket - remoteProtocolVersion = 36
+4.30887 31cc: ServerReplicator:processTicket - sendTop
+4.30887 31cc: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+4.30887 31cc: ServerReplicator::teachSchema()
+4.30887 31cc: ServerReplicator:sendTop - begin
+4.30887 31cc: addTopReplicationContainers started at 4.308867 s
+4.30887 31cc: Created JoinDataItem(0x0F76AD8C)
+4.30887 31cc: addTopReplicationContainer for Workspace called @ 4.308867 s
+4.30987 31cc: addTopReplicationContainer for Workspace ended @ 4.309870 s
+4.30987 31cc: addTopReplicationContainers JoinDataItem(0x0F76AD8C) size 46
+4.30987 31cc: addTopReplicationContainers ended at 4.309870 s
+4.30987 31cc: Player authenticated = 1
+4.30987 31cc: initialSpawnName: 
+4.32091 31cc: Time to learn dictionaries = 10.786600 ms
+4.32492 31cc: JoinDataItem(0x0F76AD8C) Finished writing 130 instances
+4.32492 31cc: 	Time: 4.013460 ms
+4.32492 31cc: ~JoinDataItem(0x0F76AD8C) handled 130 instances over 1 invocations
+4.39971 31cc: receiveData bitstream 0F714EB8, read offset 8
+4.39971 31cc: readItem 5, bitStream 0F714EB8, offset 15
+4.39971 31cc: readItem 5, bitStream 0F714EB8, offset 151
+4.39971 31cc: readItem 11, bitStream 0F714EB8, offset 287
+4.39971 31cc: ServerReplicator:InstallRemotePlayer. UserID: 2
+4.40271 31cc: ServerReplicator:InstallRemotePlayer - LoadCharacter
+4.41569 9a48: Completed Player's JSON parsing...
+4.41569 9a48: loadChatInfoInternal.chatFilterType: blacklist
+4.42568 31cc: setCharacter received character @ 4.425683 s
+4.46764 31cc: receiveData bitstream 07A4F3E8, read offset 8
+4.46764 31cc: readItem 7, bitStream 07A4F3E8, offset 15
+4.46764 31cc: readItem 6, bitStream 07A4F3E8, offset 767
+4.46764 31cc: readItem 6, bitStream 07A4F3E8, offset 903
+4.46764 31cc: readItem 6, bitStream 07A4F3E8, offset 1039
+4.46764 31cc: readItem 6, bitStream 07A4F3E8, offset 1175
+4.46764 31cc: readItem 6, bitStream 07A4F3E8, offset 1311
+4.46764 31cc: readItem 7, bitStream 07A4F3E8, offset 1447
+4.55480 31cc: receiveData bitstream 0F8987B8, read offset 8
+4.55480 31cc: readItem 3, bitStream 0F8987B8, offset 10
+4.55480 31cc: readItem 3, bitStream 0F8987B8, offset 64
+4.55480 31cc: readItem 3, bitStream 0F8987B8, offset 118
+4.55480 31cc: readItem 3, bitStream 0F8987B8, offset 172
+4.78223 31cc: receiveData bitstream 0F8AEA50, read offset 8
+4.78223 31cc: readItem 5, bitStream 0F8AEA50, offset 15
+4.85287 31cc: receiveData bitstream 0F68E8A0, read offset 8
+4.85287 31cc: readItem 6, bitStream 0F68E8A0, offset 15
+4.85287 31cc: readItem 6, bitStream 0F68E8A0, offset 151
+4.85287 31cc: readItem 6, bitStream 0F68E8A0, offset 287
+4.85287 31cc: readItem 6, bitStream 0F68E8A0, offset 423
+5.16546 31cc: receiveData bitstream 0F8AEAD0, read offset 8
+5.16546 31cc: readItem 7, bitStream 0F8AEAD0, offset 15
+5.28602 31cc: receiveData bitstream 0F8AE950, read offset 8
+5.28602 31cc: readItem 5, bitStream 0F8AE950, offset 15
+5.37536 31cc: receiveData bitstream 0F8AE950, read offset 8
+5.37536 31cc: readItem 6, bitStream 0F8AE950, offset 15
+5.77799 31cc: receiveData bitstream 0F8AE1D0, read offset 8
+5.77799 31cc: readItem 5, bitStream 0F8AE1D0, offset 15
+5.88088 31cc: receiveData bitstream 0F8AE1D0, read offset 8
+5.88088 31cc: readItem 6, bitStream 0F8AE1D0, offset 15
+6.17581 31cc: receiveData bitstream 0F8AE1D0, read offset 8
+6.17581 31cc: readItem 7, bitStream 0F8AE1D0, offset 15
+6.27845 31cc: receiveData bitstream 0F8ADFB0, read offset 8
+6.27845 31cc: readItem 5, bitStream 0F8ADFB0, offset 15
+6.36490 31cc: receiveData bitstream 0F8AE1D0, read offset 8
+6.36490 31cc: readItem 6, bitStream 0F8AE1D0, offset 15
+6.78017 31cc: receiveData bitstream 0F8AE870, read offset 8
+6.78017 31cc: readItem 5, bitStream 0F8AE870, offset 15
+6.88239 31cc: receiveData bitstream 0F8AEA50, read offset 8
+6.88239 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+7.19094 31cc: receiveData bitstream 0F8AEA50, read offset 8
+7.19094 31cc: readItem 7, bitStream 0F8AEA50, offset 15
+7.19094 31cc: receiveData bitstream 0F752120, read offset 8
+7.27484 31cc: receiveData bitstream 0F8AEA50, read offset 8
+7.27484 31cc: readItem 5, bitStream 0F8AEA50, offset 15
+7.36169 31cc: receiveData bitstream 0F8AE810, read offset 8
+7.36169 31cc: readItem 6, bitStream 0F8AE810, offset 15
+7.78044 31cc: receiveData bitstream 0F8AE810, read offset 8
+7.78044 31cc: readItem 5, bitStream 0F8AE810, offset 15
+7.87006 31cc: receiveData bitstream 0F8AE950, read offset 8
+7.87006 31cc: readItem 6, bitStream 0F8AE950, offset 15
+8.18491 31cc: receiveData bitstream 0F8AE810, read offset 8
+8.18491 31cc: readItem 7, bitStream 0F8AE810, offset 15
+8.28846 31cc: receiveData bitstream 0F8AEA50, read offset 8
+8.28846 31cc: readItem 5, bitStream 0F8AEA50, offset 15
+8.37748 31cc: receiveData bitstream 0F8AEA50, read offset 8
+8.37748 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+8.79120 31cc: receiveData bitstream 0F8AE810, read offset 8
+8.79120 31cc: readItem 5, bitStream 0F8AE810, offset 15
+8.86306 31cc: receiveData bitstream 0F8AE8B0, read offset 8
+8.86306 31cc: readItem 6, bitStream 0F8AE8B0, offset 15
+9.19252 31cc: receiveData bitstream 0F8AE950, read offset 8
+9.19252 31cc: readItem 7, bitStream 0F8AE950, offset 15
+9.29469 31cc: receiveData bitstream 0F8AEA50, read offset 8
+9.29469 31cc: readItem 5, bitStream 0F8AEA50, offset 15
+9.39881 31cc: receiveData bitstream 0F8AE950, read offset 8
+9.39881 31cc: readItem 6, bitStream 0F8AE950, offset 15
+9.79777 31cc: receiveData bitstream 0F8AEAF0, read offset 8
+9.79777 31cc: readItem 5, bitStream 0F8AEAF0, offset 15
+9.92076 31cc: receiveData bitstream 0F8AE950, read offset 8
+9.92076 31cc: readItem 6, bitStream 0F8AE950, offset 15
+10.22456 31cc: receiveData bitstream 0F8AE8B0, read offset 8
+10.22456 31cc: readItem 7, bitStream 0F8AE8B0, offset 15
+10.25650 31cc: receiveData bitstream 0F7521E8, read offset 8
+10.28844 31cc: receiveData bitstream 0F8AE8B0, read offset 8
+10.30850 31cc: receiveData bitstream 0F8AE950, read offset 8
+10.30850 31cc: readItem 5, bitStream 0F8AE950, offset 15
+10.45067 31cc: receiveData bitstream 0F8AEA50, read offset 8
+10.45067 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+10.81128 31cc: receiveData bitstream 0F8AE810, read offset 8
+10.81643 31cc: readItem 5, bitStream 0F8AE810, offset 15
+10.94535 31cc: receiveData bitstream 0F8AEA90, read offset 8
+10.94535 31cc: readItem 6, bitStream 0F8AEA90, offset 15
+11.23071 31cc: receiveData bitstream 0F8AE810, read offset 8
+11.23071 31cc: readItem 7, bitStream 0F8AE810, offset 15
+11.32996 31cc: receiveData bitstream 0F8AE810, read offset 8
+11.32996 31cc: readItem 5, bitStream 0F8AE810, offset 15
+11.46491 31cc: receiveData bitstream 0F8AE810, read offset 8
+11.46491 31cc: readItem 6, bitStream 0F8AE810, offset 15
+11.81572 31cc: receiveData bitstream 0F8AE810, read offset 8
+11.81572 31cc: readItem 5, bitStream 0F8AE810, offset 15
+11.96690 31cc: receiveData bitstream 0F8AE950, read offset 8
+11.96690 31cc: readItem 6, bitStream 0F8AE950, offset 15
+12.23898 31cc: receiveData bitstream 0F8AE950, read offset 8
+12.23898 31cc: readItem 7, bitStream 0F8AE950, offset 15
+12.34134 31cc: receiveData bitstream 0F8AE810, read offset 8
+12.34134 31cc: readItem 5, bitStream 0F8AE810, offset 15
+12.45821 31cc: receiveData bitstream 0F8AEA50, read offset 8
+12.45821 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+12.82864 31cc: receiveData bitstream 0F8AEB10, read offset 8
+12.82864 31cc: readItem 5, bitStream 0F8AEB10, offset 15
+12.98956 31cc: receiveData bitstream 0F8AE810, read offset 8
+12.98956 31cc: readItem 6, bitStream 0F8AE810, offset 15
+13.22066 31cc: receiveData bitstream 0F8AE810, read offset 8
+13.22066 31cc: readItem 7, bitStream 0F8AE810, offset 15
+13.25260 31cc: receiveData bitstream 0F752508, read offset 8
+13.33505 31cc: receiveData bitstream 0F8AE810, read offset 8
+13.33505 31cc: readItem 5, bitStream 0F8AE810, offset 15
+13.49981 31cc: receiveData bitstream 0F8AE870, read offset 8
+13.49981 31cc: readItem 6, bitStream 0F8AE870, offset 15
+13.82173 31cc: receiveData bitstream 0F8AEB10, read offset 8
+13.82173 31cc: readItem 5, bitStream 0F8AEB10, offset 15
+13.99988 31cc: receiveData bitstream 0F8AE950, read offset 8
+13.99988 31cc: readItem 6, bitStream 0F8AE950, offset 15
+14.23941 31cc: receiveData bitstream 0F8AE810, read offset 8
+14.23941 31cc: readItem 7, bitStream 0F8AE810, offset 15
+14.30225 31cc: receiveData bitstream 0F8AE810, read offset 8
+14.30225 31cc: readItem 5, bitStream 0F8AE810, offset 15
+14.48756 31cc: receiveData bitstream 0F8AEA50, read offset 8
+14.48756 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+14.80935 31cc: receiveData bitstream 0F8AE810, read offset 8
+14.80935 31cc: readItem 5, bitStream 0F8AE810, offset 15
+15.00712 31cc: receiveData bitstream 0F8AEA50, read offset 8
+15.00712 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+15.25352 31cc: receiveData bitstream 0F8AE810, read offset 8
+15.25352 31cc: readItem 7, bitStream 0F8AE810, offset 15
+15.32086 31cc: receiveData bitstream 0F8AEAD0, read offset 8
+15.32086 31cc: readItem 5, bitStream 0F8AEAD0, offset 15
+15.53892 31cc: receiveData bitstream 0F8AE810, read offset 8
+15.53892 31cc: readItem 6, bitStream 0F8AE810, offset 15
+15.82001 31cc: receiveData bitstream 0F8AEA90, read offset 8
+15.82001 31cc: readItem 5, bitStream 0F8AEA90, offset 15
+16.01793 31cc: receiveData bitstream 0F8AEA50, read offset 8
+16.01793 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+16.26658 31cc: receiveData bitstream 0F8AE950, read offset 8
+16.26658 31cc: readItem 7, bitStream 0F8AE950, offset 15
+16.29955 31cc: receiveData bitstream 0F751D38, read offset 8
+16.33666 31cc: receiveData bitstream 0F8AE950, read offset 8
+16.33666 31cc: readItem 5, bitStream 0F8AE950, offset 15
+16.53894 31cc: receiveData bitstream 0F8AE810, read offset 8
+16.53894 31cc: readItem 6, bitStream 0F8AE810, offset 15
+16.82154 31cc: receiveData bitstream 0F8AEA90, read offset 8
+16.82154 31cc: readItem 5, bitStream 0F8AEA90, offset 15
+17.05598 31cc: receiveData bitstream 0F8AEA50, read offset 8
+17.05598 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+17.27345 31cc: receiveData bitstream 0F8AEA50, read offset 8
+17.27345 31cc: readItem 7, bitStream 0F8AEA50, offset 15
+17.30995 31cc: receiveData bitstream 0F8AE810, read offset 8
+17.30995 31cc: readItem 5, bitStream 0F8AE810, offset 15
+17.55518 31cc: receiveData bitstream 0F76D198, read offset 8
+17.55518 31cc: readItem 6, bitStream 0F76D198, offset 15
+17.55518 31cc: readItem 6, bitStream 0F76D198, offset 151
+17.80692 31cc: receiveData bitstream 0F8AE870, read offset 8
+17.80692 31cc: readItem 5, bitStream 0F8AE870, offset 15
+18.05236 31cc: receiveData bitstream 0F8AE870, read offset 8
+18.05236 31cc: readItem 6, bitStream 0F8AE870, offset 15
+18.27029 31cc: receiveData bitstream 0F8AE950, read offset 8
+18.27029 31cc: readItem 7, bitStream 0F8AE950, offset 15
+18.30120 31cc: receiveData bitstream 0F85B958, read offset 8
+18.30120 31cc: readItem 5, bitStream 0F85B958, offset 190
+18.55556 31cc: receiveData bitstream 0F8AEB10, read offset 8
+18.55556 31cc: readItem 6, bitStream 0F8AEB10, offset 15
+18.81116 31cc: receiveData bitstream 0F8AE810, read offset 8
+18.81116 31cc: readItem 5, bitStream 0F8AE810, offset 15
+19.08678 31cc: receiveData bitstream 0F8AEA90, read offset 8
+19.08678 31cc: readItem 6, bitStream 0F8AEA90, offset 15
+19.32365 31cc: receiveData bitstream 07A4F3E8, read offset 8
+19.32365 31cc: readItem 7, bitStream 07A4F3E8, offset 1534
+19.32365 31cc: receiveData bitstream 0F8AE810, read offset 8
+19.32365 31cc: readItem 5, bitStream 0F8AE810, offset 15
+19.62877 31cc: receiveData bitstream 0F8AEA50, read offset 8
+19.62877 31cc: readItem 6, bitStream 0F8AEA50, offset 15
+19.85916 31cc: receiveData bitstream 0F8AEAD0, read offset 8
+19.85916 31cc: readItem 5, bitStream 0F8AEAD0, offset 15
+20.10517 31cc: receiveData bitstream 0F8AEAD0, read offset 8
+20.10517 31cc: readItem 6, bitStream 0F8AEAD0, offset 15
+20.29917 6128: Raknet: connection lost
+20.29917 6128: Raknet: connection lost: connectMode: 3, timeMS:243278959, connectionTime 243262904
+20.29917 6128: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+20.30793 31cc: Disconnecto from 127.0.0.1|50748: ID_DISCONNECTION_NOTIFICATION
+20.31308 31cc: Removing replicator instance: 0F76DF34

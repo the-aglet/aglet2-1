@@ -1,0 +1,118 @@
+0.29794 8a70: Create DataModel - heartbeat(1)
+0.30694 8a70: DataModel created: 08293AD4
+2.35418 0844: Create DataModel - heartbeat(1)
+2.35819 0844: DataModel created: 0FE00C3C
+2.41381 0844: Setting place ID 5
+2.41381 0844: NetworkServer:Create
+2.43476 0844: NetworkServer:Start
+4.17014 5c84: NetworkServer:NewIncomingConnection
+4.17014 5c84: Server::OnReceive new connection @ 4.170139 s
+4.17114 5c84: Replicator created for player 127.0.0.1|54122
+4.17114 5c84: Replicator created: 10010A94
+4.20882 5c84: ServerReplicator:processTicket
+4.20882 5c84: ServerReplicator:processTicket - remoteProtocolVersion = 36
+4.20882 5c84: ServerReplicator:processTicket - sendTop
+4.20982 5c84: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+4.20982 5c84: ServerReplicator::teachSchema()
+4.20982 5c84: ServerReplicator:sendTop - begin
+4.20982 5c84: addTopReplicationContainers started at 4.209821 s
+4.20982 5c84: Created JoinDataItem(0x0FEF97EC)
+4.20982 5c84: addTopReplicationContainer for Workspace called @ 4.209821 s
+4.20982 5c84: addTopReplicationContainer for Workspace ended @ 4.209821 s
+4.20982 5c84: addTopReplicationContainers JoinDataItem(0x0FEF97EC) size 46
+4.20982 5c84: addTopReplicationContainers ended at 4.209821 s
+4.21082 5c84: Player authenticated = 1
+4.21082 5c84: initialSpawnName: 
+4.21481 5c84: JoinDataItem(0x0FEF97EC) Finished writing 130 instances
+4.21481 5c84: 	Time: 3.994712 ms
+4.21481 5c84: ~JoinDataItem(0x0FEF97EC) handled 130 instances over 1 invocations
+4.24777 5c84: Time to learn dictionaries = 13.449400 ms
+4.28972 5c84: receiveData bitstream 0853B048, read offset 8
+4.28972 5c84: readItem 5, bitStream 0853B048, offset 15
+4.28972 5c84: readItem 5, bitStream 0853B048, offset 151
+4.28972 5c84: readItem 11, bitStream 0853B048, offset 287
+4.28972 5c84: ServerReplicator:InstallRemotePlayer. UserID: 1
+4.29371 5c84: ServerReplicator:InstallRemotePlayer - LoadCharacter
+4.29371 5c84: receiveData bitstream 08283F98, read offset 8
+4.29371 5c84: readItem 7, bitStream 08283F98, offset 15
+4.29371 5c84: readItem 6, bitStream 08283F98, offset 767
+4.29371 5c84: readItem 6, bitStream 08283F98, offset 903
+4.29371 5c84: readItem 6, bitStream 08283F98, offset 1039
+4.29371 5c84: readItem 6, bitStream 08283F98, offset 1175
+4.29371 5c84: readItem 6, bitStream 08283F98, offset 1311
+4.29371 5c84: readItem 7, bitStream 08283F98, offset 1447
+4.29371 5c84: Removing replicator instance: 10010A94
+4.30619 3fc0: Completed Player's JSON parsing...
+4.30718 3fc0: loadChatInfoInternal.chatFilterType: blacklist
+4.32209 570c: Raknet: connection lost
+4.32209 570c: Raknet: connection lost: connectMode: 1, timeMS:239245459, connectionTime 239245282
+4.32209 570c: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+423.59192 4c94: closeDataModel - 0FE00C3C
+423.60397 4c94: Wait returned 1
+423.63345 4c94: Finished waiting on lock
+423.63345 4c94: doCloseDataModel - 0FE00C3C
+423.63345 4c94: Raising close..
+423.63345 4c94: Removing all players
+423.63345 4c94: Clearing contents...
+423.63345 4c94: Closing Script Context
+423.63345 4c94: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+423.63345 4c94: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 1 NumLinkCalls
+423.63345 4c94: Clearing World -- 0 Contacts, 0 Joints, 2 Primitives
+423.63345 4c94: Clearing Workspace -- 4 Instances, 2 Parts, 0 Scripts
+423.63345 4c94: Clearing StarterPack -- 1 Instances
+423.63345 4c94: Clearing StarterPlayer -- 41 Instances
+423.63345 4c94: Clearing StarterGui -- 1 Instances
+423.63345 4c94: Clearing CoreGui -- 69 Instances
+423.63345 4c94: Clearing Teams -- 1 Instances
+423.63345 4c94: Clearing Lighting -- 1 Instances
+423.63345 4c94: Clearing JointsService -- 1 Instances
+423.63345 4c94: Clearing TestService -- 1 Instances
+423.63345 4c94: Clearing ServerScriptService -- 6 Instances
+423.63345 4c94: Clearing ReplicatedStorage -- 16 Instances
+423.63345 4c94: Clearing RobloxReplicatedStorage -- 5 Instances
+423.63345 4c94: Clearing ReplicatedFirst -- 1 Instances
+423.63345 4c94: Clearing ServerStorage -- 1 Instances
+423.63345 4c94: Clearing ChatService -- 53 Instances
+423.63345 4c94: Visiting children with unlockParent...
+423.63345 4c94: Removing all Children...
+423.63345 4c94: NetworkServer:Stop blockDuration(1000)
+423.71918 4c94: Resetting workspace...
+423.71918 4c94: Resetting runService...
+423.71918 4c94: Resetting starterPackService...
+423.71918 4c94: Resetting starterGuiService...
+423.71918 4c94: Resetting starterPlayerService...
+423.71918 4c94: Resetting guiRoot...
+423.71918 4c94: Clearing services...
+423.71918 4c94: NetworkServer:Destroy
+423.71918 4c94: Removing GenericJobs...
+423.71918 4c94: Close DataModel Done!
+600.34821 49bc: closeDataModel - 08293AD4
+600.36395 49bc: Wait returned 1
+600.39648 49bc: Finished waiting on lock
+600.39648 49bc: doCloseDataModel - 08293AD4
+600.39648 49bc: Raising close..
+600.39648 49bc: Removing all players
+600.39648 49bc: Clearing contents...
+600.39648 49bc: Closing Script Context
+600.39648 49bc: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+600.39648 49bc: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+600.39648 49bc: Clearing World -- 0 Contacts, 0 Joints, 0 Primitives
+600.39648 49bc: Clearing Workspace -- 2 Instances, 0 Parts, 0 Scripts
+600.39648 49bc: Clearing StarterPack -- 1 Instances
+600.39648 49bc: Clearing StarterPlayer -- 1 Instances
+600.39648 49bc: Clearing StarterGui -- 1 Instances
+600.39648 49bc: Clearing CoreGui -- 125 Instances
+600.39648 49bc: Clearing JointsService -- 1 Instances
+600.39648 49bc: Clearing ReplicatedFirst -- 1 Instances
+600.39648 49bc: Clearing ChatService -- 1 Instances
+600.39648 49bc: Visiting children with unlockParent...
+600.39648 49bc: Removing all Children...
+600.41827 49bc: Resetting workspace...
+600.41827 49bc: Resetting runService...
+600.41827 49bc: Resetting starterPackService...
+600.41827 49bc: Resetting starterGuiService...
+600.41827 49bc: Resetting starterPlayerService...
+600.41827 49bc: Resetting guiRoot...
+600.41827 49bc: Clearing services...
+600.41827 49bc: Removing GenericJobs...
+600.41827 49bc: Close DataModel Done!

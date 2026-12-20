@@ -1,0 +1,13 @@
+0.07300 3cf0: setAssetFolder content
+0.42001 3cf0: Info: Exception thrown in loadState Not allowed to add that under settings
+0.42203 3cf0: CrashReporter Start
+0.42203 58b0: WatcherThread Started
+0.42304 3cf0: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F9A69D%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+0.78666 3cf0: Error: Important !Loading shader files
+0.79363 3cf0: Info: Initializing new game
+0.80073 3cf0: account = UA-43420590-13, schedule = 500
+1.36155 7738: ! Joining game '1858e62f-665d-49e6-93ad-e614e6a4219b' place 5 at 127.0.0.1
+1.41605 7738: Connecting to localhost:53640
+1.44318 25e0: Connection accepted from 127.0.0.1|53640
+1.54535 519c: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+1.61334 7c30: Disconnect from 127.0.0.1|53640

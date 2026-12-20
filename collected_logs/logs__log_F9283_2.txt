@@ -1,0 +1,80 @@
+0.17401 266c: Create DataModel - heartbeat(1)
+0.18501 266c: DataModel created: 0B440A54
+1.28394 52d4: Create DataModel - heartbeat(1)
+1.29094 52d4: DataModel created: 0B6FD64C
+1.34873 52d4: Setting place ID 6
+1.34973 52d4: NetworkServer:Create
+1.37084 52d4: NetworkServer:Start
+4.31314 4140: NetworkServer:NewIncomingConnection
+4.31314 4140: Server::OnReceive new connection @ 4.313135 s
+4.31413 4140: Replicator created for player 127.0.0.1|52736
+4.31413 4140: Replicator created: 0FB33004
+4.35103 4140: ServerReplicator:processTicket
+4.35103 4140: ServerReplicator:processTicket - remoteProtocolVersion = 36
+4.35103 4140: ServerReplicator:processTicket - sendTop
+4.35103 4140: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+4.35103 4140: ServerReplicator::teachSchema()
+4.35103 4140: ServerReplicator:sendTop - begin
+4.35103 4140: addTopReplicationContainers started at 4.351033 s
+4.35103 4140: Created JoinDataItem(0x0B71E664)
+4.35203 4140: addTopReplicationContainer for Workspace called @ 4.352031 s
+4.35203 4140: addTopReplicationContainer for Workspace ended @ 4.352031 s
+4.35203 4140: addTopReplicationContainers JoinDataItem(0x0B71E664) size 46
+4.35203 4140: addTopReplicationContainers ended at 4.352031 s
+4.35203 4140: Player authenticated = 1
+4.35203 4140: initialSpawnName: 
+4.36400 4140: Time to learn dictionaries = 11.443700 ms
+4.36799 4140: JoinDataItem(0x0B71E664) Finished writing 130 instances
+4.36799 4140: 	Time: 3.989280 ms
+4.36799 4140: ~JoinDataItem(0x0B71E664) handled 130 instances over 1 invocations
+4.42717 4140: receiveData bitstream 0FA64388, read offset 8
+4.42717 4140: readItem 5, bitStream 0FA64388, offset 15
+4.42717 4140: readItem 5, bitStream 0FA64388, offset 151
+4.42717 4140: readItem 11, bitStream 0FA64388, offset 287
+4.42717 4140: ServerReplicator:InstallRemotePlayer. UserID: 2
+4.43117 4140: ServerReplicator:InstallRemotePlayer - LoadCharacter
+4.43117 4140: Removing replicator instance: 0FB33004
+4.44217 4780: Completed Player's JSON parsing...
+4.44317 4780: loadChatInfoInternal.chatFilterType: blacklist
+4.45216 49e0: Raknet: connection lost
+4.45216 49e0: Raknet: connection lost: connectMode: 1, timeMS:240630401, connectionTime 240630232
+4.45216 49e0: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+409.49207 1d20: closeDataModel - 0B6FD64C
+409.50967 1d20: Wait returned 1
+409.54010 1d20: Finished waiting on lock
+409.54221 1d20: doCloseDataModel - 0B6FD64C
+409.54221 1d20: Raising close..
+409.54221 1d20: Removing all players
+409.54221 1d20: Clearing contents...
+409.54221 1d20: Closing Script Context
+409.54221 1d20: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+409.54221 1d20: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 1 NumLinkCalls
+409.54221 1d20: Clearing World -- 0 Contacts, 0 Joints, 2 Primitives
+409.54221 1d20: Clearing Workspace -- 4 Instances, 2 Parts, 0 Scripts
+409.54221 1d20: Clearing StarterPack -- 1 Instances
+409.54221 1d20: Clearing StarterPlayer -- 41 Instances
+409.54221 1d20: Clearing StarterGui -- 1 Instances
+409.54221 1d20: Clearing CoreGui -- 69 Instances
+409.54221 1d20: Clearing Teams -- 1 Instances
+409.54221 1d20: Clearing Lighting -- 1 Instances
+409.54221 1d20: Clearing JointsService -- 1 Instances
+409.54221 1d20: Clearing TestService -- 1 Instances
+409.54221 1d20: Clearing ServerScriptService -- 6 Instances
+409.54221 1d20: Clearing ReplicatedStorage -- 16 Instances
+409.54221 1d20: Clearing RobloxReplicatedStorage -- 5 Instances
+409.54221 1d20: Clearing ReplicatedFirst -- 1 Instances
+409.54221 1d20: Clearing ServerStorage -- 1 Instances
+409.54221 1d20: Clearing ChatService -- 53 Instances
+409.54221 1d20: Visiting children with unlockParent...
+409.54221 1d20: Removing all Children...
+409.54221 1d20: NetworkServer:Stop blockDuration(1000)
+409.60898 1d20: Resetting workspace...
+409.60898 1d20: Resetting runService...
+409.60898 1d20: Resetting starterPackService...
+409.60898 1d20: Resetting starterGuiService...
+409.60898 1d20: Resetting starterPlayerService...
+409.60898 1d20: Resetting guiRoot...
+409.60898 1d20: Clearing services...
+409.60898 1d20: NetworkServer:Destroy
+409.60898 1d20: Removing GenericJobs...
+409.60898 1d20: Close DataModel Done!

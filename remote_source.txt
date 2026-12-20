@@ -1,0 +1,80 @@
+00ba9848  %s/UploadMedia/UploadVideo.aspx?from=client&videodir=%s&rand=
+00bad868  UnregisterTraceGuids
+00bb95fc  placeId=%d&gameId=%s&partyGuid=%s
+00bb9a68  PartyGUID
+00bba578  hash=
+00bba65c  partyGuid
+00bbd0cc  thumbs/asset.ashx
+00bbd248  asset/?id=
+00bc55c8  xinput,XInput Controller,a:b0,b:b1,back:b6,dpdown:h0.4,dpleft:h0.8,dpright:h0.2,dpup:h0.1,guide:b10,leftshoulder:b4,leftstick:b8,lefttrigger:a2,leftx:a0,lefty:a1,rightshoulder:b5,rightstick:b9,righttr
+00bc56c4  guide
+00bc580c  Couldn't parse GUID from %s
+00bce2b8  GuidData
+00bce358  %s://%sapi.aglets.com/%s/?apiKey=%s
+00bce37c  %s://%sapi.%s%s/%s/?apiKey=%s
+00bce3ac  %s://%sapi.sitetest3%s/%s/?apiKey=%s
+00bd7758  %s/validatepurchase?receipt=%s
+00bd8c64  senderGUID: %s
+00bd96d8  /Asset/CharacterFetch.ashx?userId=%d&placeId=%d
+00bd9874  %s/%s/json?userId=%d&width=%d&height=%d&format=png
+00bd98a8  %s/%s/image?userId=%d&width=%d&height=%d&format=png
+00bdc22c  GetScriptStats
+00bdcd2c  %s/asset/?id=%d&modulePlaceId=%d
+00be4a24  /Asset?assetversionid=%.0f
+00be8564  %s://%s/%s
+00bf44ac  asset/?id=%d
+00bf461c  /asset/?id=
+00bfa718  /Asset/?id=
+00bfa744  /Asset/?assetversionid=
+00bfa938  /assets/%i/versions?placeId=%i
+00bfdb90  %s/users/inventory/list-json?assetTypeId=%d&userId=%d&itemsPerPage=50&cursor=%s
+00bfe1d4  %sv1/packages/%i/assets
+00bffd28  ScreenGuiDisplayOrderUnlimited
+00bffdac  ScreenGuiDisplayOrderMin
+00bffdf0  ScreenGuiDisplayOrderMax
+00c017b4  CachedRemoteSourceLoadState
+00c017f0  VerifyScriptHash
+00c0194c  CachedRemoteSource
+00c019c8  ScriptGuid
+00c019ec  RequestScriptHash
+00c01b7c  LinkedSource
+00c01bcc  Load Named LinkedSource
+00c15a14  GenerateGUID
+00c240b4  RequestDefaultScripts
+00c2410c  ConfirmDefaultScripts
+00c37a5c  %s/%s
+00e7e928  %s%s/%s
+00e8113c  GuidRegistryService
+00e8b6a0  NewInstanceItem::read got a null object (guid %s)
+00e8b798  readInstanceNew got a null object (guid %s)
+00e8cbc0  read join instance got a null object (guid %s)
+00e9194c  render/texture/asset
+00ecfb30  RegisterTraceGuidsW
+00ee6cac  Copyright (C) 2009, Thomas G. Lane, Guido Vollbeding
+00f044a4  ovr_GetAudioDeviceOutGuidStr
+00f044c4  ovr_GetAudioDeviceOutGuid
+00f044e0  ovr_GetAudioDeviceInGuidStr
+00f044fc  ovr_GetAudioDeviceInGuid
+010646f2  StringFromGUID2
+01064cea  ?getDriverInfo@System@FMOD@@QAG?AW4FMOD_RESULT@@HPADHPAUFMOD_GUID@@PAHPAW4FMOD_SPEAKERMODE@@2@Z
+01065b94  ?getRecordDriverInfo@System@FMOD@@QAG?AW4FMOD_RESULT@@HPADHPAUFMOD_GUID@@PAHPAW4FMOD_SPEAKERMODE@@2PAI@Z
+0106689c  CoCreateGuid
+010794f0  .?AV?$CComCoClass@VCAxHostWindow@ATL@@$1?GUID_NULL@@3U_GUID@@B@ATL@@
+01079628  .?AV?$IDispatchImpl@UIAxWinAmbientDispatchEx@@$1?_GUID_b2d0778b_ac99_4c58_a5c8_e7724e5316b5@@3U__s_GUID@@B$1?m_libid@CAtlModule@ATL@@2U_GUID@@A$0PPPP@$0PPPP@VCComTypeInfoHolder@ATL@@@ATL@@
+01079798  .?AV?$CComEnum@UIEnumUnknown@@$1?_GUID_00000100_0000_0000_c000_000000000046@@3U__s_GUID@@BPAUIUnknown@@V?$_CopyInterface@UIUnknown@@@ATL@@VCComMultiThreadModel@6@@ATL@@
+01079850  .?AV?$CComEnumImpl@UIEnumUnknown@@$1?_GUID_00000100_0000_0000_c000_000000000046@@3U__s_GUID@@BPAUIUnknown@@V?$_CopyInterface@UIUnknown@@@ATL@@@ATL@@
+010798f0  .?AV?$CComObject@V?$CComEnum@UIEnumUnknown@@$1?_GUID_00000100_0000_0000_c000_000000000046@@3U__s_GUID@@BPAUIUnknown@@V?$_CopyInterface@UIUnknown@@@ATL@@VCComMultiThreadModel@6@@ATL@@@ATL@@
+0107cd20  .?AV?$GuidItem@VInstance@RBX@@@RBX@@
+010a4014  .?AV?$TType@UData@Guid@RBX@@@Reflection@RBX@@
+010c19a8  .?AV?$sp_counted_impl_pd@PAVGuidRegistryService@Network@RBX@@VDeleter@?$Creatable@VInstance@RBX@@@3@@detail@boost@@
+011728e8  .?AV?$callable_slot@V?$bind_t@XV?$mf0@XVGuiDrawImage@RBX@@@_mfi@boost@@V?$list1@V?$value@PAVGuiDrawImage@RBX@@@_bi@boost@@@_bi@3@@_bi@boost@@@?$signal@$$A6AXXZ@signals@rbx@@
+011729a0  .?AV?$callable@Vslot@?$signal@$$A6AXXZ@signals@rbx@@V?$bind_t@XV?$mf0@XVGuiDrawImage@RBX@@@_mfi@boost@@V?$list1@V?$value@PAVGuiDrawImage@RBX@@@_bi@boost@@@_bi@3@@_bi@boost@@$0A@$$A6AXXZ@rbx@@
+01181068  .?AVGuidRegistryService@Network@RBX@@
+01181098  .?AV?$Described@VGuidRegistryService@Network@RBX@@VInstance@3@@RBX@@
+011a7fec  &hash=
+011a7ff4  type=deactivation&hash=
+011a800c  deactivation.php?hash=
+01297fbd  StringFromGUID2
+0129b4b8  CoCreateGuid
+0129ec7d  ?getRecordDriverInfo@System@FMOD@@QAG?AW4FMOD_RESULT@@HPADHPAUFMOD_GUID@@PAHPAW4FMOD_SPEAKERMODE@@2PAI@Z
+012a67e5  ?getDriverInfo@System@FMOD@@QAG?AW4FMOD_RESULT@@HPADHPAUFMOD_GUID@@PAHPAW4FMOD_SPEAKERMODE@@2@Z

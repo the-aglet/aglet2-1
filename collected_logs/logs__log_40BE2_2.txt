@@ -1,0 +1,41 @@
+0.29061 63bc: Create DataModel - heartbeat(1)
+0.30019 63bc: DataModel created: 085B934C
+2.33749 4890: Create DataModel - heartbeat(1)
+2.34147 4890: DataModel created: 088800BC
+2.40371 4890: Setting place ID 5
+2.40471 4890: NetworkServer:Create
+2.42570 4890: NetworkServer:Start
+4.39377 8e84: NetworkServer:NewIncomingConnection
+4.39377 8e84: Server::OnReceive new connection @ 4.393768 s
+4.39477 8e84: Replicator created for player 127.0.0.1|58594
+4.39477 8e84: Replicator created: 1038DF7C
+4.43127 8e84: ServerReplicator:processTicket
+4.43127 8e84: ServerReplicator:processTicket - remoteProtocolVersion = 36
+4.43127 8e84: ServerReplicator:processTicket - sendTop
+4.43127 8e84: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+4.43127 8e84: ServerReplicator::teachSchema()
+4.43127 8e84: ServerReplicator:sendTop - begin
+4.43127 8e84: addTopReplicationContainers started at 4.431274 s
+4.43127 8e84: Created JoinDataItem(0x1037170C)
+4.43226 8e84: addTopReplicationContainer for Workspace called @ 4.432264 s
+4.43226 8e84: addTopReplicationContainer for Workspace ended @ 4.432264 s
+4.43226 8e84: addTopReplicationContainers JoinDataItem(0x1037170C) size 46
+4.43226 8e84: addTopReplicationContainers ended at 4.432264 s
+4.43226 8e84: Player authenticated = 1
+4.43226 8e84: initialSpawnName: 
+4.44613 8e84: Time to learn dictionaries = 13.313400 ms
+4.45207 8e84: JoinDataItem(0x1037170C) Finished writing 130 instances
+4.45207 8e84: 	Time: 5.942610 ms
+4.45207 8e84: ~JoinDataItem(0x1037170C) handled 130 instances over 1 invocations
+4.51075 8e84: receiveData bitstream 1029F718, read offset 8
+4.51075 8e84: readItem 5, bitStream 1029F718, offset 15
+4.51075 8e84: readItem 5, bitStream 1029F718, offset 151
+4.51075 8e84: readItem 11, bitStream 1029F718, offset 287
+4.51075 8e84: ServerReplicator:InstallRemotePlayer. UserID: 1
+4.51376 8e84: ServerReplicator:InstallRemotePlayer - LoadCharacter
+4.51576 8e84: Removing replicator instance: 1038DF7C
+4.52878 7740: Completed Player's JSON parsing...
+4.52878 7740: loadChatInfoInternal.chatFilterType: blacklist
+4.53078 9e04: Raknet: connection lost
+4.53078 9e04: Raknet: connection lost: connectMode: 1, timeMS:240154517, connectionTime 240154351
+4.53078 9e04: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0

@@ -1,0 +1,10 @@
+0.08000 7860: setAssetFolder content
+0.35819 7860: Info: Exception thrown in loadState Not allowed to add that under settings
+0.36019 7860: CrashReporter Start
+0.36019 0b30: WatcherThread Started
+0.36019 7860: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F7E3DF%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+0.72538 7860: Error: Important !Loading shader files
+0.72737 7860: Info: Initializing new game
+0.73433 7860: account = UA-43420590-13, schedule = 500
+1.25365 9010: ! Joining game '3f252f41-db96-466b-99d1-9e51cdf9dc9c' place 6 at 127.0.0.1
+1.28451 9010: Connecting to localhost:53640

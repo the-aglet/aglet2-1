@@ -1,0 +1,21 @@
+0.07500 42cc: setAssetFolder content
+0.36517 42cc: Info: Exception thrown in loadState Not allowed to add that under settings
+0.36715 42cc: CrashReporter Start
+0.36715 9cec: WatcherThread Started
+0.36815 42cc: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F637DE%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+0.74047 42cc: Error: Important !Loading shader files
+0.74543 42cc: Info: Initializing new game
+0.75337 42cc: account = UA-43420590-13, schedule = 500
+1.29104 8bac: ! Joining game '3f252f41-db96-466b-99d1-9e51cdf9dc9c' place 6 at 127.0.0.1
+1.32221 8bac: Connecting to localhost:53640
+1.35827 9338: Connection accepted from 127.0.0.1|53640
+1.44376 1318: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+1.52619 5e34: Error: Players.Hello123.PlayerScripts.ControlScript
+1.52619 5e34: Error: Players.Hello123.PlayerScripts.CameraScript
+1.52619 5e34: Error: Players.Hello123.PlayerScripts.ChatScript
+1.52619 5e34: Error: Players.Hello123.PlayerScripts.BubbleChat
+1.59536 53dc: Error: Workspace.Hello123.Sound.LocalSound
+1.59536 53dc: Error: Workspace.Hello123.Animate
+5.23685 6ab0: Error: Image "https://www.roblox.com/asset/?id=261878266" failed to load in "CoreGui.RobloxGui.DeveloperConsole.Exit.Image.Image": Request failed
+5.23685 52c4: Error: Image "https://www.roblox.com/asset/?id=261880743" failed to load in "CoreGui.RobloxGui.DeveloperConsole.Resize.Image.Image": Request failed
+5.23983 9134: Error: Image "https://www.roblox.com/asset/?id=261882463" failed to load in "CoreGui.RobloxGui.DeveloperConsole.OptionsButton.Image.Image": Request failed

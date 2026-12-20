@@ -1,0 +1,46 @@
+0.73532 7860: Create DataModel - heartbeat(1)
+0.86567 7860: DataModel created: 06DBFFFC
+1.23872 9010: NetworkClient:Create
+1.25365 9010: Setting place ID 6
+1.25465 9010: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+1.25465 9010: Reporting network metric: JoinStart. Time since last metric = 15
+1.28351 9010: playerConnect connecting to server @ 1.283515 s
+1.28451 9010: Connecting to server, IP(inet_addr): 4294967295 Port: 53640
+3.39583 7860: closeDataModel - 06DBFFFC
+3.39921 7860: Wait returned 1
+3.40323 7860: Finished waiting on lock
+3.40323 7860: doCloseDataModel - 06DBFFFC
+3.40424 7860: Raising close..
+3.40424 7860: Reporting network metric: OtherDisconnect_BeforeLoadFinished. Time since last metric = 2149
+3.40525 7860: Client:Disconnect
+3.42035 7860: Removing all players
+3.42035 7860: Clearing contents...
+3.42035 7860: Closing Script Context
+3.42639 7860: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+3.42639 7860: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+3.42639 7860: Clearing World -- 0 Contacts, 0 Joints, 0 Primitives
+3.42639 7860: Clearing Workspace -- 2 Instances, 0 Parts, 0 Scripts
+3.42639 7860: Clearing StarterPack -- 1 Instances
+3.42639 7860: Clearing StarterPlayer -- 1 Instances
+3.42639 7860: Clearing StarterGui -- 1 Instances
+3.42639 7860: Clearing CoreGui -- 631 Instances
+3.42840 7860: Clearing ChangeHistoryService -- 0 waypoints 
+3.42840 7860: Clearing Lighting -- 1 Instances
+3.42840 7860: Clearing JointsService -- 1 Instances
+3.42840 7860: Clearing RobloxReplicatedStorage -- 1 Instances
+3.42840 7860: Clearing ReplicatedFirst -- 1 Instances
+3.42840 7860: Clearing ChatService -- 1 Instances
+3.42840 7860: Clearing LocalizationService-- 1 Instances
+3.42840 7860: Visiting children with unlockParent...
+3.42840 7860: Removing all Children...
+3.42840 7860: Client:Disconnect
+3.44653 7860: Resetting workspace...
+3.44653 7860: Resetting runService...
+3.44653 7860: Resetting starterPackService...
+3.44653 7860: Resetting starterGuiService...
+3.44653 7860: Resetting starterPlayerService...
+3.44653 7860: Resetting guiRoot...
+3.44653 7860: Clearing services...
+3.44653 7860: NetworkClient:Remove
+3.44753 7860: Removing GenericJobs...
+3.44854 7860: Close DataModel Done!

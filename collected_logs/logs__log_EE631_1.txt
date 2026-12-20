@@ -1,0 +1,19 @@
+0.07300 913c: setAssetFolder content
+0.39387 913c: Info: Exception thrown in loadState Not allowed to add that under settings
+0.39788 913c: CrashReporter Start
+0.39788 9d20: WatcherThread Started
+0.39788 913c: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5FEE631%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+0.73911 913c: Error: Important !Loading shader files
+0.74210 913c: Info: Initializing new game
+0.74908 913c: account = UA-43420590-13, schedule = 500
+1.27056 180c: ! Joining game '9012f6ac-ee6d-4109-b468-fe2349652317' place 6 at 127.0.0.1
+1.31716 180c: Connecting to localhost:53640
+1.34426 9274: Connection accepted from 127.0.0.1|53640
+1.44280 591c: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+1.58226 180c: Error: Workspace.Hello123.Sound.LocalSound
+1.58226 180c: Error: Workspace.Hello123.Animate
+1.61490 180c: Error: Players.Hello123.PlayerScripts.ControlScript
+1.61590 180c: Error: Players.Hello123.PlayerScripts.CameraScript
+1.61590 180c: Error: Players.Hello123.PlayerScripts.ChatScript
+1.61590 180c: Error: Players.Hello123.PlayerScripts.BubbleChat
+7.03091 5804: Error: Image "https://www.roblox.com/Thumbs/Avatar.ashx?x=100&y=100&userId=2" failed to load in "CoreGui.RobloxGui.SettingsShield.SettingsShield.PageViewClipper.PageView.Players.PlayerLabelHello123.Icon.Image": Request failed

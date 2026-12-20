@@ -1,0 +1,18 @@
+0.07000 8450: setAssetFolder content
+0.33519 8450: Info: Exception thrown in loadState Not allowed to add that under settings
+0.33718 8450: CrashReporter Start
+0.33718 9a4c: WatcherThread Started
+0.33818 8450: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5FE6CF9%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+0.70216 8450: Error: Important !Loading shader files
+0.70514 8450: Info: Initializing new game
+0.71210 8450: account = UA-43420590-13, schedule = 500
+1.23565 844c: ! Joining game '3f252f41-db96-466b-99d1-9e51cdf9dc9c' place 6 at 127.0.0.1
+1.26669 844c: Connecting to localhost:53640
+1.31785 1590: Connection accepted from 127.0.0.1|53640
+1.41691 81ac: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+1.53592 4a30: Error: Players.Hello123.PlayerScripts.ControlScript
+1.53592 4a30: Error: Players.Hello123.PlayerScripts.CameraScript
+1.53592 4a30: Error: Players.Hello123.PlayerScripts.ChatScript
+1.53592 4a30: Error: Players.Hello123.PlayerScripts.BubbleChat
+1.53792 4a30: Error: Workspace.Hello123.Sound.LocalSound
+1.53792 4a30: Error: Workspace.Hello123.Animate

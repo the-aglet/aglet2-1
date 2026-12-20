@@ -17,7 +17,7 @@
     "itemRestrictions": [
       "LimitedUnique"
     ],
-    "saleCount": 0,
+    "saleCount": 1,
     "featured": false,
     "owned": false,
     "priceTickets": null,
@@ -171,5 +171,30 @@
     "moderation": "approved",
     "imageUrl": "/assets/items/5000000002.png",
     "num": 13
+  },
+  {
+    "id": 14,
+    "robloxId": 87908457778295,
+    "name": "Duddy",
+    "description": "The duddy.\n\nMade in full by sp00kface\n\n30% off until AUG 13th",
+    "category": "Accessories",
+    "subCategory": "Hats",
+    "genres": [],
+    "creatorName": "AGLET",
+    "creatorType": "User",
+    "price": 1000000,
+    "isForSale": true,
+    "isOnSale": false,
+    "createdAt": "2026-02-09T07:01:05.51Z",
+    "imageUrl": "/assets/items/14.png",
+    "itemRestrictions": [
+      "LimitedUnique"
+    ],
+    "saleCount": 1,
+    "featured": false,
+    "owned": false,
+    "num": 14,
+    "priceTickets": null,
+    "releaseAt": null
   }
 ]

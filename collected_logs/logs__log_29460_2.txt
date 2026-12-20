@@ -1,0 +1,70 @@
+0.73020 4344: Create DataModel - heartbeat(1)
+0.85786 4344: DataModel created: 07C86D74
+1.21495 26ec: NetworkClient:Create
+1.22982 26ec: Setting place ID 6
+1.23081 26ec: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+1.23081 26ec: Reporting network metric: JoinStart. Time since last metric = 15
+1.27642 26ec: playerConnect connecting to server @ 1.276418 s
+1.27642 26ec: Connecting to server, IP(inet_addr): 4294967295 Port: 53640
+1.30213 9a28: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 71
+1.30213 9a28: serverId: 127.0.0.1|53640
+1.30313 9a28: Replicator created for player 127.0.0.1|53640
+1.30413 9a28: Replicator created: 2254F89C
+1.40150 9a28: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+1.41154 9a28: Time to learn dictionaries = 9.788500 ms
+1.42057 9a28: addTopReplicationContainers started at 1.420574 s
+1.42057 9a28: Created JoinDataItem(0x2091D08C)
+1.42057 9a28: addTopReplicationContainer for Workspace called @ 1.420574 s
+1.42057 9a28: addTopReplicationContainer for Workspace ended @ 1.420574 s
+1.42057 9a28: addTopReplicationContainers JoinDataItem(0x2091D08C) size 0
+1.42057 9a28: addTopReplicationContainers ended at 1.420574 s
+1.42158 9a28: JoinDataItem(0x2091D08C) Finished writing 3 instances
+1.42258 9a28: 	Time: 1.003663 ms
+1.42258 9a28: ~JoinDataItem(0x2091D08C) handled 3 instances over 1 invocations
+1.44165 9a28: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 139
+1.55913 26ec: setCharacter received character @ 1.559125 s
+575.77155 4344: closeDataModel - 07C86D74
+575.77356 4344: Wait returned 1
+575.77551 4344: Finished waiting on lock
+575.77551 4344: doCloseDataModel - 07C86D74
+575.77551 4344: Raising close..
+575.77551 4344: Reporting network metric: OtherDisconnect_AfterLoadFinished. Time since last metric = 574333
+575.77551 4344: Client:Disconnect
+575.79041 4bb0: Raknet: connection lost
+575.79041 4bb0: Raknet: connection lost: connectMode: 1, timeMS:243224824, connectionTime 242650321
+575.79041 4bb0: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+575.79736 4344: Replicator destroyed: 2254F89C
+575.82941 4344: Removing all players
+575.82941 4344: Clearing contents...
+575.82941 4344: Closing Script Context
+575.83643 4344: Clearing World -- 0 Bodies, 0 Points, 0 Constraints
+575.83643 4344: Clearing World -- 0 HashNodes, 0 MaxBucketSize, 0 NumLinkCalls
+575.83643 4344: Clearing World -- 2 Contacts, 7 Joints, 9 Primitives
+575.83643 4344: Clearing Workspace -- 69 Instances, 9 Parts, 3 Scripts
+575.83643 4344: Clearing StarterPack -- 1 Instances
+575.83643 4344: Clearing StarterPlayer -- 41 Instances
+575.83643 4344: Clearing StarterGui -- 1 Instances
+575.83643 4344: Clearing CoreGui -- 720 Instances
+575.83942 4344: Clearing Teams -- 1 Instances
+575.83942 4344: Clearing ChangeHistoryService -- 0 waypoints 
+575.83942 4344: Clearing Lighting -- 1 Instances
+575.83942 4344: Clearing JointsService -- 1 Instances
+575.84039 4344: Clearing TestService -- 1 Instances
+575.84039 4344: Clearing ReplicatedStorage -- 16 Instances
+575.84039 4344: Clearing RobloxReplicatedStorage -- 5 Instances
+575.84039 4344: Clearing ReplicatedFirst -- 1 Instances
+575.84039 4344: Clearing ChatService -- 53 Instances
+575.84039 4344: Clearing LocalizationService-- 1 Instances
+575.84039 4344: Visiting children with unlockParent...
+575.84039 4344: Removing all Children...
+575.84039 4344: Client:Disconnect
+575.85846 4344: Resetting workspace...
+575.85846 4344: Resetting runService...
+575.85846 4344: Resetting starterPackService...
+575.85846 4344: Resetting starterGuiService...
+575.85846 4344: Resetting starterPlayerService...
+575.85846 4344: Resetting guiRoot...
+575.85944 4344: Clearing services...
+575.85944 4344: NetworkClient:Remove
+575.86145 4344: Removing GenericJobs...
+575.86145 4344: Close DataModel Done!

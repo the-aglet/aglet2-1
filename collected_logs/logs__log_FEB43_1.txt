@@ -1,0 +1,16 @@
+0.07600 99e0: setAssetFolder content
+0.42934 99e0: Info: Exception thrown in loadState Not allowed to add that under settings
+0.43134 99e0: CrashReporter Start
+0.43134 59b4: WatcherThread Started
+0.43234 99e0: Initializing CrashEvent request, url: http://data.aglets.com/Error/Dmp.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5FFEB43%200%2C%20300%2C%200%2C%20138971%2EClient%2Ecrashevent
+0.79008 99e0: Error: Important !Loading shader files
+0.79508 99e0: Info: Initializing new game
+0.80293 99e0: account = UA-43420590-13, schedule = 500
+1.37981 2ca0: ! Joining game '5d4e7884-b798-4645-8159-ac0434eceb2c' place 6 at 127.0.0.1
+1.41332 2ca0: Connecting to localhost:53640
+1.44021 3ca0: Connection accepted from 127.0.0.1|53640
+1.54142 06a8: Warning: ClassDescriptor failed to learn ThumbnailGenerator
+1.60973 3020: Error: Players.Hello123.PlayerScripts.ControlScript
+1.60973 3020: Error: Players.Hello123.PlayerScripts.CameraScript
+1.61073 3020: Error: Players.Hello123.PlayerScripts.ChatScript
+1.61073 3020: Error: Players.Hello123.PlayerScripts.BubbleChat

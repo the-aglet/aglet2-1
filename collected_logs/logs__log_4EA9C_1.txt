@@ -1,0 +1,7 @@
+0.02000 2a38: CrashReporter Start
+0.02000 38b0: WatcherThread Started
+0.02200 2a38: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+0.02200 2a38: setAssetFolder C:\Users\BestComp.cz\Downloads\shittotrasnfertoperson-main\shittotrasnfertoperson-main\RCCService\RCC2017\Content\
+0.02400 2a38: Info: Initializing Roblox Web Service
+0.08600 2a38: Initializing CrashEvent request, url: l>http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F4EA9C%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+0.25281 2a38: Service Started on port 64991

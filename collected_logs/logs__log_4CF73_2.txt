@@ -1,0 +1,31 @@
+0.69412 62dc: Create DataModel - heartbeat(1)
+0.82804 62dc: DataModel created: 0778D144
+1.19107 1d78: NetworkClient:Create
+1.20854 1d78: Setting place ID 5
+1.21054 1d78: Client:Connect serverPort(53640) clientPort(0) threadSleepTime(-1)
+1.21054 1d78: Reporting network metric: JoinStart. Time since last metric = 19
+1.24161 1d78: playerConnect connecting to server @ 1.241608 s
+1.24161 1d78: Connecting to server, IP(inet_addr): 4294967295 Port: 53640
+1.27668 14b0: Reporting network metric: RakNetPasswordAccepted. Time since last metric = 66
+1.27769 14b0: serverId: 127.0.0.1|53640
+1.27769 14b0: Replicator created for player 127.0.0.1|53640
+1.27969 14b0: Replicator created: 207977F4
+1.36033 94e0: Set canUseNetworkSchemaFlag = 0, SFFlagIsInit=1, sfflag=0, canUseProtocolVersion=1
+1.36633 94e0: Time to learn dictionaries = 6.743900 ms
+1.37432 94e0: addTopReplicationContainers started at 1.374317 s
+1.37432 94e0: Created JoinDataItem(0x21D58524)
+1.37432 94e0: addTopReplicationContainer for Workspace called @ 1.374317 s
+1.37432 94e0: addTopReplicationContainer for Workspace ended @ 1.374317 s
+1.37432 94e0: addTopReplicationContainers JoinDataItem(0x21D58524) size 0
+1.37432 94e0: addTopReplicationContainers ended at 1.374317 s
+1.37631 94e0: JoinDataItem(0x21D58524) Finished writing 3 instances
+1.37631 94e0: 	Time: 0.998863 ms
+1.37631 94e0: ~JoinDataItem(0x21D58524) handled 3 instances over 1 invocations
+1.37831 0b4c: Reporting network metric: FinishedReceivingInitialGameData. Time since last metric = 101
+1.42844 34ec: Reporting network metric: RemoteActiveDisconnect_AfterLoadFinished. Time since last metric = 50
+1.42844 34ec: Raknet: connection lost
+1.42844 34ec: Raknet: connection lost: connectMode: 3, timeMS:239245459, connectionTime 239245282
+1.42844 34ec: Raknet: connection lost: AckTimeout 0, IsOutgoingDataWaiting 0
+1.42844 77a4: Disconnecto from 127.0.0.1|53640: ID_DISCONNECTION_NOTIFICATION
+1.43744 1d78: Removing replicator instance: 207977F4
+1.43944 1d78: Replicator destroyed: 207977F4

@@ -1,0 +1,15 @@
+0.02100 5f1c: CrashReporter Start
+0.02100 8970: WatcherThread Started
+0.02200 5f1c: Access key read: lGpiVIGFCtuTX-cxPvvYmgZUmYqlJWcm
+0.02300 5f1c: setAssetFolder C:\Users\BestComp.cz\Downloads\shittotrasnfertoperson-main\shittotrasnfertoperson-main\RCCService\RCC2017\Content\
+0.02400 5f1c: Info: Initializing Roblox Web Service
+0.09100 5f1c: Initializing CrashEvent request, url: l>http://data.aglets.com/Error/Grid.ashx?filename=C%3A%5CUsers%5CBestComp%2Ecz%5CAppData%5CLocal%5CRoblox%5Clogs%5Clog%5F65E56%200%2C%20300%2C%200%2C%20138971%2Ecrashevent
+0.18189 5f1c: Service Started on port 64989
+1.39834 3624: Info: ThumbnailGenerator::click(PNG, 420, 420, true)
+3.36642 3624: Info: ThumbnailGenerator::click() success
+3.50869 3624: Info: ThumbnailGenerator::click(PNG, 256, 256, true)
+4.04967 3624: Info: ThumbnailGenerator::click() success
+23.76503 3624: Info: ThumbnailGenerator::click(PNG, 420, 420, true)
+27.58509 3624: Info: ThumbnailGenerator::click() success
+27.87530 3624: Info: ThumbnailGenerator::click(PNG, 256, 256, true)
+31.70699 3624: Info: ThumbnailGenerator::click() success
